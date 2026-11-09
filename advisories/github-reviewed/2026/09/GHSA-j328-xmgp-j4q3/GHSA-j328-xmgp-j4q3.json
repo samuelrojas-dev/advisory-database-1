@@ -41,8 +41,20 @@
       "url": "https://github.com/shopperlabs/shopper/security/advisories/GHSA-j328-xmgp-j4q3"
     },
     {
+      "type": "WEB",
+      "url": "https://github.com/shopperlabs/shopper/pull/514"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/shopperlabs/shopper/commit/ac9a76044a8e4a2b570b438d66cf3007f3dc479e"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/shopperlabs/shopper"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/shopperlabs/shopper/releases/tag/v2.8.1"
     }
   ],
   "database_specific": {
