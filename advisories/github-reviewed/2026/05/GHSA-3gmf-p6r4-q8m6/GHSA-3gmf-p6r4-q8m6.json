@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3gmf-p6r4-q8m6",
-  "modified": "2026-05-11T14:11:45Z",
+  "modified": "2026-05-11T14:11:48Z",
   "published": "2026-05-06T12:30:28Z",
   "aliases": [
     "CVE-2026-43975"
@@ -47,11 +47,14 @@
               "introduced": "9.0.0-M1"
             },
             {
-              "last_affected": "9.22.0"
+              "fixed": "9.23.0"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 9.22.0"
+      }
     },
     {
       "package": {
