@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qpjw-p3jg-59j6",
-  "modified": "2026-05-11T14:25:05Z",
+  "modified": "2026-05-11T14:25:06Z",
   "published": "2026-05-06T12:30:25Z",
   "aliases": [
     "CVE-2026-40010"
@@ -28,11 +28,14 @@
               "introduced": "8.0.0-M1"
             },
             {
-              "last_affected": "8.17.0"
+              "fixed": "8.18.0"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 8.17.0"
+      }
     },
     {
       "package": {
@@ -47,11 +50,14 @@
               "introduced": "9.0.0-M1"
             },
             {
-              "last_affected": "9.22.0"
+              "fixed": "9.23.0"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 9.22.0"
+      }
     },
     {
       "package": {
