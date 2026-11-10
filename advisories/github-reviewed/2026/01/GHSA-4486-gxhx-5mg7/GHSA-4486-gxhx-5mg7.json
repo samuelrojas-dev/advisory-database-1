@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4486-gxhx-5mg7",
-  "modified": "2026-01-31T03:54:31Z",
+  "modified": "2026-01-31T03:54:32Z",
   "published": "2026-01-30T21:28:44Z",
   "aliases": [
     "CVE-2026-25129"
@@ -68,6 +68,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-25129"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bobthecow/psysh/commit/5e93b5c25811b481248623df0527b32120d8b46e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bobthecow/psysh/commit/8ec3d5837c1fb5d537053db2b9713fc716f3e4f2"
     },
     {
       "type": "PACKAGE",
