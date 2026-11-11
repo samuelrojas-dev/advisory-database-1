@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2h4w-29cv-2cmv",
-  "modified": "2026-11-10T15:57:17Z",
+  "modified": "2026-11-10T15:57:19Z",
   "published": "2026-11-10T15:57:17Z",
   "aliases": [
     "CVE-2026-113663"
@@ -69,7 +69,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/ag2ai/ag2"
+      "url": "https://github.com/ag2ai/ag2/blob/f8dc76beb237ee94a2d559356abb6335787156d9/ag2/tools/sandbox/filter.py#L55-L58"
     },
     {
       "type": "WEB",
