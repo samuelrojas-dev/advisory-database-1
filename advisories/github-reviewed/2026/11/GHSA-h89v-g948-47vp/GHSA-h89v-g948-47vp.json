@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h89v-g948-47vp",
-  "modified": "2026-11-09T22:31:16Z",
+  "modified": "2026-11-09T22:31:17Z",
   "published": "2026-11-09T22:31:16Z",
   "aliases": [
     "CVE-2026-97705"
@@ -73,7 +73,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/moleculerjs/moleculer"
+      "url": "https://github.com/moleculerjs/moleculer/blob/v0.15.1/src/transporters/tcp/parser.js#L68-L78"
     },
     {
       "type": "WEB",
