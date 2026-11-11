@@ -53,6 +53,10 @@
       "url": "https://github.com/python-pillow/Pillow/commit/78d97d994579aef81aafe123773d525f40f2522a"
     },
     {
+      "type": "WEB",
+      "url": "https://cymulate.com/blog/pillow-zero-day-cve-2026-96639"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/python-pillow/Pillow"
     },
