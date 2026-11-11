@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "10.0.1"
+              "fixed": "11.0.2"
             }
           ]
         }
