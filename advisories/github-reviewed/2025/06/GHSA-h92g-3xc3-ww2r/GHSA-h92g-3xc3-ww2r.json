@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h92g-3xc3-ww2r",
-  "modified": "2025-06-17T21:41:21Z",
+  "modified": "2025-06-17T21:41:23Z",
   "published": "2025-06-07T15:30:18Z",
   "aliases": [
     "CVE-2025-49619"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "0.2.0"
+              "fixed": "0.2.1"
             }
           ]
         }
