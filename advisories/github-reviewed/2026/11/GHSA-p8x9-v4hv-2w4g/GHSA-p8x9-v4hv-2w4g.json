@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p8x9-v4hv-2w4g",
-  "modified": "2026-11-10T19:26:28Z",
+  "modified": "2026-11-10T19:26:30Z",
   "published": "2026-11-10T19:26:28Z",
   "aliases": [
     "CVE-2026-125108"
@@ -96,7 +96,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/rack/rack"
+      "url": "https://github.com/rack/rack/blob/4380381a56dc52556a436d6d794c8e18dc8b0565/lib/rack/multipart/parser.rb#L108-L120"
     },
     {
       "type": "WEB",
