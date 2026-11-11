@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9fpx-fr6j-2vh6",
-  "modified": "2026-11-06T19:39:38Z",
+  "modified": "2026-11-06T19:39:39Z",
   "published": "2026-11-06T19:39:38Z",
   "aliases": [
     "CVE-2026-33050"
@@ -46,7 +46,11 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/GeoNode/geonode"
+      "url": "https://github.com/GeoNode/geonode/blob/a595f66fd68b09dd138417d0d63db4c399b0508f/geonode/upload/handlers/common/vector.py#L283"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/GeoNode/geonode/releases/tag/5.1.0"
     }
   ],
   "database_specific": {
