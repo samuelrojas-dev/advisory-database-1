@@ -28,7 +28,7 @@
               "introduced": "0.5.4"
             },
             {
-              "last_affected": "0.8.14"
+              "fixed": "0.8.15"
             }
           ]
         }
