@@ -54,7 +54,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/kubeflow/pipelines"
+      "url": "https://github.com/kubeflow/pipelines/blob/504d7797c1e061327ddb2bcb8bc1c5dd4940cfc3%5E/backend/src/apiserver/server/pipeline_server.go#L203-L207"
     },
     {
       "type": "WEB",
