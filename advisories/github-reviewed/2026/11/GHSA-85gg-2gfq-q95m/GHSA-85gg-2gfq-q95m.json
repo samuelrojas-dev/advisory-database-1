@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-85gg-2gfq-q95m",
-  "modified": "2026-11-09T22:16:41Z",
+  "modified": "2026-11-09T22:16:42Z",
   "published": "2026-11-09T22:16:41Z",
   "aliases": [
     "CVE-2026-87008"
@@ -53,7 +53,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/vitali87/code-graph-rag"
+      "url": "https://github.com/vitali87/code-graph-rag/blob/7c79f7e1042286aee61cb0514f38969c0a4af384/codebase_rag/utils/path_utils.py#L120-L125"
     },
     {
       "type": "WEB",
