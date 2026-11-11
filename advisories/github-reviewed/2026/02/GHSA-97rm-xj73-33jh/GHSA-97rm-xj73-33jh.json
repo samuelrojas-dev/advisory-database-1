@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-97rm-xj73-33jh",
-  "modified": "2026-02-23T22:23:34Z",
+  "modified": "2026-02-23T22:23:46Z",
   "published": "2026-02-19T20:27:11Z",
   "aliases": [
     "CVE-2026-27203"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "1.7.2"
+              "fixed": "1.7.3"
             }
           ]
         }
