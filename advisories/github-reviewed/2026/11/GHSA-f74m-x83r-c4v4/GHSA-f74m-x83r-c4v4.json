@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f74m-x83r-c4v4",
-  "modified": "2026-11-09T22:17:36Z",
+  "modified": "2026-11-09T22:17:37Z",
   "published": "2026-11-09T22:17:36Z",
   "aliases": [
     "CVE-2026-94618"
@@ -57,7 +57,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/filegator/filegator"
+      "url": "https://github.com/filegator/filegator/blob/c6715ff7897c7ffeb6f46f91d06adb5feebc76ed/backend/Controllers/DownloadController.php#L145"
     },
     {
       "type": "WEB",
