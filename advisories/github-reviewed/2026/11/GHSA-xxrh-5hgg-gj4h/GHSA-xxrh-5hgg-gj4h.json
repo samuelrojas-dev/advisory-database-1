@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xxrh-5hgg-gj4h",
-  "modified": "2026-11-10T15:57:12Z",
+  "modified": "2026-11-10T15:57:17Z",
   "published": "2026-11-10T15:57:12Z",
   "aliases": [
     "CVE-2026-102650"
@@ -54,7 +54,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/nuxt/content"
+      "url": "https://github.com/nuxt/content/blob/d8fed0c3ddbcad5805772e1ef8da9fbe841e772e/src/runtime/internal/security.ts#L60"
     },
     {
       "type": "WEB",
