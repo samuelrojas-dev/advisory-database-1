@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h6p6-jc3j-2qf8",
-  "modified": "2026-11-12T03:30:28Z",
+  "modified": "2026-11-12T06:30:20Z",
   "published": "2026-11-12T03:30:28Z",
   "aliases": [
     "CVE-2026-126673"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/YVES/Data-Dump-Streamer-3.00/source/Changes"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/12/2"
     }
   ],
   "database_specific": {
