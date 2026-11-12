@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pcrv-jgr3-f337",
-  "modified": "2026-11-12T12:31:33Z",
+  "modified": "2026-11-12T15:31:53Z",
   "published": "2026-11-11T21:32:59Z",
   "aliases": [
     "CVE-2026-91150"
@@ -26,6 +26,14 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:99600"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:99601"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:99602"
     },
     {
       "type": "WEB",
