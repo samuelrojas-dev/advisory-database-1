@@ -1,23 +1,43 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fm3q-8qwm-p5xr",
-  "modified": "2026-10-30T12:31:17Z",
+  "modified": "2026-10-30T12:31:24Z",
   "published": "2026-10-30T12:31:17Z",
   "aliases": [
     "CVE-2026-119407"
   ],
+  "summary": "Attacker-induced logout when following a malicious URL – potential loss of browser-storage E2EE keys and digital identity",
   "details": "Element Web and Element Desktop before 1.12.32 accept guest credentials from URL fragment parameters in loadSession, allowing remote unauthenticated attackers to log out users and clear local stores. Attackers can lure logged-in users into opening links with guest_user_id and guest_access_token to force an attacker-controlled guest session and destroy unbacked end-to-end encryption keys.",
   "severity": [
     {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:H"
-    },
-    {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:H/SC:N/SI:N/SA:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "element-web"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.12.32"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 1.12.31"
+      }
+    }
+  ],
   "references": [
     {
       "type": "WEB",
@@ -36,7 +56,7 @@
       "url": "https://abraxaslabs.tech/research/element-fragment-guest"
     },
     {
-      "type": "WEB",
+      "type": "PACKAGE",
       "url": "https://github.com/element-hq/element-web"
     },
     {
