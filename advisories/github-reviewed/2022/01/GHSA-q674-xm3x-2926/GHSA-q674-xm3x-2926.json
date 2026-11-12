@@ -1,13 +1,13 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q674-xm3x-2926",
-  "modified": "2022-01-07T16:08:29Z",
+  "modified": "2023-02-03T05:03:15Z",
   "published": "2022-01-06T21:37:02Z",
   "aliases": [
     "CVE-2021-23490"
   ],
   "summary": "Uncontrolled Resource Consumption in parse-link-header",
-  "details": "The package parse-link-header before 2.0.0 are vulnerable to Regular Expression Denial of Service (ReDoS) via the checkHeader function.",
+  "details": "The `parse-link-header` package is vulnerable to Regular Expression Denial of Service (ReDoS). CVE-2021-23490 was reported against versions before 2.0.0, and 2.0.0 was recorded as the patched version — but **2.0.0 (the current latest) is still vulnerable. This is an incomplete fix.**\n\nThe 2.0.0 release only added an input length cap (`PARSE_LINK_HEADER_MAXLEN = 2000`) in the new `checkHeader` function; the underlying regular expression in `createObjects` was left unchanged:\n\n```\np.match(/\\s*(.+)\\s*=\\s*\"?([^\"]+)\"?/)\n```\n\nIn `\\s*(.+)\\s*=`, the greedy `(.+)` and the surrounding `\\s*` both match whitespace, producing super-linear backtracking over a run of spaces. Inputs well under the 2000-character cap — accepted and parsed normally — still consume minutes of CPU, blocking the Node.js event loop.\n\nMeasured on parse-link-header@2.0.0 (Node 22): a normal Link header parses in 0.6 ms; a 406-char input takes ~3 s; 806-char ~45 s; and a 1006-char input (half the 2000 cap) ~108 s.\n\nPoC:\n\n```js\nconst parseLinkHeader = require('parse-link-header'); // 2.0.0\nparseLinkHeader('<x>;' + ' '.repeat(1000) + '=\"'); // accepted; ~100 s CPU\n```\n\nReachability: applications call the default export on the HTTP `Link` response header (pagination), so the input is attacker-controlled whenever the response comes from a server the attacker influences — unauthenticated remote DoS. Suggested fix: fix the regular expression (anchor / de-ambiguate the key/value split), not just the length cap. The affected range should include 2.0.0 (there is currently no patched version).",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "2.0.0"
+              "last_affected": "2.0.0"
             }
           ]
         }
