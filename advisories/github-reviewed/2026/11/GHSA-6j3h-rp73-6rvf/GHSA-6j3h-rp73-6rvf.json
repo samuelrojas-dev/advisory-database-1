@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6j3h-rp73-6rvf",
-  "modified": "2026-11-09T21:58:00Z",
+  "modified": "2026-11-09T21:58:01Z",
   "published": "2026-11-09T21:58:00Z",
   "aliases": [
     "CVE-2026-102339"
@@ -58,7 +58,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/telepresenceio/telepresence"
+      "url": "https://github.com/telepresenceio/telepresence/blob/b2231a4/cmd/traffic/cmd/manager/state/state.go#L698-L703"
     },
     {
       "type": "WEB",
