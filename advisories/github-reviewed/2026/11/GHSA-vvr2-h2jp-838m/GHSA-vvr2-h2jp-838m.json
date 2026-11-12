@@ -50,7 +50,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/vitali87/code-graph-rag"
+      "url": "https://github.com/vitali87/code-graph-rag/blob/daea785ded2d3924c8d88907dde9c32be0613c18/codebase_rag/mcp/tools.py#L562-L565"
     },
     {
       "type": "WEB",
