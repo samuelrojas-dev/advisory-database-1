@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3rg7-wf37-54rm",
-  "modified": "2025-11-15T03:13:30Z",
+  "modified": "2025-11-15T03:13:32Z",
   "published": "2025-11-12T21:50:37Z",
   "aliases": [
     "CVE-2025-64500"
@@ -154,6 +154,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/symfony/symfony"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/symfony/symfony/releases/tag/v7.3.7"
     },
     {
       "type": "WEB",
