@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xpxf-r4w9-gf5m",
-  "modified": "2026-11-13T12:31:45Z",
+  "modified": "2026-11-13T18:32:22Z",
   "published": "2026-11-13T12:31:45Z",
   "aliases": [
     "CVE-2026-109904"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-109904"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.freedesktop.org/xorg/xserver/-/commit/a3899d75e180d73f2971af2a402e6fdf19c0339c"
     },
     {
       "type": "WEB",
