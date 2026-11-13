@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2238-xc5r-v9hj",
-  "modified": "2026-03-12T19:13:56Z",
+  "modified": "2026-03-12T19:13:57Z",
   "published": "2026-03-12T17:50:28Z",
   "aliases": [
     "CVE-2026-24125"
@@ -50,6 +50,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/tinacms/tinacms"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tinacms/tinacms/releases/tag/%40tinacms%2Fgraphql%402.1.2"
     }
   ],
   "database_specific": {
