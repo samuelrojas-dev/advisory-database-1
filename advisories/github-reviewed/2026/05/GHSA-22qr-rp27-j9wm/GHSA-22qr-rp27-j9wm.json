@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-22qr-rp27-j9wm",
-  "modified": "2026-05-19T19:57:36Z",
+  "modified": "2026-05-19T19:57:37Z",
   "published": "2026-05-19T19:57:36Z",
   "aliases": [
     "CVE-2026-45805"
@@ -43,6 +43,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/penpot/penpot"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/penpot/penpot/releases/tag/2.15.0"
     }
   ],
   "database_specific": {
