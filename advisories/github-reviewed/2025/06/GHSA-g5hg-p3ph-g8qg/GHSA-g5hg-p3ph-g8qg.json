@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g5hg-p3ph-g8qg",
-  "modified": "2025-06-05T01:09:35Z",
+  "modified": "2025-06-05T01:09:36Z",
   "published": "2025-06-05T01:09:35Z",
   "aliases": [
     "CVE-2025-48997"
@@ -59,6 +59,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/expressjs/multer"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/expressjs/multer/releases/tag/v2.0.1"
     }
   ],
   "database_specific": {
