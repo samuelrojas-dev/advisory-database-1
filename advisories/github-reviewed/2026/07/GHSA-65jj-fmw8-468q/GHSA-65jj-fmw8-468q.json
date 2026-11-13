@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-65jj-fmw8-468q",
-  "modified": "2026-07-02T20:12:35Z",
+  "modified": "2026-11-13T02:42:38Z",
   "published": "2026-07-02T20:12:35Z",
   "aliases": [
     "CVE-2026-52734"
@@ -54,6 +54,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/ZcashFoundation/zebra/blob/d4cd662c716382f6397d2a730148025a1ca79fec/zebrad/src/components/mempool/downloads.rs#L215-L228"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v4.5.0"
     }
   ],
   "database_specific": {
