@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9mgx-552f-59p6",
-  "modified": "2024-12-27T19:54:48Z",
+  "modified": "2024-12-27T19:54:50Z",
   "published": "2024-12-27T06:30:47Z",
   "aliases": [
     "CVE-2024-56521"
@@ -51,6 +51,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/tecnickcom/TCPDF/compare/6.7.8...6.8.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tecnickcom/TCPDF/releases/tag/6.8.0"
     },
     {
       "type": "WEB",
