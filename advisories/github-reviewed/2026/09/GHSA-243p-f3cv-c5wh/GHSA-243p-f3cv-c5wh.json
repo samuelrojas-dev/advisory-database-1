@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-243p-f3cv-c5wh",
-  "modified": "2026-09-11T20:47:17Z",
+  "modified": "2026-09-11T20:47:18Z",
   "published": "2026-09-11T20:47:17Z",
   "aliases": [
     "CVE-2026-56827"
@@ -43,6 +43,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/shopperlabs/shopper"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/shopperlabs/shopper/releases/tag/v2.9.2"
     }
   ],
   "database_specific": {
