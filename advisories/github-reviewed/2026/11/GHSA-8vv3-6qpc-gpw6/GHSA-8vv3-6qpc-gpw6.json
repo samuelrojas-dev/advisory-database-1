@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8vv3-6qpc-gpw6",
-  "modified": "2026-11-10T15:57:25Z",
+  "modified": "2026-11-11T05:12:35Z",
   "published": "2026-11-10T15:57:25Z",
   "aliases": [
     "CVE-2026-107846"
@@ -97,6 +97,18 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/bitcoinjs/bitcoinjs-lib"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcoinjs/bitcoinjs-lib/releases/tag/v5.2.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcoinjs/bitcoinjs-lib/releases/tag/v6.1.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bitcoinjs/bitcoinjs-lib/releases/tag/v7.0.2"
     }
   ],
   "database_specific": {
