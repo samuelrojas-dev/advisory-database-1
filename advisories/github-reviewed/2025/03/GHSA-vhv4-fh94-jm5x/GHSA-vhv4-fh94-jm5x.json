@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vhv4-fh94-jm5x",
-  "modified": "2025-03-14T21:41:26Z",
+  "modified": "2025-03-14T21:41:27Z",
   "published": "2025-03-14T19:54:52Z",
   "aliases": [
     "CVE-2025-29771"
@@ -51,6 +51,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/jitbit/HtmlSanitizer"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jitbit/HtmlSanitizer/releases/tag/2.0.3"
     }
   ],
   "database_specific": {
