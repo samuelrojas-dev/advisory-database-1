@@ -59,6 +59,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/redlib-org/redlib"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/redlib-org/redlib/releases/tag/v0.36.0"
     }
   ],
   "database_specific": {
