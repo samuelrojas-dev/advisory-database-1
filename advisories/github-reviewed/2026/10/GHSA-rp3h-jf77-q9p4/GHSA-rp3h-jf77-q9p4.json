@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rp3h-jf77-q9p4",
-  "modified": "2026-10-15T20:22:05Z",
+  "modified": "2026-10-15T20:22:07Z",
   "published": "2026-10-15T20:22:05Z",
   "aliases": [
     "CVE-2026-95838"
@@ -108,6 +108,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/containerd/containerd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/containerd/containerd/releases/tag/v2.3.5"
     }
   ],
   "database_specific": {
