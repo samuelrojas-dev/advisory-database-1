@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-389r-gv7p-r3rp",
-  "modified": "2026-06-08T23:42:41Z",
+  "modified": "2026-06-08T23:42:42Z",
   "published": "2026-05-11T14:48:12Z",
   "aliases": [
     "CVE-2026-45022"
@@ -69,6 +69,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/go-git/go-git"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/go-git/go-git/releases/tag/v5.19.0"
     }
   ],
   "database_specific": {
