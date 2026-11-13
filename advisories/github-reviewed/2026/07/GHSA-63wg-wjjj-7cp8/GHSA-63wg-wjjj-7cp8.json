@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-63wg-wjjj-7cp8",
-  "modified": "2026-07-02T20:26:56Z",
+  "modified": "2026-11-13T02:42:30Z",
   "published": "2026-07-02T20:26:56Z",
   "aliases": [
     "CVE-2026-52829"
@@ -68,6 +68,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/ZcashFoundation/zebra"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ZcashFoundation/zebra/releases/tag/v4.5.0"
     }
   ],
   "database_specific": {
