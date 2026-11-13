@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2q8q-8fgw-9p6p",
-  "modified": "2025-08-11T13:56:49Z",
+  "modified": "2025-08-11T13:56:50Z",
   "published": "2025-08-08T15:17:09Z",
   "aliases": [
     "CVE-2025-55001"
@@ -78,6 +78,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/openbao/openbao"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openbao/openbao/releases/tag/v2.3.2"
     }
   ],
   "database_specific": {
