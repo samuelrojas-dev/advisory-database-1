@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rj37-6j9x-74q6",
-  "modified": "2026-06-12T15:07:53Z",
+  "modified": "2026-06-12T15:07:56Z",
   "published": "2026-06-12T15:07:53Z",
   "aliases": [
     "CVE-2026-28980"
@@ -46,6 +46,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/apple/swift-nio"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apple/swift-nio/releases/tag/2.100.0"
     }
   ],
   "database_specific": {
