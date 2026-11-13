@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2237-5r9w-vm8j",
-  "modified": "2025-02-07T20:50:20Z",
+  "modified": "2025-02-07T20:50:21Z",
   "published": "2025-02-07T20:50:20Z",
   "aliases": [],
   "summary": "Connect-CMS information that is restricted to viewing is visible",
@@ -44,6 +44,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/opensource-workshop/connect-cms"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/opensource-workshop/connect-cms/releases/tag/v1.8.4"
     }
   ],
   "database_specific": {
