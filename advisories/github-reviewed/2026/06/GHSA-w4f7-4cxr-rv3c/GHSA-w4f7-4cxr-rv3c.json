@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w4f7-4cxr-rv3c",
-  "modified": "2026-11-12T16:42:11Z",
+  "modified": "2026-11-12T16:42:13Z",
   "published": "2026-06-08T18:31:51Z",
   "aliases": [
     "CVE-2026-43966"
@@ -88,8 +88,16 @@
       "url": "https://cna.erlef.org/cves/CVE-2026-43966.html"
     },
     {
+      "type": "WEB",
+      "url": "https://github.com/ninenines/cowboy/releases/tag/2.16.0"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/ninenines/cowlib"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ninenines/gun/releases/tag/2.4.0"
     },
     {
       "type": "WEB",
