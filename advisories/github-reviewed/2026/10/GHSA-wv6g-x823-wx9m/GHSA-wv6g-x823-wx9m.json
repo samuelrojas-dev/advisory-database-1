@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wv6g-x823-wx9m",
-  "modified": "2026-10-15T18:21:35Z",
+  "modified": "2026-11-12T06:38:41Z",
   "published": "2026-10-15T18:21:35Z",
   "aliases": [
     "CVE-2026-64672"
@@ -51,6 +51,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/gruntwork-io/terragrunt"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gruntwork-io/terragrunt/releases/tag/v1.1.1"
     }
   ],
   "database_specific": {
