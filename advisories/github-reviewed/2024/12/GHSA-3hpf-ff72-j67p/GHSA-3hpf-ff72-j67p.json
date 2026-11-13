@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3hpf-ff72-j67p",
-  "modified": "2024-12-06T21:24:30Z",
+  "modified": "2024-12-09T10:40:08Z",
   "published": "2024-12-06T21:24:30Z",
   "aliases": [],
   "summary": "shared_preferences_android vulnerability",
@@ -48,6 +48,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/flutter/packages"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/flutter/packages/releases/tag/shared_preferences_android-v2.3.4"
     }
   ],
   "database_specific": {
