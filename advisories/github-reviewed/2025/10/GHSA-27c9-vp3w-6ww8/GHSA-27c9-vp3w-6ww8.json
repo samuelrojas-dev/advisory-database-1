@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-27c9-vp3w-6ww8",
-  "modified": "2025-10-21T18:03:16Z",
+  "modified": "2025-10-21T18:03:17Z",
   "published": "2025-10-21T18:03:16Z",
   "aliases": [],
   "summary": "Shopware exposes sensitive user information via CSV export mapping",
@@ -102,6 +102,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/shopware/shopware"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/shopware/shopware/releases/tag/v6.7.3.1"
     }
   ],
   "database_specific": {
