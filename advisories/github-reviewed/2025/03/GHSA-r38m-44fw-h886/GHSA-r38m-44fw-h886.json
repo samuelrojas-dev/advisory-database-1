@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r38m-44fw-h886",
-  "modified": "2025-03-03T20:22:19Z",
+  "modified": "2025-03-03T20:22:20Z",
   "published": "2025-03-03T20:22:19Z",
   "aliases": [
     "CVE-2025-27498"
@@ -54,6 +54,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/RustCrypto/AEADs"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RustCrypto/AEADs/releases/tag/ascon-aead-v0.4.3"
     }
   ],
   "database_specific": {
