@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2m4f-cg75-76w2",
-  "modified": "2025-12-09T16:32:08Z",
+  "modified": "2025-12-09T16:32:10Z",
   "published": "2025-12-08T21:30:39Z",
   "aliases": [
     "CVE-2025-66470"
@@ -54,6 +54,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/zauberzeug/nicegui"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/zauberzeug/nicegui/releases/tag/v3.4.0"
     }
   ],
   "database_specific": {
