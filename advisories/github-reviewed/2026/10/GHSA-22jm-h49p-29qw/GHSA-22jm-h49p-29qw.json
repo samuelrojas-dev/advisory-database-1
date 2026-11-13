@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-22jm-h49p-29qw",
-  "modified": "2026-10-20T18:26:54Z",
+  "modified": "2026-10-20T18:26:55Z",
   "published": "2026-10-20T18:26:54Z",
   "aliases": [
     "CVE-2026-111767"
@@ -51,6 +51,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/modelcontextprotocol/typescript-sdk"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/1.32.0"
     }
   ],
   "database_specific": {
