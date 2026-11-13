@@ -82,6 +82,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/parse-community/parse-server"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/parse-community/parse-server/releases/tag/8.6.60"
     }
   ],
   "database_specific": {
