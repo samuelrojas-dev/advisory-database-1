@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ffqp-3677-6hc6",
-  "modified": "2026-11-13T12:31:40Z",
+  "modified": "2026-11-14T21:31:47Z",
   "published": "2026-11-13T12:31:40Z",
   "aliases": [
     "CVE-2026-128240"
@@ -50,6 +50,10 @@
     {
       "type": "WEB",
       "url": "https://www.vulncheck.com/advisories/gpac-through-26.07.0-use-after-free-in-gf-sg-proto-del-during-scene-teardown"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/14/14"
     }
   ],
   "database_specific": {
