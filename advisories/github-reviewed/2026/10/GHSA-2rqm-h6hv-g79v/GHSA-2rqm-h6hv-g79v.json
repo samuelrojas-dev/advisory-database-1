@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2rqm-h6hv-g79v",
-  "modified": "2026-10-23T20:55:31Z",
+  "modified": "2026-10-23T20:55:33Z",
   "published": "2026-10-23T20:55:31Z",
   "aliases": [],
   "summary": "odf-kit has HTML injection leading to XSS in odsToHtml() via unescaped style attribute values",
@@ -45,6 +45,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/GitHubNewbie0/odf-kit"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/GitHubNewbie0/odf-kit/releases/tag/v0.14.2"
     }
   ],
   "database_specific": {
