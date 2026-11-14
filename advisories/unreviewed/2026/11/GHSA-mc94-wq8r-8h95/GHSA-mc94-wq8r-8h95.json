@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mc94-wq8r-8h95",
-  "modified": "2026-11-13T18:32:33Z",
+  "modified": "2026-11-14T00:31:42Z",
   "published": "2026-11-13T18:32:33Z",
   "aliases": [
     "CVE-2026-124723"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/0r8dv4ytw5mkhrozlg7mgb9h6z5y7hpn"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/13/10"
     }
   ],
   "database_specific": {
