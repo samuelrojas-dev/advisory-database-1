@@ -75,6 +75,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/eclipse-kura/kura/releases/tag/KURA_5.6.3_RELEASE"
+    },
+    {
+      "type": "WEB",
       "url": "https://gitlab.eclipse.org/security/cve-assignment/-/work_items/429"
     }
   ],
