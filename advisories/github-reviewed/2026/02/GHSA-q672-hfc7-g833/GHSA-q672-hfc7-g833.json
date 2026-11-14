@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q672-hfc7-g833",
-  "modified": "2026-02-12T14:20:10Z",
+  "modified": "2026-02-12T14:20:11Z",
   "published": "2026-02-10T12:30:28Z",
   "aliases": [
     "CVE-2026-23906"
@@ -43,6 +43,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/apache/druid"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/druid/releases/tag/druid-36.0.0"
     },
     {
       "type": "WEB",
