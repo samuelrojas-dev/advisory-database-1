@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-253c-mchw-3w2r",
-  "modified": "2026-09-29T17:57:56Z",
+  "modified": "2026-11-02T18:55:26Z",
   "published": "2026-09-29T17:57:56Z",
   "aliases": [],
   "summary": "markdown-it linkify: true has two quadratic paths, so a few hundred KB of markdown blocks the event loop for tens of seconds",
@@ -75,6 +75,14 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/markdown-it/markdown-it"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/markdown-it/markdown-it/releases/tag/14.3.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/markdown-it/markdown-it/releases/tag/15.0.1"
     }
   ],
   "database_specific": {
