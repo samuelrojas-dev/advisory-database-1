@@ -59,6 +59,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/trpc/trpc/blob/8cef54eaf95d8abc8484fe1d454b6620eeb57f2f/packages/server/src/adapters/ws.ts#L171"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/trpc/trpc/releases/tag/v11.1.1"
     }
   ],
   "database_specific": {
