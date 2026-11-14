@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2gpf-2492-q9jh",
-  "modified": "2026-10-08T19:36:27Z",
+  "modified": "2026-10-08T19:36:29Z",
   "published": "2026-10-08T19:36:26Z",
   "aliases": [
     "CVE-2026-61435"
@@ -62,6 +62,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/MervinPraison/PraisonAI"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MervinPraison/PraisonAI/releases/tag/v4.6.78"
     },
     {
       "type": "WEB",
