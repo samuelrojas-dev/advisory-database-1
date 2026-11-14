@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2h46-8gf5-fmxv",
-  "modified": "2024-09-04T18:03:26Z",
+  "modified": "2024-09-04T18:03:27Z",
   "published": "2024-09-04T18:03:26Z",
   "aliases": [
     "CVE-2024-45052"
@@ -38,6 +38,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/ethyca/fides"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ethyca/fides/releases/tag/2.44.0"
     }
   ],
   "database_specific": {
