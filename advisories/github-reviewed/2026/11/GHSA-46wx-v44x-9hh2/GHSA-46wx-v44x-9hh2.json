@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-46wx-v44x-9hh2",
-  "modified": "2026-11-12T23:31:25Z",
+  "modified": "2026-11-12T23:31:26Z",
   "published": "2026-11-12T23:31:25Z",
   "aliases": [
     "CVE-2026-126355"
@@ -51,6 +51,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/honojs/hono/releases/tag/v4.13.16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://html.spec.whatwg.org/multipage/links.html#hyperlink-auditing"
     }
   ],
   "database_specific": {
