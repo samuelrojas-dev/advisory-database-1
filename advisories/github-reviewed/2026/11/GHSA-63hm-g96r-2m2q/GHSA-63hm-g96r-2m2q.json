@@ -1,17 +1,17 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-63hm-g96r-2m2q",
-  "modified": "2026-11-13T18:54:31Z",
+  "modified": "2026-11-13T18:54:33Z",
   "published": "2026-11-13T18:54:31Z",
   "aliases": [
     "CVE-2026-128083"
   ],
-  "summary": "Laravel: Task Output Injection - Concurrency Process",
-  "details": "### Summary\n\nIf a concurrency task prints user-controlled text, an attacker can forge the framework's internal result message and achieve remote code execution in certain conditions\n\n### Pre-reqs\n\nInsecure code and insecure handling of user provided input (devs trust user-provided input) :\n\n1. App has a route that reaches Concurrency::run() (Not by default, it requires app code)\n\n2. The task writes user-controlled data to stdout (echo/print/`dd` of input, hand-built JSON via string concat, passthrough of tool output), and the user-controlled bytes can be made to start the child's stdout and form a complete JSON document followed by \\x1f\\x8b  (Not by default, requires the specific coding pattern in the app code)\n\n### Patches\n* 13.40.0\n* 12.71.0",
+  "summary": "Laravel: Remote Code Execution via Task Output Injection in Concurrency Process",
+  "details": "### Summary\n\nRemote Code Execution (RCE) is possible in the concurrency process driver of laravel/framework. The parent process unserializes attacker-controlled JSON received from a child process's stdout. An application is vulnerable if any route passes user-controlled data to a concurrent task that echoes that data to stdout, allowing exploitation via a single HTTP request.\n\n### Attack Requirements\n\n1. The application must have a route that invokes ```Concurrency::run()``` using the process driver (process driver is the framework default).\n2. The concurrent task must write user-controlled data to stdout (e.g., via echo, print, dd(), or passing tool output directly).\n3. The attacker must be able to inject a payload that forms a valid JSON document followed by the Gzip magic bytes (\\x1f\\x8b).\n\n### Vulnerable Versions\n\n* v13.0.0 through v13.39.x\n* Affected v12.x versions (fixed in v12.71.0)\n\n### Patches\n * v13.40.0\n * v12.71.0",
   "severity": [
     {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:L/VA:L/SC:L/SI:L/SA:L"
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H"
     }
   ],
   "affected": [
@@ -88,7 +88,7 @@
     "cwe_ids": [
       "CWE-502"
     ],
-    "severity": "LOW",
+    "severity": "CRITICAL",
     "github_reviewed": true,
     "github_reviewed_at": "2026-11-13T18:54:31Z",
     "nvd_published_at": null
