@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g9ww-x58f-9g6m",
-  "modified": "2026-03-26T19:49:27Z",
+  "modified": "2026-03-26T19:49:28Z",
   "published": "2026-03-26T19:49:27Z",
   "aliases": [],
   "summary": "Contrast BadAML injection allows arbitrary code execution",
@@ -49,6 +49,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/edgelesssys/contrast"
+    },
+    {
+      "type": "WEB",
+      "url": "https://katexochen.aro.bz/posts/badaml"
     }
   ],
   "database_specific": {
