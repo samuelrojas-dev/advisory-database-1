@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hjhf-gpg9-qqfj",
-  "modified": "2026-11-13T15:31:35Z",
+  "modified": "2026-11-15T03:30:43Z",
   "published": "2026-11-11T15:31:05Z",
   "aliases": [
     "CVE-2026-119618"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://bugs.gentoo.org/986161"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2567318"
     },
     {
       "type": "WEB",
