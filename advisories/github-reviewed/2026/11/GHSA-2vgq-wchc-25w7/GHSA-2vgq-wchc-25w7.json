@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2vgq-wchc-25w7",
-  "modified": "2026-11-10T15:57:46Z",
+  "modified": "2026-11-10T15:57:48Z",
   "published": "2026-11-10T15:57:46Z",
   "aliases": [
     "CVE-2026-118776"
@@ -52,12 +52,24 @@
       "url": "https://github.com/digitalbazaar/forge/commit/81774ff99e2da64aec9a43591df45a360040c136"
     },
     {
+      "type": "WEB",
+      "url": "https://cwe.mitre.org/data/definitions/354.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/C2SP/wycheproof/blob/master/testvectors_v1/aes_cbc_pkcs5_test.json"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/digitalbazaar/forge"
     },
     {
       "type": "WEB",
       "url": "https://github.com/digitalbazaar/forge/releases/tag/v1.4.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.rfc-editor.org/rfc/rfc5652#section-6.3"
     }
   ],
   "database_specific": {
