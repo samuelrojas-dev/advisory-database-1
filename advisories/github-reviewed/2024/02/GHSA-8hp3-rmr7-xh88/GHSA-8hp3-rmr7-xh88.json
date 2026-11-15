@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8hp3-rmr7-xh88",
-  "modified": "2026-03-04T01:57:19Z",
+  "modified": "2026-03-17T05:06:16Z",
   "published": "2024-02-17T06:30:35Z",
   "aliases": [
     "CVE-2024-21497"
@@ -49,12 +49,12 @@
       "url": "https://blog.trailofbits.com/2023/09/18/security-flaws-in-an-sso-plugin-for-caddy"
     },
     {
-      "type": "WEB",
-      "url": "https://security.snyk.io/vuln/SNYK-GOLANG-GITHUBCOMGREENPAUCADDYSECURITY-6249861"
+      "type": "PACKAGE",
+      "url": "https://github.com/greenpau/caddy-security"
     },
     {
-      "type": "PACKAGE",
-      "url": "github.com/greenpau/caddy-security"
+      "type": "WEB",
+      "url": "https://security.snyk.io/vuln/SNYK-GOLANG-GITHUBCOMGREENPAUCADDYSECURITY-6249861"
     }
   ],
   "database_specific": {
