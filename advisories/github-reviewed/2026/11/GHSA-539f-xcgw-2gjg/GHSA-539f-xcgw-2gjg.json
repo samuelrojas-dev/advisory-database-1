@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-539f-xcgw-2gjg",
-  "modified": "2026-11-12T22:44:16Z",
+  "modified": "2026-11-12T22:44:17Z",
   "published": "2026-11-12T22:44:15Z",
   "aliases": [
     "CVE-2026-126349"
@@ -55,6 +55,18 @@
     {
       "type": "WEB",
       "url": "https://github.com/sporkmonger/addressable/releases/tag/addressable-2.9.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.rfc-editor.org/rfc/rfc3454#appendix-C.8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.rfc-editor.org/rfc/rfc3491"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.unicode.org/reports/tr36"
     }
   ],
   "database_specific": {
