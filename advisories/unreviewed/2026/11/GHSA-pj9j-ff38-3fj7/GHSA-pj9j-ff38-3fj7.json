@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pj9j-ff38-3fj7",
+  "modified": "2026-11-16T15:30:48Z",
+  "published": "2026-11-16T15:30:47Z",
+  "aliases": [
+    "CVE-2026-129870"
+  ],
+  "details": "Rocboss paopao-ce 0.2.0 through 0.6.0-alpha.3 contains a path traversal vulnerability in LocalOSS DeleteObject that allows authenticated users to delete arbitrary files by submitting crafted media values. Attackers can send dot-dot-slash sequences in the avatar or media content to POST /v1/user/avatar or POST /v1/post/comment, deleting server-writable files including configuration and data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129870"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rocboss/paopao-ce"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rocboss/paopao-ce/blob/v0.6.0-alpha.3/internal/dao/storage/localoss.go#L149-L151"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rocboss/paopao-ce/blob/v0.6.0-alpha.3/internal/servants/web/core.go#L361-L371"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vul.yulun.ac.cn/20261116/paopao-ce"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/rocboss-paopao-ce-0.2.0-through-0.6.0-alpha.3-path-traversal-in-localoss-file-deletion"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-16T15:17:25Z"
+  }
+}

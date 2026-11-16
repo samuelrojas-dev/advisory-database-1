@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mgcx-hxxw-4q57",
-  "modified": "2026-11-14T00:31:44Z",
+  "modified": "2026-11-16T15:30:35Z",
   "published": "2026-11-14T00:31:44Z",
   "aliases": [
     "CVE-2026-124021"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://www.vulncheck.com/advisories/control-web-panel-authorization-bypass-via-oauth-authorization-codes"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/blog/control-web-panel-recovery-code-rce"
     }
   ],
   "database_specific": {
