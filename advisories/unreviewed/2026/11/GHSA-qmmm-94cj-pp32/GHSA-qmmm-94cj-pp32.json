@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qmmm-94cj-pp32",
-  "modified": "2026-11-13T15:31:32Z",
+  "modified": "2026-11-16T03:31:07Z",
   "published": "2026-11-10T21:34:25Z",
   "aliases": [
     "CVE-2026-99288"
@@ -29,6 +29,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/eb8a2d156f2c1d862fffdfd1b3432bfbcd939879"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/15/2"
     }
   ],
   "database_specific": {
