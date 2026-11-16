@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gpwp-5797-mjff",
-  "modified": "2026-11-13T18:47:17Z",
+  "modified": "2026-11-13T18:47:19Z",
   "published": "2026-11-13T18:47:17Z",
   "aliases": [
     "CVE-2026-128081"
@@ -62,6 +62,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/LuckyPennySoftware/AutoMapper/commit/aee81b50574c3c7005283cca2b2396e295bd8ed9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LuckyPennySoftware/AutoMapper/commit/bdbbf5967d20d28e611ab65de1d96d1047a95ab9"
     },
     {
       "type": "PACKAGE",
