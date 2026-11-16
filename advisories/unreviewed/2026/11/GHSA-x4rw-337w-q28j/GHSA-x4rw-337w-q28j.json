@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x4rw-337w-q28j",
+  "modified": "2026-11-16T09:30:41Z",
+  "published": "2026-11-16T09:30:41Z",
+  "aliases": [
+    "CVE-2026-105925"
+  ],
+  "details": "A denial of service vulnerability in the Qt QXmlSimpleReader class of the Qt 5 Core Compatibility APIs module (Qt 6) and the Qt XML module (Qt 5).",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:U/V:X/RE:X/U:Green"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105925"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qt5compat/+/761591"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qt5compat/+/768372"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qt5compat/+/768810"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codereview.qt-project.org/c/qt/qt5compat/+/777950"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.qt.io/security-advisories?search=CVE-2026-105925"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-776"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-16T08:16:48Z"
+  }
+}
