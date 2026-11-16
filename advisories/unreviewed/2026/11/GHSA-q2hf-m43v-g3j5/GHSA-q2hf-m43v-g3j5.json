@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q2hf-m43v-g3j5",
-  "modified": "2026-11-16T12:31:41Z",
+  "modified": "2026-11-16T21:31:33Z",
   "published": "2026-11-16T12:31:41Z",
   "aliases": [
     "CVE-2026-63245"
@@ -25,7 +25,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-269"
+    ],
     "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
