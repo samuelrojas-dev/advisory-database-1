@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jgqw-w3x2-9h6q",
+  "modified": "2026-11-16T12:31:41Z",
+  "published": "2026-11-16T12:31:40Z",
+  "aliases": [
+    "CVE-2026-129784"
+  ],
+  "details": "The httpx Ruby gem parses JSON response bodies through its transcoder layer. HTTPX::Response#json delegates to Transcoder::JSON.decode, and when the oj gem is loaded and multi_json is absent, the decoder falls back to json_load, which calls Oj.load(response.to_s) with no mode option. Oj.load defaults to :object mode, in which a response document can allocate any already-loaded Ruby class (\"^o\":\"ClassName\") and set its instance variables, or resolve a class or module reference (\"^c\":\"Name\"). An attacker who controls, or can influence, the URL an application fetches with HTTPX.get(url).json therefore controls object instantiation in the victim process. With a matching gadget chain, this issue can potentially cause remote code execution. Affects httpx 1.9.0; fixed in 1.9.1.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129784"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HoneyryderChuck/httpx/commit/eeb785d3250eee9379494fb62c37c315a31e327c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HoneyryderChuck/httpx"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/HoneyryderChuck/httpx/releases/tag/v1.9.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ohler55/oj/blob/develop/pages/Security.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/os85/httpx"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/os85/httpx/-/commit/eeb785d3250eee9379494fb62c37c315a31e327c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rubygems.org/gems/httpx"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-16T11:16:45Z"
+  }
+}
