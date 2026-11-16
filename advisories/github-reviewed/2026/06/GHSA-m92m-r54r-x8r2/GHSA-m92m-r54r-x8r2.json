@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m92m-r54r-x8r2",
-  "modified": "2026-06-26T22:15:47Z",
+  "modified": "2026-06-26T22:15:48Z",
   "published": "2026-06-26T22:15:47Z",
   "aliases": [
     "CVE-2026-49287"
@@ -66,6 +66,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-49287"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/statamic/cms/commit/68d2eab04b74318a6607910e428af21fa1196ce4"
     },
     {
       "type": "PACKAGE",
