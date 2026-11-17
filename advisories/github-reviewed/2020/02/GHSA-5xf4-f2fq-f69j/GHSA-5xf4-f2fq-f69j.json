@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5xf4-f2fq-f69j",
-  "modified": "2023-09-08T22:40:47Z",
+  "modified": "2023-09-08T22:40:49Z",
   "published": "2020-02-14T23:10:16Z",
   "aliases": [
     "CVE-2019-10773"
@@ -73,7 +73,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://snyk.io/vuln/SNYK-JS-YARN-537806,"
+      "url": "https://snyk.io/vuln/SNYK-JS-YARN-537806"
     }
   ],
   "database_specific": {
