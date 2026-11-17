@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pj7m-g53m-7638",
-  "modified": "2025-11-19T14:25:32Z",
+  "modified": "2025-11-19T14:25:36Z",
   "published": "2018-09-13T15:49:56Z",
   "aliases": [
     "CVE-2018-14041"
@@ -190,6 +190,44 @@
       "package": {
         "ecosystem": "Maven",
         "name": "org.webjars:bootstrap"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.1.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.webjars.npm:bootstrap"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.1.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.webjars.bower:bootstrap"
       },
       "ranges": [
         {
