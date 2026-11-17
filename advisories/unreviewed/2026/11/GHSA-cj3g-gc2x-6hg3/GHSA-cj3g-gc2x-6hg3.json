@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cj3g-gc2x-6hg3",
+  "modified": "2026-11-17T21:32:05Z",
+  "published": "2026-11-17T21:32:05Z",
+  "aliases": [
+    "CVE-2026-82037"
+  ],
+  "details": "Bludit through 3.22.0 contains a missing authorization vulnerability that allows authenticated low-privileged users to modify the site logo by calling unprotected AJAX endpoints. Attackers with Author or Editor roles can send requests to logo-upload.php or logo-remove.php under /admin/ajax/ to replace the site logo with an uploaded image or delete it.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82037"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bludit/bludit/pull/1810"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bludit/bludit/commit/b4c7226354de8e1ae6a0fbb344ad5772b6446fc6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bludit/bludit/blob/3.22.0/bl-kernel/ajax/logo-remove.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bludit/bludit/blob/3.22.0/bl-kernel/boot/admin.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bludit-through-3.22.0-missing-authorization-via-logo-upload-and-logo-remove-ajax-endpoints"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-17T20:17:56Z"
+  }
+}

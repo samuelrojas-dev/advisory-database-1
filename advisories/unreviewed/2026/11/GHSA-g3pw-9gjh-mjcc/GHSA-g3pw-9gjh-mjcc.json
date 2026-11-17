@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g3pw-9gjh-mjcc",
-  "modified": "2026-11-13T18:32:36Z",
+  "modified": "2026-11-17T21:31:46Z",
   "published": "2026-11-13T18:32:36Z",
   "aliases": [
     "CVE-2026-129170"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/vastsa/FileCodeBoxFronted/commit/4c40406d366af1583a3ba2327366b7a62d765537"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Wu-Yulun/vul-reports/blob/master/20261027/filecodebox/readme.zh-CN.md"
     },
     {
       "type": "WEB",

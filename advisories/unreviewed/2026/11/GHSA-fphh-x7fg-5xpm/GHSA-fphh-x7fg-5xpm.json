@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fphh-x7fg-5xpm",
+  "modified": "2026-11-17T21:32:02Z",
+  "published": "2026-11-17T21:32:02Z",
+  "aliases": [
+    "CVE-2026-130857"
+  ],
+  "details": "EveryDocs Core before 1.6.1 contains an authorization bypass vulnerability that allows authenticated users to access other users' records through unscoped Model.find(params[:id]) lookups in multiple controllers. Self-registered attackers can enumerate sequential ids to read, modify, or delete other users' documents and stored files, and rename or delete their folders, tags and people.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonashellmann/everydocs-core/security/advisories/GHSA-g83j-767p-v5w7"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130857"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonashellmann/everydocs-core/commit/4b6e1a79baae44c479505674f9354a9da0906f4d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonashellmann/everydocs-core/blob/v1.6.0/app/controllers/documents_controller.rb#L110-L140"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jonashellmann/everydocs-core/releases/tag/v1.6.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/everydocs-core-before-1.6.1-authorization-bypass-via-unscoped-record-lookups"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-17T20:17:51Z"
+  }
+}

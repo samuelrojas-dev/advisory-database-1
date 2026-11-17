@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qv5f-w894-356j",
-  "modified": "2026-11-12T21:31:27Z",
+  "modified": "2026-11-17T21:31:35Z",
   "published": "2026-11-12T21:31:27Z",
   "aliases": [
     "CVE-2024-21963"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "http://www.openwall.com/lists/oss-security/2026/11/10/21"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/17/2"
     },
     {
       "type": "WEB",

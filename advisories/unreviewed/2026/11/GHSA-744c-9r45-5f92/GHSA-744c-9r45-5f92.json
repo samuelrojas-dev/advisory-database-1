@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-744c-9r45-5f92",
-  "modified": "2026-11-13T18:32:36Z",
+  "modified": "2026-11-17T21:31:46Z",
   "published": "2026-11-13T18:32:36Z",
   "aliases": [
     "CVE-2026-129168"
@@ -29,6 +29,14 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/Jinnrry/PMail/pull/374"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jinnrry/PMail/commit/cdde761da40f2a98971901a6599d8da0ebcb2bb1"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/Jinnrry/PMail/blob/d6815e481c72dc142ebfa478456f4a0e6c069097/server/controllers/attachments.go#L13-L30"
     },
     {
@@ -38,6 +46,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/Jinnrry/PMail/blob/d6815e481c72dc142ebfa478456f4a0e6c069097/server/services/detail/detail.go#L49-L58"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Jinnrry/PMail/releases/tag/v2.9.9"
     },
     {
       "type": "WEB",

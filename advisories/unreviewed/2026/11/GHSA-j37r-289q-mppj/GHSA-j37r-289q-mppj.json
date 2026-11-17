@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j37r-289q-mppj",
-  "modified": "2026-11-17T18:31:56Z",
+  "modified": "2026-11-17T21:31:55Z",
   "published": "2026-11-17T18:31:56Z",
   "aliases": [
     "CVE-2026-21605"
@@ -29,7 +29,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-22"
+    ],
     "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-84qh-vhh5-hpr4",
+  "modified": "2026-11-17T21:31:57Z",
+  "published": "2026-11-17T21:31:57Z",
+  "aliases": [
+    "CVE-2026-130835"
+  ],
+  "details": "Storyden before 1.26.17 contains a missing authorization vulnerability in the AccountRemoveRole handler that allows non-administrator users with MANAGE_ROLES to remove administrator roles. Attackers can send DELETE requests to the account roles endpoint to demote other administrators, potentially leaving the instance with no administrator.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/Southclaws/storyden/security/advisories/GHSA-c96v-r2gq-g68p"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130835"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Southclaws/storyden/commit/d4baeb8985798fab11a4cf6516d6bcdc8735e0ec"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Southclaws/storyden/blob/v1.26.16/app/transports/http/bindings/accounts.go#L644-L684"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Southclaws/storyden/releases/tag/v1.26.17"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/storyden-before-1.26.17-missing-authorization-via-accountremoverole-administrator-role-removal"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-17T20:17:47Z"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f5q8-xqg9-97x8",
+  "modified": "2026-11-17T21:32:05Z",
+  "published": "2026-11-17T21:32:04Z",
+  "aliases": [
+    "CVE-2026-130874"
+  ],
+  "details": "Seerr before 3.5.2 contains an uncontrolled resource consumption vulnerability that allows unauthenticated attackers to exhaust disk space through unnormalized /imageproxy cache keys. Attackers can request the same TMDB image using many equivalent dot-segment path spellings, storing unlimited duplicate copies that fill the shared SQLite configuration volume and break logins and requests.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/seerr-team/seerr/security/advisories/GHSA-849x-56wc-5rrv"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130874"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/seerr-team/seerr/commit/66d31daf315ed952b301d6cf1874f1f1b2eaf516"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/seerr-team/seerr/blob/v3.5.1/server/lib/imageproxy.ts#L337-L339"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/seerr-before-3.5.2-unauthenticated-disk-exhaustion-via-imageproxy-cache-keys"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-17T20:17:54Z"
+  }
+}

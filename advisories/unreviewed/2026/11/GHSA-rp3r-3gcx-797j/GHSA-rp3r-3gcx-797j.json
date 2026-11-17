@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rp3r-3gcx-797j",
+  "modified": "2026-11-17T21:32:05Z",
+  "published": "2026-11-17T21:32:05Z",
+  "aliases": [
+    "CVE-2026-130873"
+  ],
+  "details": "ep3-bs through 1.9.1b contains an improper authorization vulnerability that allows staff users with only user management privilege to delete administrator accounts. Authenticated assistant accounts can invoke the backend UserController deleteAction against administrator targets to remove or mark them deleted, locking administrators out.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-130873"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tkrebs/ep3-bs/issues/703"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tkrebs/ep3-bs/commit/7ff1f498b0223f481864edfaca3c4857eeb72860"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tkrebs/ep3-bs/blob/1.9.1b/module/Backend/src/Backend/Controller/UserController.php#L211-L254"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ep3-bs-through-1.9-1b-improper-authorization-via-usercontroller-deleteaction"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-17T20:17:53Z"
+  }
+}
