@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r3wq-9jj5-78cc",
-  "modified": "2026-11-13T12:31:33Z",
+  "modified": "2026-11-17T18:31:27Z",
   "published": "2026-11-13T12:31:33Z",
   "aliases": [
     "CVE-2026-126953"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://www.cudy.com/en-us/pages/download-center/tr3000-1-0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cudy.com/pages/security-advisory/cudy-sa-26-11-yhix-9-s"
     },
     {
       "type": "WEB",

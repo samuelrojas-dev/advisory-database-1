@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cv2f-54jp-59ch",
-  "modified": "2026-11-13T18:32:36Z",
+  "modified": "2026-11-17T18:31:32Z",
   "published": "2026-11-13T18:32:36Z",
   "aliases": [
     "CVE-2026-129162"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/dromara/free-fs/issues/28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Wu-Yulun/vul-reports/blob/master/20261024/free-fs/readme.zh-CN.md"
     },
     {
       "type": "WEB",

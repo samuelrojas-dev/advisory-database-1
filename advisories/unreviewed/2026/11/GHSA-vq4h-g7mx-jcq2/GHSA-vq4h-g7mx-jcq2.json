@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vq4h-g7mx-jcq2",
-  "modified": "2026-11-13T18:32:36Z",
+  "modified": "2026-11-17T18:31:32Z",
   "published": "2026-11-13T18:32:36Z",
   "aliases": [
     "CVE-2026-129166"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/keephq/keep/issues/6902"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Wu-Yulun/vul-reports/blob/master/20261030/keephq_keep/readme.md"
     },
     {
       "type": "WEB",

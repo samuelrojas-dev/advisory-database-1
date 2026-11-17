@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g6hm-9f8q-5ghc",
-  "modified": "2026-11-13T12:31:43Z",
+  "modified": "2026-11-17T18:31:27Z",
   "published": "2026-11-13T12:31:43Z",
   "aliases": [
     "CVE-2026-75489"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://www.cudy.com/en-us/pages/download-center/tr3000-1-0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cudy.com/pages/security-advisory/cudy-sa-26-11-zmlieb"
     },
     {
       "type": "WEB",
