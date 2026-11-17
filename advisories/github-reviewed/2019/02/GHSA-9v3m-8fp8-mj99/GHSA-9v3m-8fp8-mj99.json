@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9v3m-8fp8-mj99",
-  "modified": "2026-06-02T22:01:57Z",
+  "modified": "2026-06-02T22:01:58Z",
   "published": "2019-02-22T20:54:47Z",
   "aliases": [
     "CVE-2019-8331"
@@ -188,6 +188,82 @@
     },
     {
       "package": {
+        "ecosystem": "Maven",
+        "name": "org.webjars:bootstrap"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.webjars:bootstrap"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "twbs/bootstrap"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "twbs/bootstrap"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.3.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
         "ecosystem": "RubyGems",
         "name": "twitter-bootstrap-rails"
       },
@@ -208,7 +284,7 @@
     {
       "package": {
         "ecosystem": "Maven",
-        "name": "org.webjars:bootstrap"
+        "name": "org.webjars.npm:bootstrap"
       },
       "ranges": [
         {
@@ -227,7 +303,7 @@
     {
       "package": {
         "ecosystem": "Maven",
-        "name": "org.webjars:bootstrap"
+        "name": "org.webjars.npm:bootstrap"
       },
       "ranges": [
         {
@@ -245,8 +321,8 @@
     },
     {
       "package": {
-        "ecosystem": "Packagist",
-        "name": "twbs/bootstrap"
+        "ecosystem": "Maven",
+        "name": "org.webjars.bower:bootstrap"
       },
       "ranges": [
         {
@@ -264,8 +340,8 @@
     },
     {
       "package": {
-        "ecosystem": "Packagist",
-        "name": "twbs/bootstrap"
+        "ecosystem": "Maven",
+        "name": "org.webjars.bower:bootstrap"
       },
       "ranges": [
         {
@@ -276,6 +352,63 @@
             },
             {
               "fixed": "4.3.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.webjars:bootstrap-sass"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.webjars.npm:bootstrap-sass"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.4.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.webjars.bower:bootstrap-sass"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.3.7"
             }
           ]
         }
