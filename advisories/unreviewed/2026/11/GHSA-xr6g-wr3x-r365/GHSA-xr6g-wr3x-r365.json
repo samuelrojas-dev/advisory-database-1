@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xr6g-wr3x-r365",
+  "modified": "2026-11-18T18:32:03Z",
+  "published": "2026-11-18T18:32:03Z",
+  "aliases": [
+    "CVE-2026-132224"
+  ],
+  "details": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/brave/adblock-resources/pull/355"
+    },
+    {
+      "type": "WEB",
+      "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites"
+    },
+    {
+      "type": "WEB",
+      "url": "https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely"
+    },
+    {
+      "type": "WEB",
+      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites"
+    },
+    {
+      "type": "WEB",
+      "url": "https://news.ycombinator.com/item?id=50524767"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pages.optimizely.com/rs/947-RKE-048/images/Security%20Incident%20Report%20-%20Optimizely%20Web%20Experimentation%20-%20Nov%2017%202026.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://scotthelme.co.uk/reflecting-on-the-optimizely-incident-and-why-we-keep-failing"
+    },
+    {
+      "type": "WEB",
+      "url": "https://status.optimizely.com/incidents/ftw0fh9wx43z"
+    },
+    {
+      "type": "WEB",
+      "url": "https://therecord.media/optimizely-malicious-code-customer-sites"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.thatprivacyguy.com/blog/optimizely-bbc-cnn-consent"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-642"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-18T16:18:15Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vrw3-f386-x9w7",
+  "modified": "2026-11-18T18:31:51Z",
+  "published": "2026-11-18T18:31:51Z",
+  "aliases": [
+    "CVE-2019-25783"
+  ],
+  "details": "Tiny Tiny RSS before commit c68ac04 (2019-03-03) contains an open redirect vulnerability that allows unauthenticated attackers to redirect users through the unvalidated 'return' parameter. Attackers can craft requests to /public.php?op=login with an absolute external URL in 'return', which is placed in the Location header to send victims to attacker-controlled sites. Exploitation evidence was first observed by the Shadowserver Foundation on 2026-02-26.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-25783"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/tt-rss/tt-rss/commit/c68ac04020d85a296c784de18f8def3f365f9f6a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/other/tinytiny-rss-redirect.yaml"
+    },
+    {
+      "type": "WEB",
+      "url": "https://seclists.org/oss-sec/2019/q1/154"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/tiny-tiny-rss-before-c68ac04-open-redirect-via-public-php-return-parameter"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/tiny-tiny-rss-open-redirect-via-public-php-return-parameter"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-601"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-18T16:17:48Z"
+  }
+}

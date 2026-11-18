@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mgmc-hh69-jphw",
+  "modified": "2026-11-18T18:32:05Z",
+  "published": "2026-11-18T18:32:05Z",
+  "aliases": [
+    "CVE-2026-126675"
+  ],
+  "details": "Incorrect default permissions on the folder-level JavaScript directory in Nitro PDF Pro before 26.4 on Windows allow a local low-privileged user to execute JavaScript in the context of another user, including an administrator, via a script planted in %ProgramData%\\Nitro\\PDF Pro\\CV\\JavaScripts that is automatically run when the victim launches the application.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-126675"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.gonitro.com/documentation/release-notes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-276"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-18T17:17:35Z"
+  }
+}
