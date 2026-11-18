@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6g7j-4xh3-xq2q",
-  "modified": "2026-11-18T00:32:02Z",
+  "modified": "2026-11-18T03:30:22Z",
   "published": "2026-11-18T00:32:02Z",
   "aliases": [
     "CVE-2026-114938"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://www.oracle.com/security-alerts/cspunov2026.html"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/17/31"
     }
   ],
   "database_specific": {
