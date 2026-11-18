@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6g7j-4xh3-xq2q",
-  "modified": "2026-11-18T03:30:22Z",
+  "modified": "2026-11-18T06:30:36Z",
   "published": "2026-11-18T00:32:02Z",
   "aliases": [
     "CVE-2026-114938"
@@ -18,6 +18,34 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114938"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Azure/azure-functions-java-worker/issues/909"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/chainguard-dev/cg-skills/pull/17"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/cve-2026-114938"
+    },
+    {
+      "type": "WEB",
+      "url": "https://calif.io/java4shell"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/corretto/corretto-27/blob/27.0.1.1.4/CHANGELOG.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://news.ycombinator.com/item?id=50538240"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
     },
     {
       "type": "WEB",
