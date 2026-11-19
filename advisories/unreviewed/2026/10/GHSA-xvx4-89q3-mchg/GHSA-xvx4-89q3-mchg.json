@@ -1,23 +1,59 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xvx4-89q3-mchg",
-  "modified": "2026-11-02T21:31:44Z",
+  "modified": "2026-11-02T21:32:50Z",
   "published": "2026-10-30T18:32:39Z",
   "aliases": [
     "CVE-2026-119716"
   ],
-  "details": "pybars3 through 0.9.7 contains a code injection vulnerability in pybars/_compiler.py that allows template authors to execute Python code via unescaped bracketed path segments. Attackers can supply Handlebars templates with crafted segments in helper or block arguments to break out of string literals and execute Python in the application process.",
+  "summary": "Code Injection in Pybars3 and Pybars4 leading to RCE",
+  "details": "## Summary:\n**pybars3** through 0.9.7 and **pybars4** through 0.9.13 contain a code injection vulnerability in pybars/_compiler.py that allows template authors to execute Python code via unescaped bracketed path segments. Attackers can supply Handlebars templates with crafted segments in helper or block arguments to break out of string literals and execute Python in the application process.\n\n## Details:\n\n**Pybars3** at least up to the current version **0.9.7** and Pybars4 at least up to the current version **0.9.13** are vulnerable to code injection using `[...]` syntax.\nThe `[...]` syntax is used to provide data keys containing special characters, but it is not properly escaped when inserted into the generated code inside the single-quoted string.\nThis allows a malicious attacker controlling the template string to achieve arbitrary code execution.\n\n**Pybars3** and **Pybars4** are Python implementations of **Handlebars**, which is often considered safe to work with user-supplied templates.\n**Pybars3** is mentioned in the **Handlebars** documentation as a Python implementation of **Handlebars**.\n\nOriginal **Pybars** lacks `[...]` syntax and is **NOT** affected by this vulnerability.\nJavaScript **Handlebars** and other independent implementations are **NOT** affected by this vulnerability.\n\n## Proof of Concept / Exploit:\n\nTemplate to achieve RCE and execute `id` in shell:\n\n```handlebars\n{{#with ['+__import__('os').popen('id').read()+']}}{{/with}}\n```\n\nPoC that outputs the results inside the template:\n\n```python\nfrom pybars import Compiler\ncompiler = Compiler()\ncompiler.compile(\"{{#with ['+str(result.append(__import__('os').popen('id').read()))+']}}{{/with}}\")({})\n```\n\nPoC to output the generated code and verify the injection point:\n\n```python\nfrom pybars import Compiler\ncompiler = Compiler()\nprint(compiler.precompile(\"{{#with ['+str(result.append(__import__('os').popen('id').read()))+']}}{{/with}}\"))\n```\n\n## Impact:\n\nAn attacker can execute arbitrary code in the context of the Python application.",
   "severity": [
     {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
-    },
-    {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pybars3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "0.9.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "pybars4"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "0.9.13"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -40,7 +76,7 @@
       "url": "https://github.com/vladko312/advisories/blob/702e98db9642ece70d9e2150076d8014ffec2db3/pybars3.md"
     },
     {
-      "type": "WEB",
+      "type": "PACKAGE",
       "url": "https://github.com/wbond/pybars3"
     },
     {
