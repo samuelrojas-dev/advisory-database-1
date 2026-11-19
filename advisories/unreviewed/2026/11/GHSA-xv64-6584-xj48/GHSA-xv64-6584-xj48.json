@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xv64-6584-xj48",
+  "modified": "2026-11-19T15:31:16Z",
+  "published": "2026-11-19T15:31:16Z",
+  "aliases": [
+    "CVE-2026-133174"
+  ],
+  "details": "HotGo 2.18.6 through 2.19.0 contains an information disclosure vulnerability that allows authenticated backend users to read other administrators' private letters because the messageIds helper omits the receiver filter. Low-privilege users can call GET /admin/notice/pullMessages, which is exempt from role permission checks via exceptAuth, to retrieve titles, contents and senders of private letters.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133174"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bufanyun/hotgo/issues/238"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bufanyun/hotgo/pull/244"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bufanyun/hotgo/commit/071799a868d362ff205c7e37609f6f27bad757a8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bufanyun/hotgo"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bufanyun/hotgo/blob/90883a337c3b2886e1f567fb01ffc9d121a0e6ad/server/internal/logic/admin/notice.go#L371-L387"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/hotgo-notice-pullmessages-cross-admin-private-letter-disclosure"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/hotgo-2.18.6-through-2.19.0-missing-authorization-via-pullmessages-endpoint"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T15:17:37Z"
+  }
+}

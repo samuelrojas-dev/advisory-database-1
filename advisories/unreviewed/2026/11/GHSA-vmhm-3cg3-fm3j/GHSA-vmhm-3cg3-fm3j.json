@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vmhm-3cg3-fm3j",
-  "modified": "2026-11-10T18:31:54Z",
+  "modified": "2026-11-19T15:31:00Z",
   "published": "2026-11-10T18:31:54Z",
   "aliases": [
     "CVE-2026-99285"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/dc29c0478b8564feb9371e715b5a0016eb8903fd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/suruurism/cve-writeups-and-pocs/blob/main/CVE-2026-99285/CVE-2026-99285.md"
     }
   ],
   "database_specific": {

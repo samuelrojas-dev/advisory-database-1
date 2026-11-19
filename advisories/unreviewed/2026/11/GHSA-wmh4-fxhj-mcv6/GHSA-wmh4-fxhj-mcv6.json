@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wmh4-fxhj-mcv6",
-  "modified": "2026-11-19T12:32:02Z",
+  "modified": "2026-11-19T15:31:05Z",
   "published": "2026-11-19T12:32:02Z",
   "aliases": [
     "CVE-2026-132129"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/lnj6xlwvwno6zrqxocsyszsfdxd76fm2"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/18/8"
     }
   ],
   "database_specific": {

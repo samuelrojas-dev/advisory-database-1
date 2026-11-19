@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xjjr-fvxc-j652",
+  "modified": "2026-11-19T15:31:26Z",
+  "published": "2026-11-19T15:31:26Z",
+  "aliases": [
+    "CVE-2026-99504"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC: audio-graph-card2: Fix use-after-free in audio_graph2_link_c2c()\n\nof_graph_get_next_port() consumes the reference of its prev argument.\nport0 is only borrowed from the caller's iterator, so the call drops a\nreference the function does not own, and port0 is dereferenced again\nafterwards. Pass an extra reference, as graph_count_c2c() does, so the\nreference the callee consumes is the one taken here.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99504"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5ea495bccfd746b063bc6702064f167467717b41"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/85db2c35fd93bc6604e4d7abe4701d6587bc15a3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/fd0dd0ee82ef62b8b4bda1ffceb361946f403404"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T15:18:05Z"
+  }
+}

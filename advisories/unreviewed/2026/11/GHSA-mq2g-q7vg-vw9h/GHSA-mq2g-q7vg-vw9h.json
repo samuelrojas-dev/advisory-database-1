@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mq2g-q7vg-vw9h",
+  "modified": "2026-11-19T15:31:26Z",
+  "published": "2026-11-19T15:31:26Z",
+  "aliases": [
+    "CVE-2026-99496"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ns390/vmcp: Initialize full session info to zero\n\nThe cma_alloc bit as well as the response can contain old data.\ncma_release will not free the kmalloced memory in that case and\nthe response code might leak kernel stack data to CAP_SYS_ADMIN\nusers.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99496"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/041c5072258525fd54a15247e6a59446a34a5a76"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1653ab681d830fcc20d69334f36808765b4de3fd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/35254c6be12fb439be34a67dcba120bcb4542b3f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f63eb4ee4a30fc5d8de07a229d92310e3c8d560c"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T15:18:04Z"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w962-prqr-7927",
+  "modified": "2026-11-19T15:31:24Z",
+  "published": "2026-11-19T15:31:24Z",
+  "aliases": [
+    "CVE-2026-99452"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nwifi: ath9k: delete channel-context timers on deinit\n\nath9k_deinit_channel_context() cancels chanctx_work but does not delete\nthe offchannel and sched timers set up by ath9k_init_channel_context().\nIf either timer fires after deinit (e.g. during driver unload or\nsuspend), it accesses sc->sc_ah which may already be freed by\nath9k_hw_deinit(), causing a use-after-free.\n\nDelete both timers with timer_shutdown_sync() before cancelling the work\nitem.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99452"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/49e05c8d3d8f546a9723e0fca20df02703f9015d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6609261ccf32e95b67b7c762ff23ddd7788114d2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/81394dfb9a7905472957628b560ae894eae3a30f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c2c268ec920867b42ad5a26781f3c0ec426fb897"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T15:17:59Z"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8452-w857-wpmw",
-  "modified": "2026-11-19T09:30:36Z",
+  "modified": "2026-11-19T15:31:04Z",
   "published": "2026-11-19T09:30:36Z",
   "aliases": [
     "CVE-2026-132825"
@@ -25,7 +25,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://bugzilla.suse.com/show_bug.cgi?id=1290919"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/evenomn/CVE-2026-132825"
+    },
+    {
+      "type": "WEB",
       "url": "https://news.ycombinator.com/item?id=50554038"
+    },
+    {
+      "type": "WEB",
+      "url": "https://ubuntu.com/security/CVE-2026-132825"
+    },
+    {
+      "type": "WEB",
+      "url": "https://verialabs.com/ruby2shell"
     },
     {
       "type": "WEB",

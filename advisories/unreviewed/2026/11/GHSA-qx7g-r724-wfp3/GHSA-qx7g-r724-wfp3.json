@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qx7g-r724-wfp3",
+  "modified": "2026-11-19T15:31:24Z",
+  "published": "2026-11-19T15:31:24Z",
+  "aliases": [
+    "CVE-2026-99435"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia: rc: Fix use after free in bpf progs\n\nSince commit dccc0c3ddf8f (\"media: rc: fix race between unregister and\nurb/irq callbacks\"), rcdev->raw is no longer set to NULL after device\nunregister. raw->progs could point to stale data.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/341e2ba83d23b169808b8ccf29d41aee899148fd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4528f92222e7b90b2ea634338657888f63887d7a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/52efde6424420e0cf33df2ba23a8495cc141581f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f95a9f8472f97c30106513fc7494b7abad243949"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T15:17:56Z"
+  }
+}
