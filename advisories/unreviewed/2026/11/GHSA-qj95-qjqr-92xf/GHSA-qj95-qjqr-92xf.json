@@ -6,7 +6,7 @@
   "aliases": [
     "CVE-2026-19194"
   ],
-  "summary": "Add details for affected package and versions for cap/jwt",
+  "summary": "Claims validation bypass in HashiCorp cap",
   "details": "The HashiCorp cap JWT validation library before version 0.14.0 is vulnerable to a claims validation bypass that may cause downstream applications to make authorization decisions using claim values different from those validated. Exploitation requires attacker-controlled claims in a JWT signed by a key trusted by the application. This vulnerability (CVE-2026-19194) is fixed in cap 0.14.0.",
   "severity": [
     {
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "Go",
-        "name": "https://github.com/hashicorp/cap"
+        "name": "github.com/hashicorp/cap"
       },
       "ranges": [
         {
@@ -28,14 +28,11 @@
               "introduced": "0"
             },
             {
-              "fixed": ">= 0.14.0"
+              "fixed": "0.14.0"
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "< 0.14.0"
-      }
+      ]
     }
   ],
   "references": [
@@ -50,6 +47,10 @@
     {
       "type": "WEB",
       "url": "https://discuss.hashicorp.com/t/hcsec-2026-60-cap-jwt-claims-validation-bypass-using-non-canonical-claim-names/78258"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hashicorp/cap/releases/tag/v0.14.0"
     }
   ],
   "database_specific": {
