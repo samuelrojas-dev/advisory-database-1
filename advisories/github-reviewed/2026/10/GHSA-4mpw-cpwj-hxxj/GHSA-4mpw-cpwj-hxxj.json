@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4mpw-cpwj-hxxj",
-  "modified": "2026-11-03T17:06:50Z",
+  "modified": "2026-11-03T17:06:52Z",
   "published": "2026-10-13T20:34:32Z",
   "aliases": [
     "CVE-2026-70197"
@@ -238,6 +238,44 @@
             },
             {
               "fixed": "10.0.14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.NETCore.App.Runtime.Mono.win-x64"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "fixed": "8.0.33"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "Microsoft.NETCore.App.Runtime.Mono.win-x86"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "8.0.0"
+            },
+            {
+              "fixed": "8.0.33"
             }
           ]
         }
