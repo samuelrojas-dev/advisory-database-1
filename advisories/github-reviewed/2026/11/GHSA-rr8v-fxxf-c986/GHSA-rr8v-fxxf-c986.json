@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rr8v-fxxf-c986",
-  "modified": "2026-11-09T21:48:13Z",
+  "modified": "2026-11-09T21:48:15Z",
   "published": "2026-11-09T21:48:13Z",
   "aliases": [
     "CVE-2026-75598"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Maven",
         "name": "com.gradleup.shadow:com.gradleup.shadow.gradle.plugin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "9.6.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.gradleup.shadow:shadow-gradle-plugin"
       },
       "ranges": [
         {
