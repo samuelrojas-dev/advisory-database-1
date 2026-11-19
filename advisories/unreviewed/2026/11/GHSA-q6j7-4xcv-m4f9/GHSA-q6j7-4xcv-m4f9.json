@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q6j7-4xcv-m4f9",
+  "modified": "2026-11-19T21:31:47Z",
+  "published": "2026-11-19T21:31:47Z",
+  "aliases": [
+    "CVE-2026-131191"
+  ],
+  "details": "In Splunk Enterprise versions below 10.4.5, 10.2.9, 10.0.12, and 9.4.17, a user who does not hold the \"admin\" or \"power\" Splunk roles could read private index configuration values for other users through the deployment server Representational State Transfer (REST) API.\nThe deployment server REST API does not limit a supplied repository location to configured deployment repositories before it reads indexes.conf stanzas.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131191"
+    },
+    {
+      "type": "WEB",
+      "url": "https://advisory.splunk.com/advisories/SVD-2026-1103"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T20:17:31Z"
+  }
+}

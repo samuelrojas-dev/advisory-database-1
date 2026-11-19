@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ff5w-vvxc-fm9x",
-  "modified": "2026-10-14T15:32:30Z",
+  "modified": "2026-11-19T21:31:25Z",
   "published": "2026-10-14T15:32:30Z",
   "aliases": [
     "CVE-2026-97205"
