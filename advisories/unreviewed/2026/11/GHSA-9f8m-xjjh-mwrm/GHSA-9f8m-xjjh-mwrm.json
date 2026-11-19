@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9f8m-xjjh-mwrm",
+  "modified": "2026-11-19T18:32:00Z",
+  "published": "2026-11-19T18:32:00Z",
+  "aliases": [
+    "CVE-2026-133306"
+  ],
+  "details": "VideoLAN libaacs 0.7.0 through 0.12.0 contains a stack-based buffer overflow vulnerability in aacs_resolve_path() that allows local attackers to corrupt stack memory via crafted symlinks in disc paths. Attackers can plant a symlink with a long target in an extracted archive, removable media or shared directory, so that strcat() overflows the 1024-byte link buffer when opened, crashing the player or potentially executing code.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133306"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/libaacs"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/libaacs/-/blob/0.12.0/src/file/path.c#L132"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/libaacs/-/blob/0.12.0/src/file/path.c#L97"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/libaacs/-/commit/6bbd2143603b785a9382aa8b20d7f328f7c1400e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/videolan-libaacs-0.7.0-through-0.12.0-stack-buffer-overflow-via-aacs-resolve-path"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-121"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T17:18:51Z"
+  }
+}

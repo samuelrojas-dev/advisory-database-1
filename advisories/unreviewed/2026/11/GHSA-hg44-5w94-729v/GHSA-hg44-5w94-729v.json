@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hg44-5w94-729v",
+  "modified": "2026-11-19T18:32:00Z",
+  "published": "2026-11-19T18:31:59Z",
+  "aliases": [
+    "CVE-2026-131610"
+  ],
+  "details": "In ConnectWise Automate versions prior to\n2026.11, a condition in Web Control Center (WCC2) authorization handling could\nallow an authenticated contact user to access information associated with other\nclients on the same Automate server through API requests. This may result in\ndisclosure of information outside the user’s assigned access scope. The issue\nis limited to information disclosure and does not extend existing modification\nor command execution permissions. This issue is resolved in ConnectWise\nAutomate 2026.11.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131610"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ConnectWise-Advisories/Disclosures/tree/main/CVE-2026-131610"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T17:18:01Z"
+  }
+}

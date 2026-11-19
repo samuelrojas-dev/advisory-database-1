@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hvgq-v239-8qf8",
+  "modified": "2026-11-19T18:31:57Z",
+  "published": "2026-11-19T18:31:57Z",
+  "aliases": [
+    "CVE-2026-133246"
+  ],
+  "details": "modified eCommerce Shopsoftware through 3.3.0 contains a local file inclusion vulnerability that allows administrators to include arbitrary server files by storing ../ sequences in the content manager file name. Unauthenticated requests to shop_content.php then pass the stored path to include(), executing embedded PHP in uploaded content files or images as the web server user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133246"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/pull/3766"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/commit/1fff2b4913c77b323e56b1148d6cdd67e8e30aae"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/blob/v3.3.0/admin/content_manager.php#L164-L168"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/blob/v3.3.0/shop_content.php#L87-L101"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vinniboy021-blip/Advisory/blob/main/modified_shopsoftware-LFI-RCE-shop_content.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/modified-ecommerce-shopsoftware-through-3.3.0-local-file-inclusion-via-shop-content-php"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-98"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T16:21:28Z"
+  }
+}

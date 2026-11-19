@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9hc5-gmph-gq62",
+  "modified": "2026-11-19T18:31:57Z",
+  "published": "2026-11-19T18:31:57Z",
+  "aliases": [
+    "CVE-2026-133247"
+  ],
+  "details": "modified eCommerce Shopsoftware through 3.3.0 contains a reflected cross-site scripting vulnerability in admin/support.php that allows unauthenticated attackers to inject script via the module parameter. Attackers can trick a logged-in administrator into opening a crafted link to run script in the admin panel, reading CSRF tokens and changing shop settings.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133247"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/commit/3a9297d9e99b5968c8642273691b7dd9a849fd0c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/blob/v3.3.0/admin/support.php#L210"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/modified-shop/modified-shop/blob/v3.3.0/admin/support.php#L28-L30"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vinniboy021-blip/Advisory/blob/main/modified_shopsoftware-RXSS-support.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/modified-ecommerce-shopsoftware-through-3.3.0-reflected-xss-via-module-parameter-in-admin-support-php"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T16:21:28Z"
+  }
+}

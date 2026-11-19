@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m9x4-8p3p-c4xh",
+  "modified": "2026-11-19T18:31:56Z",
+  "published": "2026-11-19T18:31:56Z",
+  "aliases": [
+    "CVE-2026-133240"
+  ],
+  "details": "OpnForm before 2.8.2 contains a server-side request forgery vulnerability in PublicWebhookUrl::isPublicIp that fails to reject CGNAT, NAT64 and 6to4 address ranges. Authenticated users can configure webhook, form import or PDF image URLs resolving to these ranges to make the server send HTTPS requests to internal hosts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133240"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpnForm/OpnForm/pull/1371"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpnForm/OpnForm/commit/d279d0acbb67648364ed5a58db7f45928e98751f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpnForm/OpnForm"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpnForm/OpnForm/blob/v2.8.1/api/app/Service/Security/PublicWebhookUrl.php#L181-L188"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/OpnForm/OpnForm/releases/tag/v2.8.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/opnform-before-2.8.2-ssrf-guard-bypass-via-publicwebhookurl-ispublicip"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-19T16:21:27Z"
+  }
+}
