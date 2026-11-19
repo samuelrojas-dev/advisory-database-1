@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-85gg-2gfq-q95m",
-  "modified": "2026-11-09T22:16:41Z",
+  "modified": "2026-11-09T22:16:42Z",
   "published": "2026-11-09T22:16:41Z",
   "aliases": [
     "CVE-2026-87008"
@@ -28,13 +28,13 @@
               "introduced": "0"
             },
             {
-              "fixed": "0.0.587"
+              "fixed": "0.0.589"
             }
           ]
         }
       ],
       "database_specific": {
-        "last_known_affected_version_range": "<= 0.0.586"
+        "last_known_affected_version_range": "<= 0.0.588"
       }
     }
   ],
