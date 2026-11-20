@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6jp4-8v48-cc5v",
-  "modified": "2026-10-28T21:23:44Z",
+  "modified": "2026-11-20T06:31:55Z",
   "published": "2026-10-28T21:23:44Z",
   "aliases": [
     "CVE-2026-117601"
@@ -55,6 +55,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/spesmilo/electrum"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.debian.org/debian-lts-announce/2026/11/msg00046.html"
     },
     {
       "type": "WEB",
