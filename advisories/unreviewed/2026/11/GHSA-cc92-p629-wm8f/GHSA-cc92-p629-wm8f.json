@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cc92-p629-wm8f",
-  "modified": "2026-11-05T06:34:36Z",
+  "modified": "2026-11-05T06:34:44Z",
   "published": "2026-11-05T06:34:36Z",
   "aliases": [
     "CVE-2026-123010"
   ],
+  "summary": "@twilio-labs/netlify-okta-auth relies on unverified iss claim",
   "details": "@twilio-labs/netlify-okta-auth through 1.0.2 relies on an unverified iss claim. This affects an outbound HTTP request to retrieve a public signing key. There may be other impacts in a misconfiguration where oktaUrl isn't set.",
   "severity": [
     {
@@ -13,11 +14,35 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@twilio-labs/netlify-okta-auth"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.0.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123010"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/twilio-labs/netlify-okta-auth"
     },
     {
       "type": "WEB",
