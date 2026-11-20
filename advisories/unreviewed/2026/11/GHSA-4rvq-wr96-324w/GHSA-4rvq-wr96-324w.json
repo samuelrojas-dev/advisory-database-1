@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4rvq-wr96-324w",
-  "modified": "2026-11-19T21:31:41Z",
+  "modified": "2026-11-20T00:31:30Z",
   "published": "2026-11-19T21:31:41Z",
   "aliases": [
     "CVE-2026-126765"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://sourceware.org/pipermail/libc-alpha/2026-November/182067.html"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/19/9"
     }
   ],
   "database_specific": {
