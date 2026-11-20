@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g75f-g53v-794x",
-  "modified": "2026-06-16T14:07:30Z",
+  "modified": "2026-06-16T14:07:34Z",
   "published": "2026-06-16T14:07:30Z",
   "aliases": [],
   "summary": "Bleach linkify(parse_email=True) CPU exhaustion via unbounded email regex scanning",
@@ -18,8 +18,18 @@
         "ecosystem": "PyPI",
         "name": "bleach"
       },
-      "versions": [
-        "6.3.0"
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "6.3.0"
+            },
+            {
+              "last_affected": "6.4.0"
+            }
+          ]
+        }
       ]
     }
   ],
