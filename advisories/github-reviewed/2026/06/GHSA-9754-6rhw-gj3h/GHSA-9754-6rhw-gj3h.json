@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9754-6rhw-gj3h",
-  "modified": "2026-11-06T17:50:14Z",
+  "modified": "2026-11-06T17:50:16Z",
   "published": "2026-06-26T12:30:29Z",
   "aliases": [
     "CVE-2026-6658"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "7.17.0"
+              "last_affected": "7.17.2"
             }
           ]
         }
