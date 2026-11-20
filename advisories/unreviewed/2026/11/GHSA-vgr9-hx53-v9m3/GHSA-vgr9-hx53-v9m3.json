@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vgr9-hx53-v9m3",
+  "modified": "2026-11-20T09:31:33Z",
+  "published": "2026-11-20T09:31:33Z",
+  "aliases": [
+    "CVE-2026-133496"
+  ],
+  "details": "A security vulnerability has been detected in Matthias-Wandel jhead up to 3.3. This affects the function RemovePngSectionByType/RemovePngSection of the file src/pngfile.c of the component PNG Section Handler. The manipulation leads to double free. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The project was informed of the problem early through an issue report but has not responded yet.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133496"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Matthias-Wandel/jhead/issues/114"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Matthias-Wandel/jhead"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/user-attachments/files/32914916/jhead_png_ekif_double_free.zip"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-133496"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1049876"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/440916"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/440916/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-119"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-20T08:18:32Z"
+  }
+}
