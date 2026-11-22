@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9x5r-8c78-gq2p",
-  "modified": "2026-10-22T03:33:37Z",
+  "modified": "2026-10-22T03:33:43Z",
   "published": "2026-10-22T03:33:37Z",
   "aliases": [
     "CVE-2026-114728"
   ],
+  "summary": "Roundcube Webmail < 1.6.20 and 1.7.x < 1.7.5 - Remote-Content-Blocking Bypass via CSS Escape Sequences in FuncIRI Attributes",
   "details": "Roundcube Webmail before 1.6.20 and 1.7.x before 1.7.5 is affected by a remote content blocking bypass in the handling of FuncIRI attributes. rcube_washtml detected the CSS url() token with a pattern that enumerated only some of its escaped spellings, so values using other CSS escape sequences, for example \\000075rl( or u\\72 l(, were not recognized and remote content was loaded from an HTML message without the user's consent. Upstream fixed this in the commit “Fix remote content blocking bypass via CSS escapes in FuncIRI attributes (again)”, which resolves CSS escapes before matching and also inspects the `to`, `from` and `by` attributes.",
   "severity": [
     {
@@ -13,7 +14,27 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": ""
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.6.20, 1.7.5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -30,6 +51,14 @@
     {
       "type": "WEB",
       "url": "https://bugs.debian.org/1151279"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Neo-XeD/CVE-2026-114728"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/roundcube/roundcubemail"
     },
     {
       "type": "WEB",
