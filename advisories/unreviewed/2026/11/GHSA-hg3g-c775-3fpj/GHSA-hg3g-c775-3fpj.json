@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hg3g-c775-3fpj",
-  "modified": "2026-11-10T00:31:50Z",
+  "modified": "2026-11-22T00:30:22Z",
   "published": "2026-11-10T00:31:50Z",
   "aliases": [
     "CVE-2026-125396"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/ArtifexSoftware/ghostpdl/blob/ghostpdl-10.07.0/Resource/Init/gs_fonts.ps#L1026-L1035"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pwn.ai/upload2shell"
     },
     {
       "type": "WEB",
