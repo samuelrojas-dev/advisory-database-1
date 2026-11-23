@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x4wc-qwcw-jg9r",
+  "modified": "2026-11-23T15:32:46Z",
+  "published": "2026-11-23T15:32:46Z",
+  "aliases": [
+    "CVE-2026-135165"
+  ],
+  "details": "CISO Assistant before 4.2.3 contains a denial of service vulnerability that allows unauthenticated attackers to block all logins by exhausting a shared rate limit keyed on the frontend server IP. Attackers can send a low sustained rate of failed login attempts through the SvelteKit frontend to exhaust the django-allauth per-address budget, locking out every user.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135165"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/intuitem/ciso-assistant-community/pull/5237"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/intuitem/ciso-assistant-community/commit/aa871ac8d9cf1bc54668925544564adb3cd82e0b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/intuitem/ciso-assistant-community/blob/v4.2.3/product-docs/installation/shared-cache.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/intuitem/ciso-assistant-community/releases/tag/v4.2.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ciso-assistant-before-4.2.3-login-denial-of-service-via-shared-rate-limit"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-645"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-23T15:17:45Z"
+  }
+}
