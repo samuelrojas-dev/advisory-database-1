@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rqp7-3rwh-fhmf",
-  "modified": "2026-11-20T06:32:01Z",
+  "modified": "2026-11-23T03:30:21Z",
   "published": "2026-11-20T06:32:01Z",
   "aliases": [
     "CVE-2026-15223"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://www.vivo.com/en/support/security-advisory-detail?id=27"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vivo.com/en/support/security-advisory-detail?id=28"
     }
   ],
   "database_specific": {
