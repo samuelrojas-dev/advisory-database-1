@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hxmf-49q3-qmv4",
-  "modified": "2026-09-17T18:31:58Z",
+  "modified": "2026-11-23T09:30:31Z",
   "published": "2026-09-17T18:31:58Z",
   "aliases": [
     "CVE-2026-90262"
@@ -33,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/c1fa005cdf3b7ff14cdfd7d512830088a3fc256b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/cda08cc783c0804bc1423f940fddd1e4cafe00e6"
     }
   ],
   "database_specific": {

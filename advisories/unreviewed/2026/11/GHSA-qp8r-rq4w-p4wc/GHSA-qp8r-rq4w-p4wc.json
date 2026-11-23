@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qp8r-rq4w-p4wc",
-  "modified": "2026-11-20T06:32:09Z",
+  "modified": "2026-11-23T09:31:01Z",
   "published": "2026-11-20T06:32:09Z",
   "aliases": [
     "CVE-2026-99722"
@@ -13,6 +13,22 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99722"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/432d305e2e68befd52c23ce688713ad2b5057675"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6d080ebafc488ea232021385c65362768ee9f3db"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/727aed20dac0672ed36368d9b37f1cee12f629d4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/75b77789e89eef8bdace2f890e2fd2a58dad5f51"
     },
     {
       "type": "WEB",

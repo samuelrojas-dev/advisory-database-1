@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j264-pfcp-hf7w",
-  "modified": "2026-11-20T09:31:34Z",
+  "modified": "2026-11-23T09:31:04Z",
   "published": "2026-11-20T09:31:33Z",
   "aliases": [
     "CVE-2026-99796"
@@ -20,6 +20,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/58fb2b7c71d94fb88b689d44efd33490abfa7baa"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/9073da4d5bd87c71235d909512c478e8a13a5818"
     },
     {
@@ -29,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/e409e1b03059c544d271c7f8e1215c5c0c62f278"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f206ca81adf22efe05eacf2dd54a520249db38ad"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gmmp-m68c-gcc9",
-  "modified": "2026-11-19T15:31:26Z",
+  "modified": "2026-11-23T09:30:45Z",
   "published": "2026-11-19T15:31:26Z",
   "aliases": [
     "CVE-2026-99488"
@@ -16,7 +16,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1da13ac31040f1fb7365e994f84a6b2e32043363"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/224f1c87086b9bc15bfc2dc0fd6f23df265eb976"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2c3bbc8a1acd7b52a7785b51994a39aa336e2c08"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/3fee2a5ef405f08ea3d87d2014ae7d38e61dd06f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/428846fffb806a2c1e7f5f9bb976964f011c8803"
     },
     {
       "type": "WEB",

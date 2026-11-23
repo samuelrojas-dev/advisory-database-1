@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rf84-p87x-87h6",
-  "modified": "2026-10-21T15:42:01Z",
+  "modified": "2026-11-23T09:30:35Z",
   "published": "2026-10-18T18:32:06Z",
   "aliases": [
     "CVE-2026-98859"
@@ -33,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/a0125ca86e405b8a704e96157a6c10ca51087652"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/bb1b7988bd1552abf9a669be254358b3452ea6a3"
     }
   ],
   "database_specific": {

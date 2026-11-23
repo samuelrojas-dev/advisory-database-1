@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-whx2-ppf3-pxvh",
-  "modified": "2026-11-22T12:31:17Z",
+  "modified": "2026-11-23T09:30:57Z",
   "published": "2026-11-20T06:32:06Z",
   "aliases": [
     "CVE-2026-99654"
@@ -25,11 +25,27 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/119bb87a630d25d61ed77738c73a4ba743f8e410"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/273121718c4c79ac0dd044d5f7998f21854b7cd6"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/67e6d5468a7d693a00176713d44267e5360d63c3"
     },
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/7a81bc23dade8082187be6d9cc36e4be4b7207e2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/aeaa0d4e301c5d2d97ba40603f899abe4e118572"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/aff28bb139a69437922311e4078f77dc92d54831"
     },
     {
       "type": "WEB",

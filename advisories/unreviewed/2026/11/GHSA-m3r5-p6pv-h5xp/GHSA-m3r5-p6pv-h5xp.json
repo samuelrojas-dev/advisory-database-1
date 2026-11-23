@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m3r5-p6pv-h5xp",
-  "modified": "2026-11-20T06:32:10Z",
+  "modified": "2026-11-23T09:31:03Z",
   "published": "2026-11-20T06:32:10Z",
   "aliases": [
     "CVE-2026-99757"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99757"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0161848843c2b9c4332db8d3fda5c65e0b426884"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/27e3994f00f4143b642af67edf5c7fa2a3db2915"
     },
     {
       "type": "WEB",
@@ -28,7 +36,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f56c6e48673e3ffd7bf0485939541c028cb6c084"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/fa34d172c9e3ee25162f515c77e04247ea780083"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ff30c0696ee227ada87b5aaa7c3b7758eafa9cad"
     }
   ],
   "database_specific": {

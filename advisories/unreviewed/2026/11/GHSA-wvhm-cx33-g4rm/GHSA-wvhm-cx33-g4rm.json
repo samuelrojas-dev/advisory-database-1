@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wvhm-cx33-g4rm",
-  "modified": "2026-11-20T06:32:02Z",
+  "modified": "2026-11-23T09:30:49Z",
   "published": "2026-11-20T06:32:02Z",
   "aliases": [
     "CVE-2026-99578"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99578"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/31aa0c4f82763ce1abe068ba97261de6fc6c1b6f"
     },
     {
       "type": "WEB",

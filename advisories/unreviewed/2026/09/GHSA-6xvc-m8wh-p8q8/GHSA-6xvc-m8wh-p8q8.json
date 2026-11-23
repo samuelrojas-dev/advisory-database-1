@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6xvc-m8wh-p8q8",
-  "modified": "2026-10-21T15:41:37Z",
+  "modified": "2026-11-23T09:30:32Z",
   "published": "2026-09-25T12:31:29Z",
   "aliases": [
     "CVE-2026-97950"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97950"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0bc27c3d2e24376e34c8db590ae6ecef68c6ed82"
     },
     {
       "type": "WEB",

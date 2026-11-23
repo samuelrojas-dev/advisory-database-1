@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m55p-fcx3-2qrq",
-  "modified": "2026-11-20T06:32:08Z",
+  "modified": "2026-11-23T09:31:00Z",
   "published": "2026-11-20T06:32:08Z",
   "aliases": [
     "CVE-2026-99704"
@@ -29,6 +29,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/d342881c5bb75460ae28cfd2006e21dbf9aec443"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d80b9edae6a099a678387a2ff041f87a674833f5"
     }
   ],
   "database_specific": {

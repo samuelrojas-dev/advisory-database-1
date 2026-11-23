@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x7vm-8xfr-c29x",
-  "modified": "2026-11-19T15:31:27Z",
+  "modified": "2026-11-23T09:30:47Z",
   "published": "2026-11-19T15:31:27Z",
   "aliases": [
     "CVE-2026-99537"
@@ -16,6 +16,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/163f8b0c72fa0e398bfdd88545d32a4f4a80d72b"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/22464634d240f5132b0787048a10e8260ac7e639"
     },
     {
@@ -24,7 +28,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6a42992b9c74d9c8ef96dba6f7137adcfb64a5cc"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/80c816c047f7cae3c99cc75740c1f5d2c4d97b45"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/de47a7e952b9e09b3e814a740481bd2f9dbb8e30"
     },
     {
       "type": "WEB",

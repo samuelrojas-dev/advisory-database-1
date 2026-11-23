@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r49j-29qr-8q9h",
-  "modified": "2026-11-20T06:32:05Z",
+  "modified": "2026-11-23T09:30:57Z",
   "published": "2026-11-20T06:32:05Z",
   "aliases": [
     "CVE-2026-99652"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99652"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1acdf007989ffe56af434998f0d330e8473d1b07"
     },
     {
       "type": "WEB",

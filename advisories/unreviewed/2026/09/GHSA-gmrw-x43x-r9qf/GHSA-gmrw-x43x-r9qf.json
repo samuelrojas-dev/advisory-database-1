@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gmrw-x43x-r9qf",
-  "modified": "2026-10-21T15:41:37Z",
+  "modified": "2026-11-23T09:30:32Z",
   "published": "2026-09-25T12:31:29Z",
   "aliases": [
     "CVE-2026-97949"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97949"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3d3a0b7ee3baaae7d76d868256fbf2324662beca"
     },
     {
       "type": "WEB",

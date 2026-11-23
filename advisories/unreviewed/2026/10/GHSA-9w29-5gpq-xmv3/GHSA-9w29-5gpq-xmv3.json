@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9w29-5gpq-xmv3",
-  "modified": "2026-10-30T15:34:23Z",
+  "modified": "2026-11-23T09:30:36Z",
   "published": "2026-10-28T12:31:07Z",
   "aliases": [
     "CVE-2026-99178"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99178"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1ee71122bc81483df91b127fd3fb0b2da7634dbc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3a5c80f6256b89127330e08be8ed593438b5a0cc"
     },
     {
       "type": "WEB",

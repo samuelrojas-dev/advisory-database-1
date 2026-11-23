@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rfhv-4p96-vm65",
-  "modified": "2026-10-21T15:41:36Z",
+  "modified": "2026-11-23T09:30:32Z",
   "published": "2026-09-25T12:31:28Z",
   "aliases": [
     "CVE-2026-97918"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-97918"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/41f41ee7e2bf699ca58856e6bff01c09a4872040"
     },
     {
       "type": "WEB",

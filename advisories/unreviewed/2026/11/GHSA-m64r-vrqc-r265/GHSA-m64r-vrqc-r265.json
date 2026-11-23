@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m64r-vrqc-r265",
-  "modified": "2026-11-22T12:31:15Z",
+  "modified": "2026-11-23T09:30:46Z",
   "published": "2026-11-19T15:31:26Z",
   "aliases": [
     "CVE-2026-99506"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/1108d9a51c91bb459fa62506fd0176dc9e0927c5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/50d813d4fb702a502a34eb5ddd3f94eb2eee96c4"
     },
     {
       "type": "WEB",

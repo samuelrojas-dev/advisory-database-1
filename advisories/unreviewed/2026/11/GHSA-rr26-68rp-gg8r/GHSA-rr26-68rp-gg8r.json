@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rr26-68rp-gg8r",
-  "modified": "2026-11-19T15:31:24Z",
+  "modified": "2026-11-23T09:30:43Z",
   "published": "2026-11-19T15:31:24Z",
   "aliases": [
     "CVE-2026-99437"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/3ae19773168104fa57d2a2ec57731e89df54175f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6b54a7b9fb0ee2390cbff8233255a8fa7441b9e2"
     },
     {
       "type": "WEB",

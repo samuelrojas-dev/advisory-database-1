@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wgp2-2m67-c26j",
-  "modified": "2026-11-19T15:31:21Z",
+  "modified": "2026-11-23T09:30:39Z",
   "published": "2026-11-19T15:31:21Z",
   "aliases": [
     "CVE-2026-99330"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/47f50fbfd664ceede78f502950eb5638b537ed74"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/591352a66dab5d55ae30721500e82472268ea99b"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mqmm-53hc-5jpp",
-  "modified": "2026-11-20T06:32:03Z",
+  "modified": "2026-11-23T09:30:51Z",
   "published": "2026-11-20T06:32:03Z",
   "aliases": [
     "CVE-2026-99607"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/2e114662c376f5a5342f2f997c459971dbdf836b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/401e65a425ffc426346ea19d45e65998fe694bfb"
     },
     {
       "type": "WEB",

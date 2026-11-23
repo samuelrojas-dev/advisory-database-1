@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qx7g-r724-wfp3",
-  "modified": "2026-11-19T15:31:24Z",
+  "modified": "2026-11-23T09:30:43Z",
   "published": "2026-11-19T15:31:24Z",
   "aliases": [
     "CVE-2026-99435"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99435"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/116145c0445480581584e80daf8306ba622fd705"
     },
     {
       "type": "WEB",

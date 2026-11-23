@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xm98-9mpr-r7f4",
-  "modified": "2026-11-20T09:31:34Z",
+  "modified": "2026-11-23T09:31:04Z",
   "published": "2026-11-20T09:31:33Z",
   "aliases": [
     "CVE-2026-99797"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99797"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5cb79df890826e3b3eab81a7cb8fa4ebf7dfec90"
     },
     {
       "type": "WEB",
@@ -29,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/cb0306c52ffae083a86fb283de67875ae7a9500e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f2219bb2f4027f6f247660ce06ed8bf62f5e1563"
     }
   ],
   "database_specific": {

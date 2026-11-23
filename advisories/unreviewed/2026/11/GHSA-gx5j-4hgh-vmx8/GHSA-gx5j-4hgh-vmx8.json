@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gx5j-4hgh-vmx8",
-  "modified": "2026-11-20T06:32:03Z",
+  "modified": "2026-11-23T09:30:50Z",
   "published": "2026-11-20T06:32:03Z",
   "aliases": [
     "CVE-2026-99595"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99595"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a06269eb700537fb8bae657a0c5998ede06360d5"
     },
     {
       "type": "WEB",

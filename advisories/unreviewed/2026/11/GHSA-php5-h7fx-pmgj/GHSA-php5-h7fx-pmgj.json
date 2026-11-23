@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-php5-h7fx-pmgj",
-  "modified": "2026-11-22T12:31:14Z",
+  "modified": "2026-11-23T09:30:43Z",
   "published": "2026-11-19T15:31:24Z",
   "aliases": [
     "CVE-2026-99424"
@@ -21,11 +21,27 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0c0c2086680ea9eb4945fa610df5e252213b9d24"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/43ad4a3090e1c2a0c34e9802882b42c5c078d556"
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4b079c17a1088b50a117f9a40708e30a3874dba9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6fff0fe13fb982cc19a1f8825ce5a49ed7dd23a3"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/7805739ce4577f2c53f5a30be2d48e83e91c63bc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c585b90d28036e5adf38790efc3de0613d41237d"
     },
     {
       "type": "WEB",

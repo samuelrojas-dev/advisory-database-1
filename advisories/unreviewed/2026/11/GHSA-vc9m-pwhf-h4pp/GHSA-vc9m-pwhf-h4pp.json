@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vc9m-pwhf-h4pp",
-  "modified": "2026-11-19T15:31:27Z",
+  "modified": "2026-11-23T09:30:46Z",
   "published": "2026-11-19T15:31:27Z",
   "aliases": [
     "CVE-2026-99512"
@@ -29,6 +29,18 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/95a1f45a82e51ff23bd82c0529bfd817c8ec437f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ca99be2c3c5e8794444fd4a5ce324c7672b0aa68"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/cb104ec7111aec9f9c19775422d70f917b39e947"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f6828fdabb07a9738419792273886d5b7d096757"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pxg7-8x8g-7chc",
-  "modified": "2026-11-22T12:31:19Z",
+  "modified": "2026-11-23T09:31:02Z",
   "published": "2026-11-20T06:32:10Z",
   "aliases": [
     "CVE-2026-99746"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/be6fda13447b6aaceb03a06eb5b59d132b1b2b26"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d716684a9cd61b53e9186f1955a80699409b0f49"
     }
   ],
   "database_specific": {

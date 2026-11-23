@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x462-gw38-389q",
-  "modified": "2026-11-20T06:32:10Z",
+  "modified": "2026-11-23T09:31:02Z",
   "published": "2026-11-20T06:32:10Z",
   "aliases": [
     "CVE-2026-99752"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/256ca06920504adde310fb5252342e4b827ebcce"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/344a998475ef96b8640516f21b194fbf3b31063d"
     },
     {
       "type": "WEB",

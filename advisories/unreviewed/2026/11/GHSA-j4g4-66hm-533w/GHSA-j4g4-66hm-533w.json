@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j4g4-66hm-533w",
-  "modified": "2026-11-20T06:32:05Z",
+  "modified": "2026-11-23T09:30:56Z",
   "published": "2026-11-20T06:32:05Z",
   "aliases": [
     "CVE-2026-99635"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99635"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/88910e2a8c690589e29a7b344554595d195ec9b5"
     },
     {
       "type": "WEB",
@@ -29,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/d5e912448cd98b261eba8e35ab838f2dc69a79f5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e07161f8d1d73a2b66ec24b9ac623d500bb9f006"
     }
   ],
   "database_specific": {

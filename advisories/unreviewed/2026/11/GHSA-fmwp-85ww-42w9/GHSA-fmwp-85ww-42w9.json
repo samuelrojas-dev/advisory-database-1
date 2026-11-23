@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fmwp-85ww-42w9",
-  "modified": "2026-11-20T06:32:03Z",
+  "modified": "2026-11-23T09:30:50Z",
   "published": "2026-11-20T06:32:03Z",
   "aliases": [
     "CVE-2026-99588"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99588"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/02c5b60fd4b64f505189055232382e76d9d641a0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1d6a23522665be4f6e56b03c9b9200da1884f9dd"
     },
     {
       "type": "WEB",
@@ -29,6 +37,14 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/ad1fd828aa3944efc393b84b0d7c02483f1b5638"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e264dff563453ca96fdf09eac5a541af43ebb0ca"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e8e09996189e2911f52889cc10fb5801100607f9"
     }
   ],
   "database_specific": {

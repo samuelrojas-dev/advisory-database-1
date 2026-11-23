@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fjcx-325h-xfm2",
-  "modified": "2026-11-18T09:30:31Z",
+  "modified": "2026-11-23T09:30:38Z",
   "published": "2026-11-18T09:30:31Z",
   "aliases": [
     "CVE-2026-99315"
@@ -28,7 +28,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/92d766c3d2b5d2fb45f4e0215dfab944f23c1bbc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ab9b4ed047713411dcb354c37a0aad54d06441db"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/b21aa212c9ba4536e66d65783cc883951c95ba01"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ba9a21ab9a6bf37a6b40b8dc4df651daae9ee758"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c290616fbb7a4abb40ce4df0d53a1815e6442784"
     }
   ],
   "database_specific": {

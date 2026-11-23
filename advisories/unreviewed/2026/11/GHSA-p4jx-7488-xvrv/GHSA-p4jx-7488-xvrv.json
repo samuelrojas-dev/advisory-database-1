@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p4jx-7488-xvrv",
-  "modified": "2026-11-20T06:32:11Z",
+  "modified": "2026-11-23T09:31:03Z",
   "published": "2026-11-20T06:32:11Z",
   "aliases": [
     "CVE-2026-99775"
@@ -16,6 +16,14 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0fd4866adfeca8e120637044f76948c38541ed64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/11c2ece8914c2c4b76b86517a8500eb0885ec1b4"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/289423502470ec7377efeae20fa802523f336356"
     },
     {
@@ -24,7 +32,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/54bfe04a3c0a98c69fb500b717ea680ea597e88d"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/56f9254cb83d93033e449f70cd9b896bbc3c191f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7d38336911bbcc4818de93c5f1afb5cfed68f1ce"
     },
     {
       "type": "WEB",

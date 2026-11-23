@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j3rh-4mpq-rpmw",
-  "modified": "2026-11-19T15:31:21Z",
+  "modified": "2026-11-23T09:30:40Z",
   "published": "2026-11-19T15:31:21Z",
   "aliases": [
     "CVE-2026-99352"
@@ -20,11 +20,27 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0b69b7b0338892ecf95758e50b1401ecd344b33c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/11516c07bad931f87ecf83353a98f22653889f77"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1320fc2ccfcb16381ffbecdc3e460b944194ffb8"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/4d20ecd289ede2487ee5a23962fa78fcb47c0500"
     },
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/86f3078ed2bd6645f5d44fa41917453b774808c1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9ee046d30f9bbcc5f3f9680f24307b766f9e0876"
     },
     {
       "type": "WEB",

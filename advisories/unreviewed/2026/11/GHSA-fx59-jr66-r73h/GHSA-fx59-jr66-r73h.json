@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fx59-jr66-r73h",
-  "modified": "2026-11-20T06:32:08Z",
+  "modified": "2026-11-23T09:31:00Z",
   "published": "2026-11-20T06:32:08Z",
   "aliases": [
     "CVE-2026-99711"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99711"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/011a2aad81c656fc9130803d2bd08f40f961389b"
     },
     {
       "type": "WEB",
@@ -28,7 +32,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/78c9a691e11de3ad19a1b7ffc088eaa38a243e6c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7e1214410887f4ba5b839f63a541be08ae47606e"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/c33ef9d334059f7cb167569ed7b4779752fe4425"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f0f8aa94ca2e5375c588fdc4328812b489c38c71"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m8cr-7g32-jm53",
-  "modified": "2026-11-20T06:32:11Z",
+  "modified": "2026-11-23T09:31:03Z",
   "published": "2026-11-20T06:32:11Z",
   "aliases": [
     "CVE-2026-99784"
@@ -25,6 +25,22 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/4d183e6f153245aca2534e372152583b868dd925"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6d9fb43bdf4a9640761f17d293c1db1baa1a7d21"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b4026bf188460e93dcc0394d28c0a1e54ff6f3d7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c823db831f14b508c97db337c7eb100eaffbbd87"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/de316ee7344b84299c622cb795feae47527aab6e"
     },
     {
       "type": "WEB",
