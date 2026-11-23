@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w78c-w6vf-rw82",
-  "modified": "2026-11-23T15:35:39Z",
+  "modified": "2026-11-23T15:39:16Z",
   "published": "2026-11-23T15:33:34Z",
   "aliases": [
     "CVE-2026-22816"
@@ -86,6 +86,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/gradle/gradle/releases/tag/v8.14.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gradle/gradle/releases/tag/v9.3.0"
     }
   ],
   "database_specific": {
