@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xr6g-wr3x-r365",
-  "modified": "2026-11-23T18:31:35Z",
+  "modified": "2026-11-24T21:30:38Z",
   "published": "2026-11-18T18:32:03Z",
   "aliases": [
     "CVE-2026-132224"
@@ -62,6 +62,10 @@
     {
       "type": "WEB",
       "url": "https://www.bleepingcomputer.com/news/security/optimizely-supply-chain-attack-delivers-malware-to-cnn-fox-news-bbc-salesforce-sites"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-132224"
     },
     {
       "type": "WEB",

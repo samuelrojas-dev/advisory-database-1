@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p426-7g9h-vhfx",
-  "modified": "2026-11-24T18:30:54Z",
+  "modified": "2026-11-24T21:30:53Z",
   "published": "2026-11-24T18:30:54Z",
   "aliases": [
     "CVE-2026-136196"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/gpac/gpac/commit/0a15655748f8883f50d9a5ed8a338ffea07bef20"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gist.github.com/GeekQAQ/66d62422d64cb665d7640d48c68f2cde"
     },
     {
       "type": "WEB",
