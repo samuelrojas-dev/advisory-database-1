@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wq44-fjfr-2m27",
+  "modified": "2026-11-24T09:31:46Z",
+  "published": "2026-11-24T09:31:46Z",
+  "aliases": [
+    "CVE-2026-78338"
+  ],
+  "details": "Missing authentication in the conversation session resource handling of Unblu inc. Unblu Spark 7.0 through 7.57.10 and 8.0 before 8.38.0, on on-premises and cloud deployments, allows an unauthenticated remote attacker to download a resource of a conversation session via its exact URL, without an agent session.\n\n\n\nThe resource URLs contain random identifiers that can't be guessed, so the attacker must obtain the exact URL of a resource first.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-78338"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.unblu.com/latest/security-bulletins/#UBL-2026-003"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T09:17:09Z"
+  }
+}
