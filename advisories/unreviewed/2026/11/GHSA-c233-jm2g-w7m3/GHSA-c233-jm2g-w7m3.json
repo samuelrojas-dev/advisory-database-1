@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c233-jm2g-w7m3",
-  "modified": "2026-11-24T15:32:01Z",
+  "modified": "2026-11-24T18:30:45Z",
   "published": "2026-11-24T15:32:01Z",
   "aliases": [
     "CVE-2026-135586"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://www.mozilla.org/security/advisories/mfsa2026-131"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-134"
     }
   ],
   "database_specific": {

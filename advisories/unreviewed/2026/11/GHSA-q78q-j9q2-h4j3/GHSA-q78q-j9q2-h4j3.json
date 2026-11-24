@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q78q-j9q2-h4j3",
+  "modified": "2026-11-24T18:30:54Z",
+  "published": "2026-11-24T18:30:54Z",
+  "aliases": [
+    "CVE-2026-82314"
+  ],
+  "details": "SolarWinds Serv-U is affected by denial-of-service \nvulnerability that may allow users with privileged access \nto cause too much memory usage, causing the server to \nreject new connections. A specific configuration is \nrequired, and an SMTP server must be set up.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82314"
+    },
+    {
+      "type": "WEB",
+      "url": "https://documentation.solarwinds.com/en/success_center/servu/content/release_notes/servu_2026-4_release_notes.htm"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.solarwinds.com/trust-center/security-advisories/CVE-2026-82314"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T17:18:53Z"
+  }
+}

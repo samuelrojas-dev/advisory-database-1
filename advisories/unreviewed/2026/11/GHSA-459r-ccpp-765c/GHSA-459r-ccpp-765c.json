@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-459r-ccpp-765c",
-  "modified": "2026-11-24T12:32:03Z",
+  "modified": "2026-11-24T18:30:39Z",
   "published": "2026-11-24T12:32:03Z",
   "aliases": [
     "CVE-2026-111600"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/ogklnxxl2toqx75o7y0ccqxmt8lxkf01"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/24/10"
     }
   ],
   "database_specific": {

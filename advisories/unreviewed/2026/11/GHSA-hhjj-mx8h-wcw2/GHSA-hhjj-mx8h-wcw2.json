@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hhjj-mx8h-wcw2",
-  "modified": "2026-11-24T15:31:44Z",
+  "modified": "2026-11-24T18:30:40Z",
   "published": "2026-11-24T15:31:44Z",
   "aliases": [
     "CVE-2026-135508"
@@ -34,6 +34,14 @@
     {
       "type": "WEB",
       "url": "https://www.mozilla.org/security/advisories/mfsa2026-133"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-134"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-135"
     }
   ],
   "database_specific": {

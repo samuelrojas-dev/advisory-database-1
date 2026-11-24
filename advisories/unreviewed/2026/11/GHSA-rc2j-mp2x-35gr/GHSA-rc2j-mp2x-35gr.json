@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rc2j-mp2x-35gr",
+  "modified": "2026-11-24T18:30:54Z",
+  "published": "2026-11-24T18:30:54Z",
+  "aliases": [
+    "CVE-2026-82168"
+  ],
+  "details": "Dell Virtual Storage Integrator for VMware vSphere Web Client, versions prior to 10.12.0.0, contains a Use of Hard-coded Credentials vulnerability in ssl_config.properties. An unauthenticated local attacker could potentially exploit this vulnerability, leading to credential exposure.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-82168"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.dell.com/support/kbdoc/en-us/000535705/dsa-2026-510-security-update-for-virtual-storage-integrator-for-vmware-vsphere-web-client-vulnerabilities"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T17:18:53Z"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fxc4-qcf7-rw3v",
+  "modified": "2026-11-24T18:30:51Z",
+  "published": "2026-11-24T18:30:51Z",
+  "aliases": [
+    "CVE-2026-136214"
+  ],
+  "details": "Astra WordPress theme before 4.14.0 contains an improper input neutralization vulnerability that allows authenticated attackers with contributor-level privileges to inject unescaped CSS by submitting a crafted overlay-opacity value in the ast-page-background-meta or ast-content-background-meta REST fields. Attackers can store a malicious payload that, when rendered, causes an uncaught TypeError leading to a fatal error and HTTP 500 denial of service on PHP 8.0+, or injects arbitrary CSS into the page's style block on PHP 7.x enabling UI redress and content spoofing.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:A/VC:N/VI:N/VA:N/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136214"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.svn.wordpress.org/astra/4.14.0/changelog.txt"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.svn.wordpress.org/astra/4.14.0/inc/core/common-functions.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.trac.wordpress.org/changeset?old_path=%2Fastra%2F4.13.12&new_path=%2Fastra%2F4.14.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/themes/astra"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/astra-theme-before-4.14.0-stored-css-injection-via-overlay-opacity"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T16:18:17Z"
+  }
+}

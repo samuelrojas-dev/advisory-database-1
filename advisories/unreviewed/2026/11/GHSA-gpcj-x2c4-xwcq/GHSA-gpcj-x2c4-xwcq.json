@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gpcj-x2c4-xwcq",
-  "modified": "2026-11-19T15:31:00Z",
+  "modified": "2026-11-24T18:30:33Z",
   "published": "2026-11-18T00:33:25Z",
   "aliases": [
     "CVE-2026-130021"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://www.mozilla.org/security/advisories/mfsa2026-130"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-134"
     }
   ],
   "database_specific": {

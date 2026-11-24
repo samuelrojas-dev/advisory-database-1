@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q5c5-wpr2-jxjj",
+  "modified": "2026-11-24T18:30:59Z",
+  "published": "2026-11-24T18:30:59Z",
+  "aliases": [
+    "CVE-2026-127294"
+  ],
+  "details": "Joomla! Core - [20261114] - Core - Improper ACL checks in com_menus webservice endpoint in Joomla 4.0.0-5.4.10, 6.0.0-6.2.0 - The menu items webservice endpoint does not check the permissions of the menu type and the protection of the administrator main menu.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-127294"
+    },
+    {
+      "type": "WEB",
+      "url": "https://developer.joomla.org/security-centre/1112-20261114-core-improper-acl-checks-in-com-menus-webservice-endpoint.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomla.org"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T18:18:55Z"
+  }
+}

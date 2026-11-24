@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vrw4-p6rp-2x33",
+  "modified": "2026-11-24T18:30:54Z",
+  "published": "2026-11-24T18:30:54Z",
+  "aliases": [
+    "CVE-2026-136199"
+  ],
+  "details": "libical before 4.0.7 contains a denial of service vulnerability because icalparser_clean() does not reset the parser nesting level when reusing an icalparser. Attackers can submit a single malformed calendar with unclosed or mismatched BEGIN/END lines, causing later calendars to be silently dropped and memory to grow unbounded.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:H/AT:P/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136199"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libical/libical/issues/1442"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libical/libical/commit/3b537b37f2b3ead5284453b9b69d1617d8224cdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libical/libical/blob/v4.0.6/src/libical/icalparser.c#L1169-L1198"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libical/libical/blob/v4.0.6/src/libical/icalparser.c#L798-L812"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/libical/libical/releases/tag/v4.0.7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/libical-before-4.0.7-denial-of-service-via-icalparser-clean-nesting-level"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-909"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T17:18:48Z"
+  }
+}

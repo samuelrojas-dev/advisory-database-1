@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9m2q-wp85-jf53",
+  "modified": "2026-11-24T18:31:01Z",
+  "published": "2026-11-24T18:31:01Z",
+  "aliases": [
+    "CVE-2026-129374"
+  ],
+  "details": "Joomla! Core - [20261137] - Core - Improper access checks in com_content vote task in Joomla 1.6.0-5.4.10, 6.0.0-6.2.0 - Missing access checks in the vote task allowed users to rate articles they are not allowed to see, including unpublished articles.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129374"
+    },
+    {
+      "type": "WEB",
+      "url": "https://developer.joomla.org/security-centre/1135-20261137-core-improper-access-checks-in-com-content-vote-task.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomla.org"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T18:18:58Z"
+  }
+}

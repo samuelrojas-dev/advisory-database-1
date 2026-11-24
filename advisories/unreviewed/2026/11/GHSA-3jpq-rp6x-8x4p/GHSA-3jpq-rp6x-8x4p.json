@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-3jpq-rp6x-8x4p",
+  "modified": "2026-11-24T18:30:52Z",
+  "published": "2026-11-24T18:30:52Z",
+  "aliases": [
+    "CVE-2026-136180"
+  ],
+  "details": "Movary before 0.78.0 contains a server-side request forgery vulnerability that allows authenticated non-admin users to make the server request internal hosts by submitting crafted Jellyfin or Plex server URLs. Attackers can target internal services directly since URL validation is disabled by default, or bypass it via DNS rebinding, redirects, or AAAA records to probe internal network state.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/leepeuker/movary/security/advisories/GHSA-4cpq-xg9v-36cj"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136180"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leepeuker/movary/commit/f399633ae9616b946fafecac5e5a347be8c4f496"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leepeuker/movary/blob/0.77.0/src/Factory.php#L305"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leepeuker/movary/blob/0.77.0/src/HttpController/Web/JellyfinController.php#L158-L176"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leepeuker/movary/blob/0.77.0/src/Util/UrlValidator.php#L90-L109"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/leepeuker/movary/releases/tag/0.78.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/movary-before-0.78.0-authenticated-ssrf-via-jellyfin-and-plex-server-url-endpoints"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T17:18:45Z"
+  }
+}

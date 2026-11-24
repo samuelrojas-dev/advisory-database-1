@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7m6v-7jf3-5x4h",
-  "modified": "2026-10-19T18:32:05Z",
+  "modified": "2026-11-24T18:30:27Z",
   "published": "2026-10-18T15:30:31Z",
   "aliases": [
     "CVE-2026-112062"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://hackmd.io/@haindpwn/lwip-mdns-search-result-domain-oob-write"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.legacymind.de/en/knowledge/lwip-cves#cve-2026-112062"
     },
     {
       "type": "WEB",

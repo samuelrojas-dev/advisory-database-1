@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-2jrx-3gpp-5hv4",
+  "modified": "2026-11-24T18:30:49Z",
+  "published": "2026-11-24T18:30:49Z",
+  "aliases": [
+    "CVE-2026-133002"
+  ],
+  "details": "The DINA-community icsnpp-mms 1.0.0 plugin for Zeek does not release partially decoded Manufacturing Message Specification (MMS) protocol data units when ASN.1 Basic Encoding Rules (BER) decoding fails. An unauthenticated attacker who can send traffic observed by a Zeek worker with the MMS analyzer enabled can cause memory exhaustion by repeatedly sending malformed MMS traffic. This can terminate the worker and interrupt network monitoring.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133002"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/DINA-community/icsnpp-mms"
+    },
+    {
+      "type": "WEB",
+      "url": "https://os-s.net/publications/advisories/CVE-2026-133002.pdf"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-401"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T16:17:55Z"
+  }
+}

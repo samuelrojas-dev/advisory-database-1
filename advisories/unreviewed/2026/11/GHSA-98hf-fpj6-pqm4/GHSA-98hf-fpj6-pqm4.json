@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-98hf-fpj6-pqm4",
+  "modified": "2026-11-24T18:30:56Z",
+  "published": "2026-11-24T18:30:56Z",
+  "aliases": [
+    "CVE-2026-123211"
+  ],
+  "details": "Joomla! Core - [20261108] - Core - Improper access checks in com_contact form submission in Joomla 1.6.0-5.4.10, 6.0.0-6.2.0 - The contact form submission does not respect the access level of the contact and its category, allowing mails to be sent to restricted contacts.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123211"
+    },
+    {
+      "type": "WEB",
+      "url": "https://developer.joomla.org/security-centre/1106-20261108-core-improper-access-checks-in-com-contact-form-submission.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomla.org"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T18:18:52Z"
+  }
+}

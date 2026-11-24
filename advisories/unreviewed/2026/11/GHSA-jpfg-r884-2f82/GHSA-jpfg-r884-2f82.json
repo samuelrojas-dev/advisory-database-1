@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jpfg-r884-2f82",
-  "modified": "2026-11-23T15:32:45Z",
+  "modified": "2026-11-24T18:30:33Z",
   "published": "2026-11-23T15:32:45Z",
   "aliases": [
     "CVE-2026-133230"
   ],
   "details": "Improper access control in the PAM provider endpoint in Devolutions Server 2026.3.14.0 and earlier allows an authenticated non-administrator PAM user to read provider configuration metadata via a missing permission check on the provider details route.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-23T15:17:33Z"

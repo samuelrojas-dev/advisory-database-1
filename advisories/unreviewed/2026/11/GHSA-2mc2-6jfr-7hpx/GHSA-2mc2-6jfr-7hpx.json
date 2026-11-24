@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2mc2-6jfr-7hpx",
-  "modified": "2026-11-24T15:32:04Z",
+  "modified": "2026-11-24T18:30:45Z",
   "published": "2026-11-24T15:32:04Z",
   "aliases": [
     "CVE-2026-135595"
@@ -25,6 +25,14 @@
     {
       "type": "WEB",
       "url": "https://www.mozilla.org/security/advisories/mfsa2026-133"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-134"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-135"
     }
   ],
   "database_specific": {
