@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f7xc-rwc7-44v4",
-  "modified": "2026-11-24T12:32:05Z",
+  "modified": "2026-11-24T15:31:35Z",
   "published": "2026-11-24T12:32:05Z",
   "aliases": [
     "CVE-2026-134858"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/wy2qgxxvzgb90c1z1c0704zf2py72zdz"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/23/38"
     }
   ],
   "database_specific": {

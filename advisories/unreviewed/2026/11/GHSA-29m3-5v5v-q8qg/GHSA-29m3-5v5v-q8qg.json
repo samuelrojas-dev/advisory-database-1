@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-29m3-5v5v-q8qg",
-  "modified": "2026-11-24T12:32:01Z",
+  "modified": "2026-11-24T15:31:35Z",
   "published": "2026-11-24T12:32:01Z",
   "aliases": [
     "CVE-2026-103333"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/s239jhd4dbcfsw38ymv4603m2lycpl3g"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/23/35"
     }
   ],
   "database_specific": {
