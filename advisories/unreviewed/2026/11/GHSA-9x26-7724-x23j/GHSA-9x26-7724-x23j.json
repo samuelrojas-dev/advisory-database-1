@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9x26-7724-x23j",
-  "modified": "2026-11-20T00:31:19Z",
+  "modified": "2026-11-24T12:31:51Z",
   "published": "2026-11-18T12:31:23Z",
   "aliases": [
     "CVE-2026-107494"
@@ -22,6 +22,22 @@
     {
       "type": "WEB",
       "url": "https://github.com/openssl/openssl/pull/33544"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849"
+    },
+    {
+      "type": "WEB",
+      "url": "https://openssl-library.org/news/secadv/20261124.txt"
     }
   ],
   "database_specific": {
