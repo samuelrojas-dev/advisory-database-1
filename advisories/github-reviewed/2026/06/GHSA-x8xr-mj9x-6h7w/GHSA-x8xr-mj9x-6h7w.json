@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x8xr-mj9x-6h7w",
-  "modified": "2026-06-18T14:31:36Z",
+  "modified": "2026-11-25T15:31:17Z",
   "published": "2026-06-17T18:35:47Z",
   "withdrawn": "2026-06-18T14:31:36Z",
   "aliases": [],
@@ -38,6 +38,18 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-12491"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:103315"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:103421"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:103423"
     },
     {
       "type": "WEB",
