@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xp2x-qrcc-x752",
-  "modified": "2026-11-13T18:32:33Z",
+  "modified": "2026-11-25T12:31:48Z",
   "published": "2026-11-13T18:32:33Z",
   "aliases": [
     "CVE-2026-123177"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123177"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:101233"
     },
     {
       "type": "WEB",
