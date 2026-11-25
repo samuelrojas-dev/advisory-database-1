@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-79fq-725c-j9j9",
-  "modified": "2026-11-25T15:31:26Z",
+  "modified": "2026-11-25T18:30:45Z",
   "published": "2026-11-25T15:31:26Z",
   "aliases": [
     "CVE-2026-125634"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2583971"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.samba.org/show_bug.cgi?id=16248"
     },
     {
       "type": "WEB",
