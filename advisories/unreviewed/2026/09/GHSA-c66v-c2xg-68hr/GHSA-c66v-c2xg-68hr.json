@@ -6,18 +6,56 @@
   "aliases": [
     "CVE-2026-14873"
   ],
-  "details": "The Bulk Password Reset plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 1.3.3. This is due to the plugin not properly validating a user's identity prior to updating their details like arbitrary user passwords, including administrator passwords, to a known plugin-configured custom value, enabling full account takeover of the site. This makes it possible for authenticated attackers, with subscriber-level access and above, to change arbitrary user's email addresses, including administrators, and leverage that to reset the user's password and gain access to their account.",
+  "summary": "Vulnerability for Bulk Password Reset in version 1.3.3. has been resolved in 2.0.0.",
+  "details": "The Bulk Password Reset plugin for WordPress is vulnerable to privilege escalation via account takeover in all versions up to, and including, 1.3.3. This is due to the plugin not properly validating a user's identity prior to updating their details like arbitrary user passwords, including administrator passwords, to a known plugin-configured custom value, enabling full account takeover of the site. This makes it possible for authenticated attackers, with subscriber-level access and above, to change arbitrary user's email addresses, including administrators, and leverage that to reset the user's password and gain access to their account.\n\n**Remediation**\nThe reported issue is addressed in Bulk Password Reset 2.0.0, the first patched release. Upgrade installations of versions through 1.3.3 to 2.0.0 or a later fixed release compatible with the site's environment. Version 2.0.0 requires WordPress 6.8 or later and PHP 8.2 or later. The security rewrite removes the legacy reset handler and shared-password functionality and adds capability checks, nonce-protected confirmation and authorization for each recipient. The WordPress.org Plugins Team reviewed the reported security remediation and re-listed the plugin. This does not establish the absence of other vulnerabilities.",
   "severity": [
     {
       "type": "CVSS_V3",
       "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": ""
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-14873"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rubenwoudsma/bulk-password-reset/commit/6f71b6d8c010ca2db16379736baa8a2c1c4dcc2e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://downloads.wordpress.org/plugin/bulk-password-reset.2.0.0.zip"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/rubenwoudsma/bulk-password-reset"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rubenwoudsma/bulk-password-reset/releases/tag/2.0.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.svn.wordpress.org/bulk-password-reset/tags/2.0.0"
     },
     {
       "type": "WEB",
@@ -34,6 +72,10 @@
     {
       "type": "WEB",
       "url": "https://plugins.trac.wordpress.org/browser/bulk-password-reset/tags/1.3.3/bulk_password_reset.php#L679"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/plugins/bulk-password-reset"
     },
     {
       "type": "WEB",
