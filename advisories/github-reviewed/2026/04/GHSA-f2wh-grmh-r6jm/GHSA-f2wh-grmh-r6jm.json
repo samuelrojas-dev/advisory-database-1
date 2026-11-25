@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f2wh-grmh-r6jm",
-  "modified": "2026-05-05T21:38:39Z",
+  "modified": "2026-05-05T21:38:40Z",
   "published": "2026-04-27T12:30:38Z",
   "aliases": [
     "CVE-2026-41409"
@@ -89,6 +89,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/9ddvsq6c4l5bhwq8l14sob4f8qjvx5c9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mina.apache.org/mina-project/news.html"
     }
   ],
   "database_specific": {
