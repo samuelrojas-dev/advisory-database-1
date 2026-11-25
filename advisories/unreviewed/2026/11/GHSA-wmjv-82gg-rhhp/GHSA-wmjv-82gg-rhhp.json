@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wmjv-82gg-rhhp",
+  "modified": "2026-11-25T00:36:20Z",
+  "published": "2026-11-25T00:36:20Z",
+  "aliases": [
+    "CVE-2026-132716"
+  ],
+  "details": "Uncontrolled Resource Consumption vulnerability in Wikimedia Foundation MediaWiki - MobileFrontend Extension. This vulnerability is associated with program files includes/Transforms/QuickFactsTransform.php. This issue affects MediaWiki - MobileFrontend Extension: 1.47.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132716"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/I0f103ce003c68b1ee0bfff151c9896a72fa350a9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://phabricator.wikimedia.org/T441037"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-24T23:17:27Z"
+  }
+}
