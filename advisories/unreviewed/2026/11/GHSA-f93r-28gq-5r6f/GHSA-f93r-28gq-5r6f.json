@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f93r-28gq-5r6f",
-  "modified": "2026-11-23T09:30:36Z",
+  "modified": "2026-11-25T21:30:26Z",
   "published": "2026-11-07T15:30:28Z",
   "aliases": [
     "CVE-2026-99274"
@@ -45,6 +45,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/f5baa17a0f316c235d61623ac8e8fb32c2b3c0cc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/suruurism/cve-writeups-and-pocs/blob/main/CVE-2026-99274/CVE-2026-99274.md"
     }
   ],
   "database_specific": {

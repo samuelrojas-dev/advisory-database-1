@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v53x-4q93-v6hp",
-  "modified": "2026-11-23T09:30:36Z",
+  "modified": "2026-11-25T21:30:26Z",
   "published": "2026-11-07T15:30:28Z",
   "aliases": [
     "CVE-2026-99272"
@@ -45,6 +45,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/ba80cf4a8baa546c709fb0581c04d9b3d9f17c24"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/suruurism/cve-writeups-and-pocs/blob/main/CVE-2026-99272/CVE-2026-99272.md"
     }
   ],
   "database_specific": {

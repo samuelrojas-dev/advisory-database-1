@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f8rc-vgvq-99g3",
-  "modified": "2026-11-25T12:31:52Z",
+  "modified": "2026-11-25T21:30:36Z",
   "published": "2026-11-25T12:31:52Z",
   "aliases": [
     "CVE-2026-78090"
   ],
   "details": "Cross Site Scripting/Injection in Apache JSPWIKI versions 2.X to 3.0.0 inclusive on all platforms allows an attacker to potentially render unescaped inputs to the browser when creating a new page.\nUsers are recommended to upgrade to version 3.0.1, which fixes this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-79"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-25T11:17:12Z"
