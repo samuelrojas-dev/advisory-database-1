@@ -7,7 +7,7 @@
     "CVE-2026-116830"
   ],
   "summary": "Apache Tomcat - HTTP/2 checks frame type before size leads to DoS",
-  "details": "Versions Affected:\nApache Tomcat 11.0.0-M1 to 11.0.27\nApache Tomcat 10.1.0-M1 to 10.1.61\nApache Tomcat 9.0.20 to 9.0.123\n\nDescription:\nA missing release of resource after effective lifetime vulnerability in\nthe HTTP/2 initial connection handling could lead to a DoS.\n\nMitigation:\nUsers of the affected versions should apply one of the following\nmitigations:\n- Upgrade to Apache Tomcat 11.0.29\n- Upgrade to Apache Tomcat 10.1.62\n- Upgrade to Apache Tomcat 9.0.124",
+  "details": "Missing release of resource after effective lifetime vulnerability in Apache Tomcat's HTTP/2 initial connection handling leads to DoS.\n\n\n\nThis issue affects Apache Tomcat: from 11.0.0-M1 through 11.0.27, from 10.1.0-M1 through 10.1.61, from 9.0.20 through 9.0.123.\n\n\n\nUsers are recommended to upgrade to version 11.0.29, 10.1.62 or 9.0.124, which fix the issue.\nNote: Tomcat 11.0.28 was not released",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -28,7 +28,7 @@
               "introduced": "11.0.0-M1"
             },
             {
-              "fixed": "11.0.28"
+              "fixed": "11.0.29"
             }
           ]
         }
@@ -94,7 +94,7 @@
               "introduced": "11.0.0-M1"
             },
             {
-              "fixed": "11.0.28"
+              "fixed": "11.0.29"
             }
           ]
         }
@@ -160,7 +160,7 @@
               "introduced": "11.0.0-M1"
             },
             {
-              "fixed": "11.0.28"
+              "fixed": "11.0.29"
             }
           ]
         }
