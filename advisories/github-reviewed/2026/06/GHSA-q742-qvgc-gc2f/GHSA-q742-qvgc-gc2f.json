@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q742-qvgc-gc2f",
-  "modified": "2026-07-07T17:10:01Z",
+  "modified": "2026-07-07T17:10:03Z",
   "published": "2026-06-05T20:27:50Z",
   "aliases": [
     "CVE-2026-47759"
@@ -25,25 +25,6 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
-            },
-            {
-              "last_affected": "5.10.9"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "npm",
-        "name": "tinymce"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
               "introduced": "6.0.0"
             },
             {
@@ -82,25 +63,6 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
-            },
-            {
-              "last_affected": "5.10.9"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "NuGet",
-        "name": "TinyMCE"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
               "introduced": "6.0.0"
             },
             {
@@ -139,25 +101,6 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
-            },
-            {
-              "last_affected": "5.10.9"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "Packagist",
-        "name": "tinymce/tinymce"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
               "introduced": "6.0.0"
             },
             {
@@ -181,6 +124,82 @@
             },
             {
               "fixed": "8.5.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "tinymce"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.10.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "TinyMCE"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.10.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "tinymce/tinymce"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.10.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "hugerte"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.11"
             }
           ]
         }
@@ -188,6 +207,10 @@
     }
   ],
   "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/hugerte/hugerte/security/advisories/GHSA-v9j8-qc36-jqgq"
+    },
     {
       "type": "WEB",
       "url": "https://github.com/tinymce/tinymce/security/advisories/GHSA-q742-qvgc-gc2f"
