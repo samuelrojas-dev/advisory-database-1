@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rxw2-pc8j-vxwm",
-  "modified": "2026-08-13T16:57:36Z",
+  "modified": "2026-08-13T16:57:37Z",
   "published": "2026-07-02T20:38:50Z",
   "aliases": [
     "CVE-2026-52830"
@@ -46,6 +46,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52830"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/alexeyleshchenko/fast-mcp-telegram/commit/fabdeb06038318fbaa815b85c9a15b149b52233d"
     },
     {
       "type": "PACKAGE",
