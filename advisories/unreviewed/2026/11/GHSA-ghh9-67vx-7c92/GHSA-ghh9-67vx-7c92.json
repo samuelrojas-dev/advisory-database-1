@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ghh9-67vx-7c92",
+  "modified": "2026-11-26T15:31:28Z",
+  "published": "2026-11-26T15:31:28Z",
+  "aliases": [
+    "CVE-2026-135630"
+  ],
+  "details": "The Premmerce Brands for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'product_brand' parameter in all versions up to, and including, 1.2.16 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit is reachable by unauthenticated visitors because WooCommerce's anonymous checkout AJAX endpoint triggers the save_post action, which the plugin processes without any authentication gate, allowing the attacker-supplied product_brand value to be persisted as a new taxonomy term whose name is later echoed unescaped into an HTML attribute on the publicly accessible Brands page.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-135630"
+    },
+    {
+      "type": "WEB",
+      "url": "https://downloads.wordpress.org/plugin/premmerce-woocommerce-brands.1.2.17.zip."
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/premmerce-woocommerce-brands/tags/1.2.16/src/Admin/Admin.php#L303"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/premmerce-woocommerce-brands/tags/1.2.16/src/Admin/Admin.php#L41"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/premmerce-woocommerce-brands/tags/1.2.16/src/BrandsPlugin.php#L182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/premmerce-woocommerce-brands/tags/1.2.16/views/frontend/brands-page.php#L12"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/af9da293-bb72-475d-8af7-7ec85608323b?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-26T13:16:43Z"
+  }
+}

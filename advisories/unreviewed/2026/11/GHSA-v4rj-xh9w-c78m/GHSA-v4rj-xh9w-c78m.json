@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v4rj-xh9w-c78m",
-  "modified": "2026-11-25T21:30:40Z",
+  "modified": "2026-11-26T00:30:25Z",
   "published": "2026-11-25T21:30:40Z",
   "aliases": [
     "CVE-2026-67210"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/diaspora/diaspora_federation/blob/v1.2.0/lib/diaspora_federation/http_client.rb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/diaspora-through-0.10.1-ssrf-via-get-link-endpoint"
     },
     {
       "type": "WEB",

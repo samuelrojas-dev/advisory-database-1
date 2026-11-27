@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hp6h-258q-mfjq",
+  "modified": "2026-11-26T12:30:36Z",
+  "published": "2026-11-26T12:30:36Z",
+  "aliases": [
+    "CVE-2026-131613"
+  ],
+  "details": "The Classified Listing – AI-Powered Business Directory & Classified Ads plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'formData[description]' parameter in all versions up to, and including, 6.3.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation by unauthenticated attackers requires that the admin option 'post-for-unregister' is enabled (Functions::is_enable_post_for_unregister() returns true). On a default installation, where that is not configured, the vulnerability requires attackers with subscriber-level access and above.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131613"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/classified-listing/tags/6.3.0/app/Controllers/Ajax/FormBuilderAjax.php#L102"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/classified-listing/tags/6.3.0/app/Controllers/Ajax/FormBuilderAjax.php#L211"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/classified-listing/tags/6.3.0/app/Services/FormBuilder/FBHelper.php#L1260"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/classified-listing/tags/6.3.0/assets/js/rtcl-public.js#L3651"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/classified-listing/tags/6.3.0/assets/vendor/daterangepicker/daterangepicker.js#L120"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/classified-listing/tags/6.3.0/templates/content-single-rtcl_listing.php#L51"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset?old_path=%2Fclassified-listing%2Ftags%2F6.3.0&new_path=%2Fclassified-listing%2Ftags%2F6.3.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/8cc622ad-1a76-47b5-93c1-956f34fa03c7?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-26T12:17:09Z"
+  }
+}

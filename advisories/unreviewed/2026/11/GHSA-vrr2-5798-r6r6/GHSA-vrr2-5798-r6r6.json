@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vrr2-5798-r6r6",
+  "modified": "2026-11-26T15:31:38Z",
+  "published": "2026-11-26T15:31:38Z",
+  "aliases": [
+    "CVE-2026-136610"
+  ],
+  "details": "The Pixeline’s Email Protector plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.5.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the malicious comment to pass the site's moderation queue, which WordPress enforces for first-time commenters by default but which does not re-sanitize stored comment content.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136610"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pixelines-email-protector/tags/1.5.0/pixeline-email-protector.php#L141"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pixelines-email-protector/tags/1.5.0/pixeline-email-protector.php#L182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pixelines-email-protector/tags/1.5.0/pixeline-email-protector.php#L246"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pixelines-email-protector/tags/1.5.0/pixeline-email-protector.php#L67"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3823264/pixelines-email-protector/trunk/pixeline-email-protector.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/plugins/pixelines-email-protector"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f1554c03-0750-44e1-b005-35796ca3fead?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-26T15:17:27Z"
+  }
+}

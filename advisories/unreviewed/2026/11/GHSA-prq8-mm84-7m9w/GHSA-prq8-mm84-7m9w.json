@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-prq8-mm84-7m9w",
+  "modified": "2026-11-26T12:30:31Z",
+  "published": "2026-11-26T12:30:31Z",
+  "aliases": [
+    "CVE-2026-120542"
+  ],
+  "details": "The theme for WordPress is vulnerable to Stored Cross-Site Scripting via the 'metavalue (via wp-admin/post.php add_meta → post_meta key 'my_field')' parameter in all versions up to, and including, 8.3 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. A Contributor can store a raw script payload in a custom field on their own draft and cause it to execute in an administrator's or editor's authenticated browser session when they preview or publish the post.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120542"
+    },
+    {
+      "type": "WEB",
+      "url": "https://kriesi.at/documentation/enfold/changelog"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/0ea51266-2215-4351-9ef1-267166af88c0?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-26T10:17:06Z"
+  }
+}

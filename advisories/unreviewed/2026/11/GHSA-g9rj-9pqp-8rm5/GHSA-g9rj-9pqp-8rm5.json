@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g9rj-9pqp-8rm5",
+  "modified": "2026-11-26T18:30:38Z",
+  "published": "2026-11-26T18:30:38Z",
+  "aliases": [
+    "CVE-2026-76075"
+  ],
+  "details": "The Warehouse Cargo theme for WordPress is vulnerable to Arbitrary File Upload in versions up to, and including, 2.7.4 via the warehouse_cargo_install_and_activate_plugin() AJAX handler. The handler is registered on wp_ajax_ but performs no nonce verification and no capability check, allowing any authenticated user to supply an attacker-controlled URL that the server fetches, writes into wp-content/plugins/ with file_put_contents(), extracts with unzip_file() (which does not filter file extensions), and then activates via activate_plugin(). This makes it possible for authenticated attackers, with Subscriber-level access and above, to upload arbitrary files on the affected site's server which makes remote code execution possible.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-76075"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.trac.wordpress.org/browser/warehouse-cargo/2.6.9/functions.php#L600"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.trac.wordpress.org/browser/warehouse-cargo/2.6.9/functions.php#L627"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.trac.wordpress.org/browser/warehouse-cargo/2.6.9/functions.php#L669"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.trac.wordpress.org/browser/warehouse-cargo/2.6.9/functions.php#L685"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.trac.wordpress.org/browser/warehouse-cargo/2.6.9/functions.php#L705"
+    },
+    {
+      "type": "WEB",
+      "url": "https://themes.trac.wordpress.org/changeset?reponame=&old=359182%40warehouse-cargo&new=359182%40warehouse-cargo"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/e31ab604-6bcb-461c-a98c-dcef07162fe8?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-434"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-26T16:18:11Z"
+  }
+}
