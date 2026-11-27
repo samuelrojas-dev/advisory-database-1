@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x58g-mffg-rf6g",
-  "modified": "2026-11-19T18:31:58Z",
+  "modified": "2026-11-27T03:30:26Z",
   "published": "2026-11-19T18:31:58Z",
   "aliases": [
     "CVE-2026-133274"
@@ -29,11 +29,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/VulnSVNC/CVE-2026-133274"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/vanhauser-thc/thc-hydra"
     },
     {
       "type": "WEB",
       "url": "https://github.com/vanhauser-thc/thc-hydra/blob/v9.7/hydra-http-form.c#L790-L804"
+    },
+    {
+      "type": "WEB",
+      "url": "https://umutsevinc.com/cve/cve-2026-133274"
     },
     {
       "type": "WEB",
