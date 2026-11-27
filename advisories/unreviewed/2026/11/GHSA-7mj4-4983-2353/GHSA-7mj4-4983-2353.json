@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7mj4-4983-2353",
-  "modified": "2026-11-27T09:31:26Z",
+  "modified": "2026-11-27T12:30:55Z",
   "published": "2026-11-25T03:30:27Z",
   "aliases": [
     "CVE-2026-122093"
@@ -41,6 +41,14 @@
     {
       "type": "WEB",
       "url": "http://www.openwall.com/lists/oss-security/2026/11/27/6"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/27/7"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/27/8"
     }
   ],
   "database_specific": {
