@@ -18,7 +18,26 @@
     {
       "package": {
         "ecosystem": "Maven",
-        "name": "com.softwaremill.sttp.tapir:tapir-openapi-codegen-core"
+        "name": "com.softwaremill.sttp.tapir:tapir-openapi-codegen-core_2.12"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.13.27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.softwaremill.sttp.tapir:tapir-openapi-codegen-core_3"
       },
       "ranges": [
         {
