@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-26mh-57q7-jfvr",
-  "modified": "2026-10-29T16:34:26Z",
+  "modified": "2026-10-29T16:34:28Z",
   "published": "2026-10-29T16:34:26Z",
   "aliases": [
     "CVE-2026-61438"
@@ -28,7 +28,26 @@
               "introduced": "0"
             },
             {
-              "fixed": "4.6.78"
+              "fixed": "4.7.25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "praisonai-code"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.1.22"
             }
           ]
         }
@@ -47,6 +66,18 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-62248"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MervinPraison/PraisonAI/issues/6367"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MervinPraison/PraisonAI/pull/6368"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MervinPraison/PraisonAI/commit/1475c58428e8ef8bb9b0edce551cad06925fe84b"
     },
     {
       "type": "PACKAGE",
