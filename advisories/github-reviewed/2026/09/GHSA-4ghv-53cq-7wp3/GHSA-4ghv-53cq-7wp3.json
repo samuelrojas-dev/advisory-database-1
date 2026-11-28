@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4ghv-53cq-7wp3",
-  "modified": "2026-09-22T20:40:51Z",
+  "modified": "2026-09-22T20:40:53Z",
   "published": "2026-09-22T20:40:51Z",
   "aliases": [
     "CVE-2026-91129"
@@ -32,10 +32,7 @@
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "< 2026.2.2"
-      }
+      ]
     }
   ],
   "references": [
