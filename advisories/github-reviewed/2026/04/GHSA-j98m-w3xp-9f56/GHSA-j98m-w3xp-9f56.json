@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j98m-w3xp-9f56",
-  "modified": "2026-10-27T16:28:48Z",
+  "modified": "2026-10-27T16:28:51Z",
   "published": "2026-04-14T00:03:17Z",
   "aliases": [
     "CVE-2026-40576"
@@ -54,6 +54,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/haris-musa/excel-mcp-server"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/haris-musa/excel-mcp-server/releases/tag/v0.1.8"
     },
     {
       "type": "WEB",
