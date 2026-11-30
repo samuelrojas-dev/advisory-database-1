@@ -5,7 +5,7 @@
   "published": "2026-11-24T21:13:37Z",
   "aliases": [],
   "summary": "github.com/insomniacslk/dhcp permits denial of service through a malformed IPv4 payload length",
-  "details": "In github.com/insomniacslk/dhcp/dhcpv4/nclient4, BroadcastRawUDPConn.ReadFrom does not validate that the IPv4 payload length is sufficient to hold a UDP header before calculating the DHCP payload length. A frame with an IPv4 total-length field specifying fewer than eight payload bytes results in a negative DHCP length, causing a panic in buf.Consume due to a negative slice bound.",
+  "details": "In github.com/insomniacslk/dhcp/dhcpv4/nclient4, BroadcastRawUDPConn.ReadFrom does not validate that the IPv4 payload length is sufficient to hold a UDP header before calculating the DHCP payload length. A frame with an IPv4 total-length field specifying fewer than eight payload bytes results in a negative DHCP length, causing a panic in buf.Consume due to a negative slice bound.\n\n[Hsiu-Chi Tsai (@thc1006)](https://github.com/thc1006) [reported the issue](https://github.com/golang/vulndb/issues/6237) and [wrote the upstream fix](https://github.com/insomniacslk/dhcp/pull/583).",
   "severity": [
     {
       "type": "CVSS_V4",
