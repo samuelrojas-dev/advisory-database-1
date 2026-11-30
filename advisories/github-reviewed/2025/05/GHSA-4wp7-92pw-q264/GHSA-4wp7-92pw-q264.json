@@ -72,14 +72,11 @@
               "introduced": "6.0.0"
             },
             {
-              "fixed": "6.0.28"
+              "last_affected": "6.0.27"
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 6.0.27"
-      }
+      ]
     },
     {
       "package": {
@@ -94,14 +91,11 @@
               "introduced": "0"
             },
             {
-              "fixed": "5.3.43"
+              "last_affected": "5.3.42"
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 5.3.42"
-      }
+      ]
     }
   ],
   "references": [
