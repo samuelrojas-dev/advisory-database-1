@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hh9h-mfc8-j5wq",
+  "modified": "2026-11-30T15:32:04Z",
+  "published": "2026-11-30T15:32:04Z",
+  "aliases": [
+    "CVE-2026-107131"
+  ],
+  "details": "Improper validation of firmware update packages may allow an authenticated attacker with the ability to provide a specially crafted update package to execute arbitrary commands with elevated privileges during the firmware update process. This could result in full compromise of the affected device. While the firmware update can be initiated remotely, exploitation requires a malicious update package to be physically provided to the device via USB storage or SD card.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107131"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/resources-tools/resources/ics-recommended-practices"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.first.org/cvss/calculator/3.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0019.json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sick.com/.well-known/csaf/white/2026/sca-2026-0019.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sick.com/media/docs/9/19/719/special_information_sick_operating_guidelines_cybersecurity_by_sick_en_im0106719.pdf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.sick.com/psirt"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-347"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:17:28Z"
+  }
+}

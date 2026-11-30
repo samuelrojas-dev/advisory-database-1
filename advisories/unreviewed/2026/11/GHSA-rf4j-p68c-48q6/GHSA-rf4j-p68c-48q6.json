@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rf4j-p68c-48q6",
+  "modified": "2026-11-30T15:32:18Z",
+  "published": "2026-11-30T15:32:18Z",
+  "aliases": [
+    "CVE-2026-139136"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/mlx5: Only set num_doorbells on a fully initialized SF\n\nThe validation for the num_doorbells devlink param rejects values\ngreater than num_channels. For lightweight SFs, this ends up accessing\na NULL priv->eq_table, leading to a crash.\n\nFix that by rejecting setting num_doorbells on uninitialized SFs.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139136"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2dbe2d06ec09a8cc06186cc052217f666f45e9d1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3338ecb532c27af28c7c41eaaab4b0b7795f6a0f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/fa503935c2d6603856dafff0a0852631ab6e9503"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:18:30Z"
+  }
+}

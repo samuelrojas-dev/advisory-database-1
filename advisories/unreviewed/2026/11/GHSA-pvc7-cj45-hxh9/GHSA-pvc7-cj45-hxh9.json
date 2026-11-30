@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pvc7-cj45-hxh9",
+  "modified": "2026-11-30T15:32:31Z",
+  "published": "2026-11-30T15:32:31Z",
+  "aliases": [
+    "CVE-2026-139445"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/mlx5: Cancel software CQ notifications before teardown\n\nGSI completions queue notify_work to invoke the CQ completion handler.\nCQ destruction drains hardware events and core polling, but does not\ncancel this software notifier.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139445"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0832b7d3e7ebd4b9bc0bfcbe32337d1cfbc6d623"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/15be41287b4658b653a6f9e9695e9f3822556283"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2eb0aae68b410b1f2178362e8ab216d95d7fd62f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5b50136c93a4a04db1602f89d7533bb8c04ec5ed"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6a3ee4072e9ca2ff956bfe64c19234f9140cb528"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a0ab2bb269e7fd8523f87950b91a42a36c7f8f2a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f8605fc56f0c45a91f7d1cbd273ca7b32e4c36d8"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:19:15Z"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qpjm-qcwq-79m8",
+  "modified": "2026-11-30T15:32:18Z",
+  "published": "2026-11-30T15:32:18Z",
+  "aliases": [
+    "CVE-2026-139119"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nblock: partitions/mac: compute the sectors in 64 bits\n\nstart_block and block_count are converted to 512 byte sectors in 32-bit\narithmetic, although put_partition() takes a sector_t. With a block size\nabove 512 bytes anything beyond 2TiB wraps and the partition lands on\ntop of another one.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139119"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/00cd90f87a1a98f37a78394f7861d61505802685"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/19ffd201c2622363a30be5e2535520b1c80647fa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/20e613fe1c125416cbdadaf85c78c0c5877093a2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5312c2da586b1ae427eb7002617c5b79c337a3db"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6c55f94317249bc195e197f6a8730c843e72ea8c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/97e914f44714a81c56809c9d8cd113774ad45b14"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e95b0cb0825c28580144f5aa5ed137d906ce61d7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f0da56564f073a747eddd2bce75b3fb44af7055c"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:18:22Z"
+  }
+}

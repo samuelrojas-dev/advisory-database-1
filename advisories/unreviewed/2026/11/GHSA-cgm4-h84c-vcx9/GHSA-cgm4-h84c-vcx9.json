@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cgm4-h84c-vcx9",
+  "modified": "2026-11-30T15:32:30Z",
+  "published": "2026-11-30T15:32:30Z",
+  "aliases": [
+    "CVE-2026-139413"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nfs/ntfs3: fix ntfs_fnd leak when compare function is missing\n\nindx_insert_entry(), indx_delete_entry() and indx_update_dup() take a\nfinder via fnd_get() before calling get_cmp_func().  If no compare\nfunction is available they return -EINVAL and never release the finder.\n\nJump to the existing out path so fnd_put() still runs.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139413"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/86ba91170c03e02eee767d82a9a7f2048e51a5e4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f8a6e94fe95c6037c6fcd9ccf93358c81eb81cf3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:19:10Z"
+  }
+}

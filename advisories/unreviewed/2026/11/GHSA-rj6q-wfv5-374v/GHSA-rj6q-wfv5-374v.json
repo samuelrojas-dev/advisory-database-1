@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rj6q-wfv5-374v",
+  "modified": "2026-11-30T15:32:09Z",
+  "published": "2026-11-30T15:32:09Z",
+  "aliases": [
+    "CVE-2026-138910"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nmedia: mtk-jpeg: Fix runtime PM leak in mtk_jpegdec_worker()\n\npm_runtime_get_sync() leaves the device's runtime PM usage count\nincremented even when it fails.  mtk_jpegdec_worker() jumps to\ndec_end on that failure, which does not call pm_runtime_put(), so\nthe reference taken by the failed resume is leaked.\n\nUse pm_runtime_resume_and_get() instead, which drops the reference\nagain when resuming the device fails.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138910"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/09ad627493769b80d5adbf0e8d6fcbb01f03f227"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/82d35074100024399798c4d47d8cd78b6a92af37"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a210840ed70921f04e7c74074950a3da1bbc5e2f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/be02c5649ce74d701cf8dacfe850700c0ee3b5b3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/befd4506174addc5e85641b4ef304c9247b48c55"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:17:49Z"
+  }
+}

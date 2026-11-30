@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8763-9jhq-wh32",
+  "modified": "2026-11-30T15:32:01Z",
+  "published": "2026-11-30T15:32:01Z",
+  "aliases": [
+    "CVE-2026-100012"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs: wait for attribute folio writeback before update\n\nntfs_inode_attr_pwrite() locks an attribute folio before copying a new\nattribute image into it, but taking the folio lock does not wait for an\nalready-running writeback BIO to complete. The writeback path can unlock\nthe folio while PG_writeback remains set and the BIO still references the\nfolio memory.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100012"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/418452b43d722b3c1e9a711c9f49f3dbe2afaf34"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e867437ea95f1af5d0fafafeeaa455aa763bc419"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:17:15Z"
+  }
+}

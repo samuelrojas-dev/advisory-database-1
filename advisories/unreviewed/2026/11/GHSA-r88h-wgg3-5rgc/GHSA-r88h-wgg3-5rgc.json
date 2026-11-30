@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r88h-wgg3-5rgc",
+  "modified": "2026-11-30T15:32:02Z",
+  "published": "2026-11-30T15:32:02Z",
+  "aliases": [
+    "CVE-2026-100049"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDS/IB: validate receive fragment completions\n\nrds_ib_process_recv() accounts every receive fragment as contributing\nmin(i_recv_data_rem, RDS_FRAG_SIZE) bytes, regardless of the completion\nlength. When a completion is shorter than the header-declared amount,\nreceive accounting can advance beyond the payload supplied by the\ncompletion.\n\nOnly an IB_WC_RECV completion has the buffer layout expected by this\nreceive path. Other successful completion opcodes must not be interpreted\nas ordinary receive completions.\n\nReject successful completions with any other opcode before processing\ntheir length. For ordinary receive completions, require enough payload\nto cover the amount accounted to the fragment before linking its page\ninto the incoming message.\n\nThis is compatible with the current transmit paths. MSG_ZEROCOPY is\nrestricted to RDS/TCP, while RDS/IB copied and page-vector messages use\nfull-sized non-final scatterlist entries.\n\nFound during an LLM-assisted source audit and validated under KMSAN with\na malformed short receive completion.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-100049"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4980879032bbc2d63f976f5b7f222105cea20ecb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/58c52d9721f717601a6c81873a7cb874ce823697"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/65cf6863606b0507a7c3bd1711317e4f5d6b8b7e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6981ae0240261d1e7fcf7fcd908e60817bf5131f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/72f19e8e0ca567c049b12b0e6555bbcd21381f32"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a677ab813e65019351c45641f6cafbee6e9cb491"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c6adad6d0e4daed47728e1e683122833ef476c67"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d968885693074d458d3cac46319bcda9b5c1f8ed"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:17:22Z"
+  }
+}

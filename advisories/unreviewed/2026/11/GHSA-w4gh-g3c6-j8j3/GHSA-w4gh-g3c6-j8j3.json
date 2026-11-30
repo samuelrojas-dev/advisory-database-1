@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w4gh-g3c6-j8j3",
+  "modified": "2026-11-30T15:32:24Z",
+  "published": "2026-11-30T15:32:24Z",
+  "aliases": [
+    "CVE-2026-139259"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nntfs: clear stale pagecache on initialized-size extension\n\niomap_zero_range() skips holes, so EOF-polluted cache data can survive\ngap zeroing. Discard the uninitialized cache range before advancing\ninitialized_size so later reads cannot expose stale bytes.\n\nPerform the cleanup in ntfs_extend_initialized_size() so both file writes\nand shared writable mmap preparation use it. Hold the invalidate lock\nwhile reading initialized_size, clearing the cache, zeroing the gap, and\nupdating the attribute. Release the lock on every exit path.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139259"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1820e5d78ca7393866e4615a9b1f17fd3050dc25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/58442927b729acbe2b7c7f7ad888d040c44faa3e"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:18:48Z"
+  }
+}

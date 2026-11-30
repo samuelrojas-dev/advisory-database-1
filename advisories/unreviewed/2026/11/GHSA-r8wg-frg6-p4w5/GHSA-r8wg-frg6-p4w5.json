@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r8wg-frg6-p4w5",
+  "modified": "2026-11-30T15:32:35Z",
+  "published": "2026-11-30T15:32:35Z",
+  "aliases": [
+    "CVE-2026-139535"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nASoC: rt711-sdw: always cancel jack work on remove\n\nrt711_sdw_remove() cancels the jack and calibration work only when\nhw_init is true. rt711_update_status() clears hw_init when the SoundWire\nslave becomes unattached, but work may already have been queued by\nrt711_interrupt_callback() or the jack initialization path.\n\nA remove after that status update can therefore skip the cancellation and\nleave work pending after the codec private data has been freed.\n\nThe work objects are initialized during probe, so cancel them\nunconditionally instead of relying on the mutable hw_init state.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139535"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/01cf2c92569a5e6a93feccb4baff779312e1185b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/09c78671347bd6e1b84fca622baec7bad9cfa04d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3bdcb3d2ea58679e1ea75d05dee6620fe7406f6c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3df83e48591318c238b502006829d6ca29b880f7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4bf78e3d9e324f9f2e39feecedd4f70b05baeb16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a947604aa5156cc8fe18b2993b22eaf7540570b3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/fa28e29f2f28741718130343a122b16864e67e14"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-11-30T14:19:30Z"
+  }
+}
