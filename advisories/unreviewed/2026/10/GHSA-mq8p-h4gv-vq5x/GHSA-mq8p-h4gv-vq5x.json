@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mq8p-h4gv-vq5x",
-  "modified": "2026-10-18T18:32:04Z",
+  "modified": "2026-11-30T12:30:27Z",
   "published": "2026-10-18T18:32:04Z",
   "aliases": [
     "CVE-2026-98802"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-98802"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/894579fb0eacf0cf088466ca2a86f919dad5da13"
     },
     {
       "type": "WEB",
