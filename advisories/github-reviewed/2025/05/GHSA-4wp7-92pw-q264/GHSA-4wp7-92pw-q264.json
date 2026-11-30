@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4wp7-92pw-q264",
-  "modified": "2025-06-02T16:03:00Z",
+  "modified": "2025-06-02T16:03:03Z",
   "published": "2025-05-16T21:32:12Z",
   "aliases": [
     "CVE-2025-22233"
@@ -72,11 +72,14 @@
               "introduced": "6.0.0"
             },
             {
-              "last_affected": "6.0.23"
+              "fixed": "6.0.28"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 6.0.27"
+      }
     },
     {
       "package": {
@@ -91,11 +94,14 @@
               "introduced": "0"
             },
             {
-              "last_affected": "5.3.39"
+              "fixed": "5.3.43"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 5.3.42"
+      }
     }
   ],
   "references": [
