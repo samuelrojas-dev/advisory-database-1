@@ -25,10 +25,29 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "2.9.0"
+              "introduced": "2.19.0"
             },
             {
               "fixed": "2.19.9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "RubyGems",
+        "name": "json"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.9.0"
+            },
+            {
+              "fixed": "2.18.5"
             }
           ]
         }
@@ -49,8 +68,32 @@
       "url": "https://github.com/ruby/json/commit/996bac686d64e4e3aaeae03b14a7f9ee9695ebdb"
     },
     {
+      "type": "WEB",
+      "url": "https://github.com/ruby/json/commit/fcfb25c1975e54eed1ec920e999bd97ae618c15b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:47932"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:48482"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-54696"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2495409"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/ruby/json"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ruby/json/releases/tag/v2.18.5"
     },
     {
       "type": "WEB",
@@ -59,6 +102,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/rubysec/ruby-advisory-db/blob/master/gems/json/CVE-2026-54696.yml"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.access.redhat.com/data/csaf/v2/vex/2026/cve-2026-54696.json"
     }
   ],
   "database_specific": {
