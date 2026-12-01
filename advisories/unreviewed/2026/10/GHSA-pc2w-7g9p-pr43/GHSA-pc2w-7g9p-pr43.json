@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pc2w-7g9p-pr43",
-  "modified": "2026-12-01T09:30:24Z",
+  "modified": "2026-12-01T15:31:10Z",
   "published": "2026-10-31T12:31:15Z",
   "aliases": [
     "CVE-2026-120194"
@@ -42,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:105857"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:105858"
     },
     {
       "type": "WEB",
