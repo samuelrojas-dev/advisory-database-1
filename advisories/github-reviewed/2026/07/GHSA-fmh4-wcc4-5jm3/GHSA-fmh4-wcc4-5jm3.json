@@ -1,13 +1,13 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fmh4-wcc4-5jm3",
-  "modified": "2026-07-20T19:24:41Z",
+  "modified": "2026-07-20T19:24:43Z",
   "published": "2026-07-07T20:54:51Z",
   "aliases": [
     "CVE-2026-53514"
   ],
   "summary": "Better Auth vulnerable to unauthorized invitation acceptance via unverified email match in organization plugin",
-  "details": "### Am I affected?\n\nUsers are affected if all of the following are true:\n\n- Their application uses `better-auth` with the `organization` plugin (`import { organization } from \"better-auth/plugins/organization\"`).\n- Their application enables a sign-up surface that allows arbitrary unverified email registration. Most commonly `emailAndPassword: { enabled: true }` without `requireEmailVerification: true`.\n- Their application has not set `requireEmailVerificationOnInvitation: true` on the `organization()` options.\n- Their application invitation distribution flow allows anyone other than the invited mailbox owner to obtain the `invitationId`. Examples: admin UI surfacing the link, copy-paste into chat, forwarded email, mail-forwarding rules at the recipient's domain, link previews logging the URL, or a custom `sendInvitationEmail` integration that sends to a non-owner channel.\n\nIf their application set `emailAndPassword: { enabled: true, requireEmailVerification: true }` so unverified rows cannot reach a usable session, they are not affected. Setting `requireEmailVerificationOnInvitation: true` closes `acceptInvitation` and `rejectInvitation`, but `getInvitation` and `listUserInvitations` remain ungated even with that flag.\n\nFix:\n\n1. Upgrade to `better-auth@1.6.11` or later.\n2. If developers cannot upgrade their application, see workarounds below.\n\n### Summary\n\nThe organization plugin's `acceptInvitation` endpoint trusts an email-string equality check as proof that the session user owns the invited address. With Better Auth's stock `emailAndPassword: { enabled: true }` configuration, `requireEmailVerification` defaults to `false`, so an attacker can sign up a row keyed to `victim@target.example` (auto-signed-in, `emailVerified: false`) before the legitimate owner. When an organization admin invites that address, the attacker presents the `invitationId` and accepts the invitation, joining the organization at the invited role.\n\n### Details\n\nThe recipient gate compares `invitation.email.toLowerCase()` to `session.user.email.toLowerCase()` and returns 403 on mismatch. The opt-in `requireEmailVerificationOnInvitation` flag adds an `emailVerified` check, but it defaults to `false` and only fires on `acceptInvitation` and `rejectInvitation`; `getInvitation` and `listUserInvitations` have no `emailVerified` gate at all.\n\nThe bearer token (`invitationId`) is by default 32 chars over `[a-zA-Z0-9]` (~190 bits), so the realistic attack vector is leakage of the invitation link rather than brute force.\n\nThe fix shape defaults the `emailVerified` gate to on and extends it across all four invitation endpoints (`acceptInvitation`, `rejectInvitation`, `getInvitation`, `listUserInvitations`). This is the same trust-primitive class as GHSA-g38m-r43w-p2q7 (OAuth auto-link); both ship the rule \"email equality is not ownership proof; both sides must prove ownership\".\n\n### Patches\n\nFixed in `better-auth@1.6.11`. All four invitation recipient endpoints (`acceptInvitation`, `rejectInvitation`, `getInvitation`, `listUserInvitations`) now require the session user's `emailVerified` to be `true` in addition to the email-string match. The `requireEmailVerificationOnInvitation` option default flips from `false` to `true`, so applications are secure out of the box.\n\n`getInvitation` and `listUserInvitations` use the new `EMAIL_VERIFICATION_REQUIRED_FOR_INVITATION` error code so the wording matches the operation; `acceptInvitation` and `rejectInvitation` keep the existing `EMAIL_VERIFICATION_REQUIRED_BEFORE_ACCEPTING_OR_REJECTING_INVITATION` code. Server-side calls to `listUserInvitations` that pass `ctx.query.email` without an authenticated session continue to bypass the gate; the gate is specific to session-authenticated recipient calls.\n\nIntegrators who intentionally accept invitations on unverified sessions can preserve the legacy permissive behavior with `organization({ requireEmailVerificationOnInvitation: false })`. The option is marked `@deprecated`; the gate at each call site carries a `FIXME` pointing at the next-minor follow-up that drops the option and makes the check unconditional. Operators that take this opt-out should understand the takeover risk before doing so.\n\n### Workarounds\n\nIf developers cannot upgrade their applications immediately:\n\n- **Set `organization({ requireEmailVerificationOnInvitation: true })`**. Closes `acceptInvitation` and `rejectInvitation` against unverified sessions. Does not close `getInvitation` or `listUserInvitations`.\n- **Set `emailAndPassword.requireEmailVerification: true`** (or remove email/password sign-up entirely). Closes the pre-registration step itself.\n- **Layer middleware** on the organization invitation routes that asserts `session.user.emailVerified === true` and rejects otherwise.\n\n### Impact\n\n- **Account takeover via pre-account hijacking on the org invitation surface**: the attacker, holding only an unverified self-issued session and the leaked `invitationId`, joins the organization as a member at the invited role.\n- **Organization membership reach**: the attacker reads invitation contents and any organization-scoped data the joined role can see, and acts as a member of the victim organization.\n\n### Credit\n\nReported by @widavies.\n\n### Resources\n\n- [CWE-287: Improper Authentication](https://cwe.mitre.org/data/definitions/287.html)\n- [CWE-345: Insufficient Verification of Data Authenticity](https://cwe.mitre.org/data/definitions/345.html)\n- [CWE-862: Missing Authorization](https://cwe.mitre.org/data/definitions/862.html)\n- [CWE-441: Unintended Proxy or Intermediary](https://cwe.mitre.org/data/definitions/441.html)",
+  "details": "## Am I affected?\n\nYou may be affected if you use the `organization` plugin of `better-auth` before `1.6.11`, or from `1.6.14` until the fixed versions under Patches, and **all** of these are true:\n\n- Users can sign in before they verify their email. The common case is `emailAndPassword: { enabled: true }` without requiring email verification before sign-in.\n- You have not set `requireEmailVerificationOnInvitation: true` in the `organization()` options.\n- Someone other than the invited person can get an invitation ID, for example from an admin screen, a forwarded email, or an invitation list shown to organization members.\n\nYou are not affected if **any** of these are true:\n\n- A user whose email is not verified cannot get a usable session.\n- You set `organization({ requireEmailVerificationOnInvitation: true })` for the affected invitation flows.\n\n## Summary\n\nThe organization plugin lets a signed-in user act on an invitation when their email matches the invited email and they have the invitation ID. It does not always check that the email is verified. In apps that allow sign-in before verification, a person can sign up with the invited email address before the real mailbox owner accepts.\n\n## Impact\n\nA person with an unverified session for the invited email address can accept the invitation if they obtain its ID. This can give them organization membership that the organization did not intend to grant. Their access is limited to the role and permissions attached to that invitation.\n\n## Patches\n\n`better-auth@1.6.11` through `1.6.13` require a verified email by default for every invitation action by the recipient. That default blocked common sign-up flows from invitation links, so `better-auth@1.6.14` allows the normal emailed invitation flow again for invitation IDs that Better Auth generates.\n\n`better-auth@1.7.16` and `1.8.0-beta.5` close the remaining ways Better Auth exposed invitation IDs. Organization invitation lists return pending invitations only to members whose role can create invitations, and invitation IDs are random on adapters with sequential default IDs, such as MongoDB. Upgrade to `1.7.16`, or to `1.8.0-beta.5` on the beta line.\n\nIf your app shows invitation IDs to other people itself, for example in an admin screen or through custom delivery, also apply one of the workarounds below.\n\n## Workarounds\n\nUse one of these:\n\n- Set `organization({ requireEmailVerificationOnInvitation: true })`. This requires a verified email before a user can act on an invitation by its ID.\n- Require a verified email before sign-in, for example with `emailAndPassword.requireEmailVerification: true`. A user whose email is not verified then cannot get a usable session.\n- Do not expose invitation IDs outside the invited mailbox. If your app shows organization invitation lists, add your own permission checks, or do not return invitation IDs that can be used to accept to users who should not have them.\n- Add middleware to the organization invitation routes that rejects any request where the session user's `emailVerified` value is not `true`.\n\nApps should use the first or second option when any of these apply:\n\n- They expose invitation IDs outside the invited user's mailbox.\n- They show organization invitation lists to members.\n- They use custom invitation delivery.\n- They allow unverified email and password sessions for sensitive organizations.\n\n## Technical details\n\nThe recipient invitation endpoints use `session.user.email` and an invitation ID to decide whether the current session can act on an invitation. The original report covered `acceptInvitation`, which checked that `invitation.email.toLowerCase()` matched `session.user.email.toLowerCase()`. A matching email string does not prove that the session owner controls the mailbox when the session email is unverified.\n\nAn invitation ID can reach someone other than the invited mailbox owner in many ways: an admin UI that shows the link, a link copied into chat, a forwarded email, a mailbox forwarding rule, a link preview, custom invitation delivery, or an organization-member invitation list that returns pending invitation IDs.\n\n`better-auth@1.6.11` requires `session.user.emailVerified === true` by default for all four recipient endpoints: `acceptInvitation`, `rejectInvitation`, `getInvitation`, and `listUserInvitations`.\n\nFrom `better-auth@1.6.14`, the default depends on how invitation IDs are created:\n\n- `listUserInvitations` always requires a verified email, because it finds invitation IDs from `session.user.email`.\n- `acceptInvitation`, `rejectInvitation`, and `getInvitation` do not require a verified email when Better Auth uses its built-in opaque invitation IDs. This includes the default ID generator and `advanced.database.generateId: \"uuid\"`.\n- When invitation IDs are externally controlled or predictable, these three calls require a verified email unless the app sets `requireEmailVerificationOnInvitation: false`. This covers `advanced.database.generateId: \"serial\"`, `advanced.database.generateId: false`, and custom ID generation.\n\n## References\n\n- [CWE-287: Improper Authentication](https://cwe.mitre.org/data/definitions/287.html)\n- [CWE-345: Insufficient Verification of Data Authenticity](https://cwe.mitre.org/data/definitions/345.html)\n- [CWE-862: Missing Authorization](https://cwe.mitre.org/data/definitions/862.html)\n- [CWE-441: Unintended Proxy or Intermediary](https://cwe.mitre.org/data/definitions/441.html)\n- [PR #9877](https://github.com/better-auth/better-auth/pull/9877)\n- [Release v1.6.14](https://github.com/better-auth/better-auth/releases/tag/v1.6.14)",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -33,6 +33,44 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "better-auth"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.6.14"
+            },
+            {
+              "fixed": "1.7.16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "better-auth"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.8.0-beta.0"
+            },
+            {
+              "fixed": "1.8.0-beta.5"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
@@ -43,6 +81,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-53514"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/better-auth/better-auth/pull/12198"
     },
     {
       "type": "WEB",
@@ -59,6 +101,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/better-auth/better-auth/releases/tag/v1.6.11"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/better-auth/better-auth/releases/tag/v1.7.16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/better-auth/better-auth/releases/tag/v1.8.0-beta.5"
     }
   ],
   "database_specific": {
