@@ -1,13 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-86w9-cpqp-85rv",
-  "modified": "2026-12-01T14:07:49Z",
+  "modified": "2026-12-01T17:52:43Z",
   "published": "2026-09-03T21:31:15Z",
-  "aliases": [
-    "CVE-2026-85393"
-  ],
-  "summary": "node-forge RSA PKCS#1 v1.5 signature verification accepts extra nested DigestAlgorithm elements",
-  "details": "node-forge through 1.4.0 fails to validate element count in nested DigestAlgorithm sequences during RSA PKCS#1 v1.5 signature verification. Attackers can embed garbage bytes inside the DigestAlgorithm sequence to forge valid signatures for arbitrary messages using low-exponent RSA keys. This is an incomplete fix for CVE-2026-33894.",
+  "withdrawn": "2026-12-01T17:52:43Z",
+  "aliases": [],
+  "summary": "Duplicate Advisory: node-forge RSA PKCS#1 v1.5 signature verification accepts extra nested DigestAlgorithm elements",
+  "details": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-2g46-22mc-6gwp. This link is maintained to preserve external references.\n\n## Original Description\n\nnode-forge through 1.4.0 fails to validate element count in nested DigestAlgorithm sequences during RSA PKCS#1 v1.5 signature verification. Attackers can embed garbage bytes inside the DigestAlgorithm sequence to forge valid signatures for arbitrary messages using low-exponent RSA keys. This is an incomplete fix for CVE-2026-33894.",
   "severity": [
     {
       "type": "CVSS_V3",
