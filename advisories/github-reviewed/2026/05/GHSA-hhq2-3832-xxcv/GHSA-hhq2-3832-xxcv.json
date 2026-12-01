@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hhq2-3832-xxcv",
-  "modified": "2026-06-09T10:22:09Z",
+  "modified": "2026-06-09T10:22:13Z",
   "published": "2026-05-01T09:30:25Z",
   "aliases": [
     "CVE-2026-43001"
@@ -28,7 +28,45 @@
               "introduced": "13.0.0"
             },
             {
-              "last_affected": "29.0.1"
+              "fixed": "27.0.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "keystone"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "28.0.0"
+            },
+            {
+              "fixed": "28.0.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "keystone"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "29.0.0"
+            },
+            {
+              "fixed": "29.0.2"
             }
           ]
         }
