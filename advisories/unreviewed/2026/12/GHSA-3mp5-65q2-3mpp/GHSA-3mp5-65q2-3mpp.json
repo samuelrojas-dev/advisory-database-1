@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3mp5-65q2-3mpp",
-  "modified": "2026-12-01T00:30:29Z",
+  "modified": "2026-12-01T03:31:11Z",
   "published": "2026-12-01T00:30:29Z",
   "aliases": [
     "CVE-2026-137097"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/HUCKFINN/Net-WoRMS-1.901/source/CHANGELOG"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/11/30/23"
     }
   ],
   "database_specific": {
