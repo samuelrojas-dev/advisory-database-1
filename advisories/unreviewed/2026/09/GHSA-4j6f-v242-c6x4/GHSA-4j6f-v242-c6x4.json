@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4j6f-v242-c6x4",
-  "modified": "2026-09-02T12:31:29Z",
+  "modified": "2026-09-02T12:31:32Z",
   "published": "2026-09-02T12:31:29Z",
   "aliases": [
     "CVE-2026-18672"
   ],
+  "summary": "Telerik UI for ASP.NET AJAX RadImageEditor Path Traversal",
   "details": "In Progress® Telerik® UI for AJAX prior to v2026.3.812, insufficient validation of client-supplied state in RadImageEditor may allow an attacker to influence which file is returned by the control's image cache, potentially exposing file contents outside the intended image directories.",
   "severity": [
     {
@@ -13,7 +14,30 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "NuGet",
+        "name": "Telerik.UI.for.AspNet.Ajax.Net462"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2011.2.712"
+            },
+            {
+              "fixed": "2026.3.812"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 2026.2.708"
+      }
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
