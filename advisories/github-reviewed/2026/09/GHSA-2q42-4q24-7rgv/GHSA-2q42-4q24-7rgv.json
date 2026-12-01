@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2q42-4q24-7rgv",
-  "modified": "2026-09-08T21:31:09Z",
+  "modified": "2026-12-01T14:35:01Z",
   "published": "2026-09-08T21:31:09Z",
   "aliases": [],
   "summary": "OpenAPI3 version value escapes `emitterOutputDir` and overwrites YAML/JSON outside the output tree",
@@ -26,11 +26,14 @@
               "introduced": "0"
             },
             {
-              "last_affected": "1.15.0"
+              "fixed": "1.16.0"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 1.15.0"
+      }
     },
     {
       "package": {
@@ -45,11 +48,14 @@
               "introduced": "0"
             },
             {
-              "last_affected": "1.15.0"
+              "fixed": "1.16.0"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 1.15.0"
+      }
     }
   ],
   "references": [
@@ -68,6 +74,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/microsoft/typespec"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/microsoft/typespec/releases/tag/typespec-stable@1.16.0"
     }
   ],
   "database_specific": {
