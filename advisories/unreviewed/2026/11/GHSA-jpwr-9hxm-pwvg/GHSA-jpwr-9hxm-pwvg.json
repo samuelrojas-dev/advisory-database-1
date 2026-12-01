@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jpwr-9hxm-pwvg",
-  "modified": "2026-11-30T15:32:13Z",
+  "modified": "2026-12-01T06:31:15Z",
   "published": "2026-11-30T15:32:13Z",
   "aliases": [
     "CVE-2026-139016"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndm vdo indexer: prevent delta list overflow on load\n\nCheck for corrupted delta lists sizes that overflow the\nmemory available for the delta_lists. An overflow can\ncause the delta list data to be written outside the\nreserved delta memory space.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-30T14:18:05Z"

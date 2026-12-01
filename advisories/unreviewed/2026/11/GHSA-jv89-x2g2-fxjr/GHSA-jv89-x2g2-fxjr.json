@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jv89-x2g2-fxjr",
-  "modified": "2026-11-30T15:32:25Z",
+  "modified": "2026-12-01T06:31:21Z",
   "published": "2026-11-30T15:32:25Z",
   "aliases": [
     "CVE-2026-139281"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnetfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset\n\nfind_prev_fhdr() returns the offset of the Next Header field before an\nIPv6 Fragment header through an int pointer, but stores the offset in a\nu8 local.  An extension header chain can put this field beyond byte 255,\ncausing the offset to wrap before it is saved in the fragment queue.\n\nReassembly later uses the wrapped value to update the preceding Next\nHeader field.  This overwrites another byte in the IPv6 header chain and\ncan make conntrack parse a different transport tuple from the one used\nby IPv6 local delivery.  A two-fragment packet can, for example, be\nrecorded as UDP destination port 53 while its payload is delivered to\nUDP port 9999.\n\nUse int for the working offset, matching the output argument and the\nother offset variables in this path.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -49,7 +54,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-30T14:18:51Z"
