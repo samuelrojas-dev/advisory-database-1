@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v4pc-h4fm-jrjr",
-  "modified": "2026-11-24T21:31:07Z",
+  "modified": "2026-12-02T15:32:12Z",
   "published": "2026-11-24T21:31:07Z",
   "aliases": [
     "CVE-2026-133934"
   ],
   "details": "Improper authentication in the passkey signing service in Devolutions Remote Desktop Manager 2026.3.18.0 and earlier allows a local attacker to list and use the passkeys of another user via a pre-created legacy named pipe.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-283"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-11-24T19:18:10Z"
