@@ -6,7 +6,7 @@
   "aliases": [
     "CVE-2026-93450"
   ],
-  "summary": "Update Ecosystem, affected and fixed versions for go.",
+  "summary": "Update eco-system, affected and fixed packages for go",
   "details": "go-openapi/swag jsonutils before 0.27.1 contains a stack overflow vulnerability in ordered JSON parsing and serialization due to unbounded recursion with no depth limit. Remote unauthenticated attackers can submit deeply nested JSON documents to services accepting OpenAPI specifications, causing fatal stack overflow that terminates the process and all in-flight requests.",
   "severity": [
     {
@@ -49,7 +49,7 @@
       "url": "https://github.com/go-openapi/swag/commit/0c24346ced59a25811e8694a915e7131d25ccb0e"
     },
     {
-      "type": "WEB",
+      "type": "PACKAGE",
       "url": "https://github.com/go-openapi/swag"
     },
     {
@@ -59,6 +59,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/go-openapi/swag/blob/v0.27.0/jsonutils/adapters/stdlib/json/ordered_map.go#L214"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/go-openapi/swag/releases/tag/v0.27.1"
     },
     {
       "type": "WEB",
