@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vf5j-26gg-fv27",
+  "modified": "2026-12-03T12:31:01Z",
+  "published": "2026-12-03T12:31:01Z",
+  "aliases": [
+    "CVE-2026-142969"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nUSB: serial: upd78f0730: fix NULL-deref on hangup\n\nThe port tty pointer is cleared on hangup before deasserting the modem\ncontrol signals and should not be used in the dtr_rts() callback.\n\nFactor out a new upd78f0730_port_tiocmset() helper that can be used in\nupd78f0730_dtr_rts() to avoid dereferencing a NULL-pointer on hangup\n(e.g. on disconnect).\n\nThis issue was flagged by an LLM.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142969"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0b151424054d8fe3cb4967337516ba38b1d1a329"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0e0b1fcfb80c0490bda7f7eb633ebb5e431c2e16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6aacb6cbc27ac03379a5fb06be3ed723f2b325ba"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/db47e4bce733f0dc6fb9ae0caaf24942fb2c05af"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:17:19Z"
+  }
+}

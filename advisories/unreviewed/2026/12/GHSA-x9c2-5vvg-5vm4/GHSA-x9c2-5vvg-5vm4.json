@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x9c2-5vvg-5vm4",
+  "modified": "2026-12-03T12:31:05Z",
+  "published": "2026-12-03T12:31:04Z",
+  "aliases": [
+    "CVE-2026-143088"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nhwmon: (scmi) Check channel config allocation\n\nscmi_hwmon_add_chan_info() can fail to allocate a channel's config\narray. Ignoring that error leaves a channel with a NULL config pointer\nin the hwmon chip info, which hwmon dereferences while registering the\ndevice.\n\nCheck the helper's return value and abort probe on failure.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143088"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/71a49058037c3e136975e2802211f3541452e5ad"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8b9614c6a337cbf5345b64f231d1b43b768c3480"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a2996d892d0150d059d39c683d95d6fd7a37630a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d03ccfac51c1ede0ed24ecbe74569d2bc78ff679"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:17:39Z"
+  }
+}

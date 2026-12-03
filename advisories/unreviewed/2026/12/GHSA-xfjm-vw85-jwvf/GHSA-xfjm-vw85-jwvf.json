@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xfjm-vw85-jwvf",
+  "modified": "2026-12-03T12:30:59Z",
+  "published": "2026-12-03T12:30:59Z",
+  "aliases": [
+    "CVE-2026-108017"
+  ],
+  "details": "HCL BigFix UI is affected by a Missing Security Header vulnerability where the web interface does not return a Content-Security-Policy header, which could increase the impact of cross-site scripting attacks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-108017"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.hcl-software.com/csm?id=kb_article&sysparm_article=KB0135029"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-693"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:17:11Z"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j9fg-p496-w3rm",
+  "modified": "2026-12-03T12:31:10Z",
+  "published": "2026-12-03T12:31:10Z",
+  "aliases": [
+    "CVE-2026-143280"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nerofs: treat files shared by inode_share as stacked\n\nA file-backed mount whose image or extra device is on a block-backed\nEROFS passes erofs_is_stacked_file(). If inode_share shares that file,\nerofs_real_inode() may pick an inode of a file-backed EROFS in the same\ndomain to read it. File-backed reads then nest in the same task.\n\nTreat files that use erofs_ishare_fops as stacked.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143280"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/601a36d10b39329b7dedf4f9d362db2d9584cc65"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7c26dc33ea7bb677db294bfb4e58d4207477c9e3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:18:12Z"
+  }
+}

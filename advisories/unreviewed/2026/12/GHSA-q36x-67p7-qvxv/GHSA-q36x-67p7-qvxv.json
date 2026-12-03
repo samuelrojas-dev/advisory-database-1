@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q36x-67p7-qvxv",
+  "modified": "2026-12-03T12:31:12Z",
+  "published": "2026-12-03T12:31:12Z",
+  "aliases": [
+    "CVE-2026-143328"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nvirtio_blk: Reset device on probe error paths after DRIVER_OK\n\nvirtblk_probe() marks the device ready before revalidating zones and\nadding the disk, and either of those can fail.  The out_cleanup_disk path\nthey take goes on to delete the virtqueues, but nothing tells the device\nto stop first, so it is still live when the rings are freed.\n\nReset the device at out_cleanup_disk, which is only reachable after\nvirtio_device_ready().  virtblk_remove() and virtblk_freeze_priv() both\nreset before deleting the virtqueues for the same reason.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143328"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/475d310202fdb0f73dccfc1dd7a5d6a02b3377e9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8cd9a096158f21d21e2e9cdc4f92bc93b6a5c0b8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f4f6e9a9cb349003d333f0776de94f12ac95b8d2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/fc9fa365deac82a40fbc44863e62366f25af5f96"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:18:20Z"
+  }
+}

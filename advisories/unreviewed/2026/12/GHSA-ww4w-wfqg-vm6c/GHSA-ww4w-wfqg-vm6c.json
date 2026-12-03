@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ww4w-wfqg-vm6c",
+  "modified": "2026-12-03T12:31:02Z",
+  "published": "2026-12-03T12:31:02Z",
+  "aliases": [
+    "CVE-2026-143020"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndm snapshot: split discards on chunk boundaries\n\ndm-snapshot did not set ti->max_discard_granularity when it allows\ndiscards, so a discard could reach the target unaligned, or spanning\nseveral chunks.  Set the flag, so dm splits discards on chunk\nboundaries.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143020"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/25d677bbd67a12d5057931b1fe3db70bf26a9f84"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4fe2c2baad01da64d47f1a0c8fc093df994bcef5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/96d30f5f69cd04fd4279cc49eb70383e010a187f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a41d5f0b410a0f7752e6050cadd8ee68ba4f5a31"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:17:29Z"
+  }
+}

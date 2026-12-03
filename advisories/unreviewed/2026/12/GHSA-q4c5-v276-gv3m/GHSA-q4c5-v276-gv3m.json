@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q4c5-v276-gv3m",
+  "modified": "2026-12-03T12:31:14Z",
+  "published": "2026-12-03T12:31:14Z",
+  "aliases": [
+    "CVE-2026-116462"
+  ],
+  "details": "Strict name matching in certificate revocation",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116462"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Mbed-TLS/mbedtls"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mbed-tls.readthedocs.io/en/latest/security-advisories/mbedtls-security-advisory-2026-11-crl-name-matching"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-173"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T11:17:21Z"
+  }
+}

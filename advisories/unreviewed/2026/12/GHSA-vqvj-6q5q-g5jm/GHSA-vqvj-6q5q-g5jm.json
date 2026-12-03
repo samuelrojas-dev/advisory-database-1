@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vqvj-6q5q-g5jm",
+  "modified": "2026-12-03T12:31:00Z",
+  "published": "2026-12-03T12:30:59Z",
+  "aliases": [
+    "CVE-2026-13438"
+  ],
+  "details": "When the kubernetesShortURLs feature is enabled, any signed-in user, including one with no organization role, can list, read and delete other users' short URLs through the ShortURL Kubernetes API (missing authorization). A delete can also remove a short URL with the same UID in another organization.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13438"
+    },
+    {
+      "type": "WEB",
+      "url": "https://grafana.com/security/security-advisories/cve-2026-13438"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T10:17:13Z"
+  }
+}

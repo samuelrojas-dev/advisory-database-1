@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wwrw-fv83-p447",
+  "modified": "2026-12-03T12:31:18Z",
+  "published": "2026-12-03T12:31:18Z",
+  "aliases": [
+    "CVE-2026-137842"
+  ],
+  "details": "An external-resource filtering bypass in Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to make a recipient's browser request attacker-selected URLs despite external images being blocked. The HTML sanitizer applies image-neutering policy to image elements but does not apply the same restriction to accepted CSS background-image and list-style-image URLs. Rendering a crafted message or calendar invitation in Classic can therefore disclose the recipient's network address, browser information and message-opening activity to an external server. Same-origin URLs can also invoke GET endpoints with the recipient's session, although any state change depends on the target endpoint's authorization and CSRF protections. ZCS 10.1.0 through 10.1.21 are affected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137842"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jburgess-r7/zimbra-vulnerability-tracker"
+    },
+    {
+      "type": "WEB",
+      "url": "https://rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-183"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-03T12:18:06Z"
+  }
+}
