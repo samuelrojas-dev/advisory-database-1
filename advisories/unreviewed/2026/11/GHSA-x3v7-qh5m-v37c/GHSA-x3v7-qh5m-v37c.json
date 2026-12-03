@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x3v7-qh5m-v37c",
-  "modified": "2026-11-05T21:34:50Z",
+  "modified": "2026-12-03T21:32:41Z",
   "published": "2026-11-05T21:34:50Z",
   "aliases": [
     "CVE-2026-123200"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/vrpn/vrpn/blob/79deb000cc0b47ae49a80c92c78167c02d8a04d8/vrpn_Connection.C#L4554"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vrpn/vrpn/releases/tag/version_07.40"
     },
     {
       "type": "WEB",
