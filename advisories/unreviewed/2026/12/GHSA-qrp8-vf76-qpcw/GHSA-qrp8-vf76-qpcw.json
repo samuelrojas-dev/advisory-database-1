@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qrp8-vf76-qpcw",
-  "modified": "2026-12-03T12:31:19Z",
+  "modified": "2026-12-03T18:33:51Z",
   "published": "2026-12-03T12:31:19Z",
   "aliases": [
     "CVE-2026-93913"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/foqowm9rw4sdrr9l06bp39s61699rcqg"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/03/9"
     }
   ],
   "database_specific": {

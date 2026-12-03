@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h2rv-phfx-h837",
-  "modified": "2026-11-26T12:30:31Z",
+  "modified": "2026-12-03T18:33:41Z",
   "published": "2026-11-26T12:30:31Z",
   "aliases": [
     "CVE-2026-127041"
@@ -25,7 +25,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-798"
+    ],
     "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
