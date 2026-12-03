@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wv53-95j8-739p",
-  "modified": "2026-12-03T06:30:40Z",
+  "modified": "2026-12-03T15:31:27Z",
   "published": "2026-12-03T06:30:39Z",
   "aliases": [
     "CVE-2026-96905"
   ],
   "details": "The Participants Database WordPress plugin through 2.7.8.5 does not restrict the search field of its unauthenticated front-end list-search action to the fields an administrator marked searchable, letting unauthenticated attackers use it as a substring oracle over hidden fields, including the private record-access token, to reconstruct that token and then read and edit any participant's full record.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T06:18:00Z"

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mcpc-7vcx-j2pf",
-  "modified": "2026-12-02T18:31:49Z",
+  "modified": "2026-12-03T15:31:26Z",
   "published": "2026-12-02T18:31:49Z",
   "aliases": [
     "CVE-2026-142256"
@@ -25,7 +25,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/osTicket/osTicket/pull/7034"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/osTicket/osTicket/commit/85fd774c9e316085177620dd0a6cb08688b7be7b"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/osTicket/osTicket/blob/v1.18.4/include/ajax.tickets.php#L466-L477"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/osTicket/osTicket/releases/tag/v1.17.9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/osTicket/osTicket/releases/tag/v1.18.5"
     },
     {
       "type": "WEB",
