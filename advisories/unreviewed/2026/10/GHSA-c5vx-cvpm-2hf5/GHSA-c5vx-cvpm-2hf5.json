@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c5vx-cvpm-2hf5",
-  "modified": "2026-12-03T00:32:03Z",
+  "modified": "2026-12-03T06:30:28Z",
   "published": "2026-10-07T06:33:02Z",
   "aliases": [
     "CVE-2026-103869"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:92861"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:95655"
     },
     {
       "type": "WEB",
