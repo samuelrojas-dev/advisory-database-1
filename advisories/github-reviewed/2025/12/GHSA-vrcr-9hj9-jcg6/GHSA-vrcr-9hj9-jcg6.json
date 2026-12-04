@@ -71,6 +71,25 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "Django"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "5.0a1"
+            },
+            {
+              "last_affected": "5.0.14"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
