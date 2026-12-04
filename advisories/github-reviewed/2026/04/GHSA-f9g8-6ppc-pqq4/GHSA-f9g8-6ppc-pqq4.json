@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f9g8-6ppc-pqq4",
-  "modified": "2026-04-24T21:02:10Z",
+  "modified": "2026-04-24T21:02:12Z",
   "published": "2026-04-16T21:36:20Z",
   "aliases": [
     "CVE-2026-41323"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "1.17.0"
+              "fixed": "1.17.2"
             }
           ]
         }
