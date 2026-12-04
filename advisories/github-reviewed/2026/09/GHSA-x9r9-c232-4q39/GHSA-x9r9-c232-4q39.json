@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x9r9-c232-4q39",
-  "modified": "2026-09-30T23:40:28Z",
+  "modified": "2026-09-30T23:40:29Z",
   "published": "2026-09-01T15:31:13Z",
   "aliases": [
     "CVE-2026-80047"
@@ -28,7 +28,7 @@
               "introduced": "4.49.0"
             },
             {
-              "last_affected": "5.8.1"
+              "fixed": "5.17.0"
             }
           ]
         }
