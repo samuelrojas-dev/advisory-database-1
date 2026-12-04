@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pgm4-r3w5-gq62",
-  "modified": "2026-12-03T12:31:01Z",
+  "modified": "2026-12-04T06:31:07Z",
   "published": "2026-12-03T12:31:01Z",
   "aliases": [
     "CVE-2026-142967"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nUSB: serial: io_edgeport: fix potential close() use-after-free\n\nAdd the missing open check on write() and locking when updating the port\nstatus during close() to prevent a racing interrupt completion handler\nfrom trying to submit more data for the port while its write URB and\nFIFO are being deallocated.\n\nThis issue was flagged by Sashiko when reviewing a related fix.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T10:17:19Z"
