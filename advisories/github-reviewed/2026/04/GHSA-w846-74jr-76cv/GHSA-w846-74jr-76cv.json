@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w846-74jr-76cv",
-  "modified": "2026-04-04T06:58:03Z",
+  "modified": "2026-04-04T06:58:04Z",
   "published": "2026-04-03T06:31:32Z",
   "aliases": [
     "CVE-2026-35545"
@@ -29,6 +29,44 @@
             },
             {
               "fixed": "1.7-rc5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "roundcube/roundcubemail"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2-rc"
+            },
+            {
+              "fixed": "1.5.15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "roundcube/roundcubemail"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.6-beta"
+            },
+            {
+              "fixed": "1.6.15"
             }
           ]
         }
