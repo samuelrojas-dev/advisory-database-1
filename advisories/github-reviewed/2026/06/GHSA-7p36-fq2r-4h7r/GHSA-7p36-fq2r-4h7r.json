@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7p36-fq2r-4h7r",
-  "modified": "2026-09-02T16:05:13Z",
+  "modified": "2026-09-02T16:05:14Z",
   "published": "2026-06-17T21:34:38Z",
   "aliases": [
     "CVE-2026-11407"
@@ -9,10 +9,6 @@
   "summary": "Pimcore CMS Twig Sandbox Bypass via SecurityPolicy checkMethodAllowed",
   "details": "Pimcore CMS/DXP version 12.3.8 contains a sandbox bypass vulnerability that allows authenticated administrative attackers to execute arbitrary methods on PHP objects by exploiting empty checkMethodAllowed() and checkPropertyAllowed() implementations in the custom Twig SecurityPolicy. Attackers can supply malicious Twig templates through the DataObject ClassDefinition Layout\\Text component to perform arbitrary file reads, execute arbitrary database queries, and potentially achieve remote code execution via PHP object gadget chains, with the pimcore_* function wildcard further broadening the bypass to all Pimcore Twig functions.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
@@ -32,7 +28,7 @@
               "introduced": "12.0.0-RC1"
             },
             {
-              "last_affected": "12.3.8"
+              "fixed": "12.3.10"
             }
           ]
         }
@@ -48,10 +44,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2026.1.0"
             },
             {
-              "last_affected": "11.5.14.1"
+              "fixed": "2026.1.6"
             }
           ]
         }
