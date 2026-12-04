@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c4v7-fhgq-r988",
-  "modified": "2026-12-04T00:31:24Z",
+  "modified": "2026-12-04T03:30:55Z",
   "published": "2026-10-02T00:31:32Z",
   "aliases": [
     "CVE-2026-86345"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/security/cve/CVE-2026-86345"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:108008"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wmcq-vcp2-gm4q",
-  "modified": "2026-12-04T00:31:30Z",
+  "modified": "2026-12-04T03:30:55Z",
   "published": "2026-12-03T18:33:58Z",
   "aliases": [
     "CVE-2026-118474"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:105346"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:108008"
     },
     {
       "type": "WEB",

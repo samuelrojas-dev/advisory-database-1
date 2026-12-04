@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j338-6gqq-m9v4",
-  "modified": "2026-12-04T00:31:29Z",
+  "modified": "2026-12-04T03:30:56Z",
   "published": "2026-12-03T12:31:14Z",
   "aliases": [
     "CVE-2026-118472"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/security/cve/CVE-2026-118472"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:108008"
     },
     {
       "type": "WEB",

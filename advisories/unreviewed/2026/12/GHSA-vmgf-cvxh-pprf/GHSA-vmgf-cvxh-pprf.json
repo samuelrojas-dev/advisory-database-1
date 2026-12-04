@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vmgf-cvxh-pprf",
-  "modified": "2026-12-04T00:31:29Z",
+  "modified": "2026-12-04T03:30:55Z",
   "published": "2026-12-03T09:31:16Z",
   "aliases": [
     "CVE-2026-118469"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/security/cve/CVE-2026-118469"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:108008"
     },
     {
       "type": "WEB",
