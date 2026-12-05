@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fgxw-4cf3-wq9x",
-  "modified": "2026-12-01T00:30:32Z",
+  "modified": "2026-12-04T21:31:17Z",
   "published": "2026-12-01T00:30:32Z",
   "aliases": [
     "CVE-2026-129980"
   ],
   "details": "Net::PublicSuffixList versions before 0.99_03 for Perl allow CPU and memory exhaustion via hosts with many labels in suffixes_in.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffixes_in builds one candidate suffix per label of the host, each a join of that label and every label to its right, and holds them all before any lookup. The work and the memory grow with the square of the label count, and nothing limits the host length. longest_suffix_in and split_host call suffixes_in.\n\nVersion 0.99_01 limited the candidates to the depth of the deepest loaded rule. Version 0.99_03 added an early return for an object with no rules loaded.\n\nAn attacker who supplies a host name with many labels can exhaust CPU and memory.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -31,7 +36,7 @@
     "cwe_ids": [
       "CWE-407"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-01T00:17:13Z"

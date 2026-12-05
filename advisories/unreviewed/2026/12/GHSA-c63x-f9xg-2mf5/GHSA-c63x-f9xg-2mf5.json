@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c63x-f9xg-2mf5",
+  "modified": "2026-12-05T03:30:30Z",
+  "published": "2026-12-05T03:30:30Z",
+  "aliases": [
+    "CVE-2026-143462"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\narm64: dts: ti: k3-am62p5-sk: Fix wkup R5F memory region size\n\nThe wkup_r5fss0_core0_memory_region was reserved with only\n0x0f00000 but the MCU SDK linker for the wkup R5F firmware on\nAM62P defines the DM code/data DDR footprint differently:\n\n    /* DDR for DM R5F code/data [ size 27 MiB + 396 KB ] */\n    DDR                         : ORIGIN = 0x9CAA5000 LENGTH = 0x1B63000\n\nwhich results in an end at 0x9e608000. For this memory region which\nstarts at 0x9c900000 this means a length of:\n\n    0x9e608000 - 0x9c900000 = 0x1d08000",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143462"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/921b0c58af2069983df149e6a2f2fa0b68005d84"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/93cfb76923603ccaec3720dec065a7874458e67d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b1ed1158d4dbc898f88166733c6d960bf88b6c9b"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T03:19:58Z"
+  }
+}

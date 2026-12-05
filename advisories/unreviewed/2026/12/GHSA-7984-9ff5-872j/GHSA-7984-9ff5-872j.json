@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7984-9ff5-872j",
+  "modified": "2026-12-04T21:31:33Z",
+  "published": "2026-12-04T21:31:33Z",
+  "aliases": [
+    "CVE-2026-132114"
+  ],
+  "details": "Exposure of sensitive information in the workflow Velocity context (VelocityUtil.getWorkflowContext) in dotCMS versions before 26.11.17-01 allows a back-end user with access to the Workflow Schemes portlet, without being an administrator, to read the company encryption key through Velocity evaluated by a workflow sub-action. The company key decrypts push publishing endpoint secrets and other values protected with it. In addition, the key was included in any JSON serialization of the company object unless each writer excluded it explicitly.\n\nFixed in 26.11.17-01 and later. The workflow Velocity context now exposes a view of the company without the key, and the key is excluded from JSON serialization by default.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132114"
+    },
+    {
+      "type": "WEB",
+      "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-197"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T21:17:53Z"
+  }
+}

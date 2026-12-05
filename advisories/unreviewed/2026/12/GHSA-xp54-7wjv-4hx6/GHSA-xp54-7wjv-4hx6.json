@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xp54-7wjv-4hx6",
+  "modified": "2026-12-04T18:32:40Z",
+  "published": "2026-12-04T18:32:40Z",
+  "aliases": [
+    "CVE-2026-145034"
+  ],
+  "details": "Zebra before 7.1.0 contains a denial of service vulnerability that allows a single malicious P2P peer to halt chain sync by sending crafted FindBlocks answers. Attackers can include an already known block hash after an unknown hash, aborting every obtain_tips round, cancelling in-flight downloads, and stalling sync without being scored or disconnected.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-vw2c-5w35-x5q6"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145034"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/zebra-before-7.1.0-sync-denial-of-service-via-findblocks-responses"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:28Z"
+  }
+}

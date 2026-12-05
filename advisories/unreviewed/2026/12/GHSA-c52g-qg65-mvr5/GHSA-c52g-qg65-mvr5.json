@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c52g-qg65-mvr5",
+  "modified": "2026-12-04T21:31:26Z",
+  "published": "2026-12-04T21:31:25Z",
+  "aliases": [
+    "CVE-2026-144820"
+  ],
+  "details": "A vulnerability was determined in gz-yami mall4j up to 4.0. Affected by this issue is the function Pay of the file PayServiceImpl.java of the component Payment Service. This manipulation causes missing authorization. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144820"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/MrBrantCode/vul_poc/tree/main/mall4j_2026.11/cancelled_order_pay"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-144820"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1084266"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449660"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449660/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T20:19:22Z"
+  }
+}

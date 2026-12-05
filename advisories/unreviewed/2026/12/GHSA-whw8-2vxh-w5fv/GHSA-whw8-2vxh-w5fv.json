@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-whw8-2vxh-w5fv",
+  "modified": "2026-12-04T21:31:28Z",
+  "published": "2026-12-04T21:31:28Z",
+  "aliases": [
+    "CVE-2026-120765"
+  ],
+  "details": "Deserialization of untrusted data in the Redis cache and pub/sub codecs in dotCMS versions before 26.11.02-01 allows an attacker who can reach and write to the Redis server used by dotCMS to have arbitrary Java objects deserialized by the dotCMS nodes, which can lead to remote code execution in the dotCMS JVM. Only deployments that enable Redis for caching or pub/sub are affected, and the attacker needs network access to that Redis server; when no Redis password is configured, no credential is required. No dotCMS account is needed. Fixed in 26.11.02-01 and later: values read from Redis are restricted to the classes the caches store.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120765"
+    },
+    {
+      "type": "WEB",
+      "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-134"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T21:17:43Z"
+  }
+}

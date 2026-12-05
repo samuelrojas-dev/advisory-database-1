@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m55x-8675-5c5c",
-  "modified": "2026-12-01T00:30:32Z",
+  "modified": "2026-12-04T21:31:17Z",
   "published": "2026-12-01T00:30:32Z",
   "aliases": [
     "CVE-2026-129979"
   ],
   "details": "Net::PublicSuffixList versions before 0.99_01 for Perl miss internationalized public suffixes in hosts given in punycode form.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nThe Public Suffix List gives internationalized rules in Unicode form, and the module does no IDNA conversion before its exact-match lookup. For the listed suffix that is \"xn--55qx5d.cn\" in punycode, suffix_exists is false for that spelling and split_host reports the suffix of \"a.xn--55qx5d.cn\" as \"cn\".\n\nAn attacker can have an internationalized public suffix in punycode form, the form used in DNS and HTTP, pass a check that rejects public suffixes, for example as a cookie domain.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-172"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-01T00:17:13Z"

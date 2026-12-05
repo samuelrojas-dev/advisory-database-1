@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fqg8-wch9-wffg",
+  "modified": "2026-12-05T15:31:25Z",
+  "published": "2026-12-05T15:31:25Z",
+  "aliases": [
+    "CVE-2026-144489"
+  ],
+  "details": "Teleport 15.4.0 before 17.7.30 and 18.x before 18.11.3 contain an uncontrolled memory allocation vulnerability in websocketALPNServerConn.readLocked() in lib/web/conn_upgrade.go that reads each frame on the unauthenticated /webapi/connectionupgrade WebSocket endpoint with gobwas/ws ReadFrame, which allocates a buffer of the payload length declared in the frame header before any payload is received. Remote unauthenticated attackers can send a WebSocket frame header declaring an oversized payload to make the Proxy Service allocate excessive memory or panic, crashing the process.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144489"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport/commit/0ca5538d9a6d74cef7854307fd80fa697286da3f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport/commit/666aac97e2969bccd66a68edb7ba74cd4d5f0bd1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport/commit/a44b88a2c2f163c8a697b5d6a97cbcb499d6d1ff"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gravitational/teleport"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-789"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T14:17:16Z"
+  }
+}

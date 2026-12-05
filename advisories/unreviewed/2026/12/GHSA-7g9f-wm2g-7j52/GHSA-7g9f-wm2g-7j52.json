@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7g9f-wm2g-7j52",
+  "modified": "2026-12-04T18:32:46Z",
+  "published": "2026-12-04T18:32:46Z",
+  "aliases": [
+    "CVE-2026-145157"
+  ],
+  "details": "orange-orm before 5.6.1 contains an authorization bypass vulnerability that allows authenticated clients to override server-side baseFilter, readonly and disableBulkDeletes settings by supplying body.options in requests. Attackers can send JSON requests to the Express or Hono adapter endpoints setting baseFilter to null or readonly to false to read, update and bulk delete other tenants' rows.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/alfateam/orange-orm/security/advisories/GHSA-j5gg-hxv4-74gm"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145157"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/alfateam/orange-orm/commit/09c4ac5ac8d855240bd595c5674364e3f1a6e6ad"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/alfateam/orange-orm/blob/v5.6.0/src/hostExpress.js#L12-L25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/alfateam/orange-orm/blob/v5.6.0/src/hostLocal.js#L119-L123"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/alfateam/orange-orm/blob/v5.6.1/docs/changelog.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/orange-orm-before-5.6.1-authorization-bypass-via-client-supplied-request-options"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-915"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:47Z"
+  }
+}

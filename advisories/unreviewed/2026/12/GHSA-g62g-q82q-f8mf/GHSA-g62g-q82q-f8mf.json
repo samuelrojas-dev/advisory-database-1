@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g62g-q82q-f8mf",
+  "modified": "2026-12-04T21:31:24Z",
+  "published": "2026-12-04T21:31:24Z",
+  "aliases": [
+    "CVE-2026-120101"
+  ],
+  "details": "Missing authorization in the legacy portlet action layer in dotCMS versions before 26.10.29-01 allows an authenticated backend user who has access to any single tool to run the actions of legacy administrative screens they have not been granted, such as scheduled jobs, languages, maintenance, sites, users and roles, and so change instance-wide settings such as language keys. Fixed in 26.10.29-01 and later. Actions of these administrative legacy screens are now limited to users who hold the owning tool and to CMS Administrators.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120101"
+    },
+    {
+      "type": "WEB",
+      "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-119"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T20:19:16Z"
+  }
+}

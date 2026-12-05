@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qmg2-29m3-vhvm",
-  "modified": "2026-12-04T00:31:32Z",
+  "modified": "2026-12-04T21:31:17Z",
   "published": "2026-12-04T00:31:32Z",
   "aliases": [
     "CVE-2026-139934"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-139934"
     }
   ],
   "database_specific": {

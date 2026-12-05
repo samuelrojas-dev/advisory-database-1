@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v8r7-r25w-5r88",
+  "modified": "2026-12-04T18:32:39Z",
+  "published": "2026-12-04T18:32:39Z",
+  "aliases": [
+    "CVE-2026-145021"
+  ],
+  "details": "Zebra before 7.1.0 contains an uncontrolled resource consumption vulnerability that allows unauthenticated clients to exhaust node memory by sending concurrent transparent address balance requests. Attackers can trigger full non-finalized chain clones through getaddressbalance or GetTaddressBalance, amplified by a mined block with many transparent outputs, to crash the node.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-hj54-2mfv-4xg8"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145021"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/zebra-before-7.1.0-memory-exhaustion-via-address-balance-requests"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:25Z"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v45c-3hc8-vxpc",
+  "modified": "2026-12-05T15:31:21Z",
+  "published": "2026-12-05T15:31:21Z",
+  "aliases": [
+    "CVE-2026-136106"
+  ],
+  "details": "Cross-Site Request Forgery (CSRF) vulnerability in WP ManageNinja LLC FluentCommunity fluent-community allows Cross Site Request Forgery.This issue affects FluentCommunity: from n/a before 2.16.0.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136106"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/fluent-community/vulnerability/wordpress-fluentcommunity-plugin-2-16-0-cross-site-request-forgery-csrf-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T13:18:11Z"
+  }
+}

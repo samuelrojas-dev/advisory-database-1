@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9fj8-f5m7-8p2h",
+  "modified": "2026-12-05T15:31:23Z",
+  "published": "2026-12-05T15:31:23Z",
+  "aliases": [
+    "CVE-2026-144920"
+  ],
+  "details": "A security vulnerability has been detected in eosphoros-ai DB-GPT up to 0.8.3. Affected by this vulnerability is the function update_knowledge_document of the file packages/dbgpt-serve/src/dbgpt_serve/rag/models/document_db.py of the component Rag Knowledge Management. The manipulation leads to race condition. Remote exploitation of the attack is possible. The complexity of an attack is rather high. The exploitation appears to be difficult. The exploit has been disclosed publicly and may be used. The pull request to fix this issue awaits acceptance.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:N/PR:L/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144920"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/issues/3387"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT/pull/3400"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/eosphoros-ai/DB-GPT"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-144920"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1092519"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449736"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449736/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-362"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T13:18:21Z"
+  }
+}

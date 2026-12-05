@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9g7x-vx5r-8pxg",
+  "modified": "2026-12-04T18:32:45Z",
+  "published": "2026-12-04T18:32:45Z",
+  "aliases": [
+    "CVE-2026-145095"
+  ],
+  "details": "Zebra zebrad from 6.0.0 before 7.1.0 contains a resource exhaustion vulnerability that allows unauthenticated peers to consume verification CPU by sending transactions exceeding the standard sigop limit. Attackers can relay transactions with about 225,000 P2SH signature operations, verified before the 4,000-sigop check, to repeatedly occupy the Rayon pool and slow block verification.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/ZcashFoundation/zebra/security/advisories/GHSA-423j-2vj4-j5x4"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145095"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/zebra-zebrad-from-6.0.0-before-7.1.0-mempool-sigop-limit-denial-of-service"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:43Z"
+  }
+}

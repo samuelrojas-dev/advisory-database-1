@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p4w4-37jh-jgvv",
+  "modified": "2026-12-05T03:30:30Z",
+  "published": "2026-12-05T03:30:30Z",
+  "aliases": [
+    "CVE-2026-145495"
+  ],
+  "details": "Hoppscotch self-hosted backend through 2026.11.1 contains an authorization bypass vulnerability that allows authenticated team members to read other teams' root collection data via the exportCollectionToJSON GraphQL query. Attackers with VIEWER role in any team can supply another team's collection ID to retrieve its name, headers, and auth settings, including bearer tokens or basic-auth credentials.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145495"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hoppscotch/hoppscotch/blob/2026.11.1/packages/hoppscotch-backend/src/team-collection/team-collection.resolver.ts#L113-L131"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hoppscotch/hoppscotch/blob/2026.11.1/packages/hoppscotch-backend/src/team-collection/team-collection.service.ts#L112-L117"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/hoppscotch/hoppscotch/blob/2026.11.1/packages/hoppscotch-backend/src/team-collection/team-collection.service.ts#L414-L425"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/hoppscotch-through-2026.11.1-cross-team-information-disclosure-via-exportcollectiontojson"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T03:20:00Z"
+  }
+}

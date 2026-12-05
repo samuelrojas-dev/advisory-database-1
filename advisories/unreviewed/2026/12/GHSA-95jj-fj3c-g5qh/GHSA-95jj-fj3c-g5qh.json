@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-95jj-fj3c-g5qh",
+  "modified": "2026-12-05T15:31:22Z",
+  "published": "2026-12-05T15:31:22Z",
+  "aliases": [
+    "CVE-2026-140994"
+  ],
+  "details": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Codebard CodeBard's Patron Button and Widgets for Patreon patron-button-and-widgets-by-codebard allows PHP Local File Inclusion.This issue affects CodeBard's Patron Button and Widgets for Patreon: from n/a before 2.3.3.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140994"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/patron-button-and-widgets-by-codebard/vulnerability/wordpress-codebard-s-patron-button-and-widgets-for-patreon-plugin-2-3-3-local-file-inclusion-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-98"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T13:18:17Z"
+  }
+}

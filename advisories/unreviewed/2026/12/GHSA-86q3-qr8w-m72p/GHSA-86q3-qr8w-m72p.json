@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-86q3-qr8w-m72p",
+  "modified": "2026-12-05T00:31:57Z",
+  "published": "2026-12-05T00:31:57Z",
+  "aliases": [
+    "CVE-2026-145360"
+  ],
+  "details": "bb-browser 0.12.0 through 0.14.2 contains a missing authentication vulnerability that allows remote attackers to invoke browser commands by reaching the Pinix hub when Hub mode registers the 'browser' clip with tokenProtected false. Attackers can invoke eval, cookies, stream.start, or open with file:// URLs to run JavaScript in logged-in tabs, steal HttpOnly session cookies, and read local files such as SSH keys.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145360"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/epiral/bb-browser/issues/246"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Teycir/bb-browser-hub-rce-cve-ready"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/epiral/bb-browser"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/epiral/bb-browser/blob/7975dc74b3f637d54906228e52f2ba9454874105/packages/daemon/src/hub-bridge.ts#L640-L767"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bb-browser-0.12.0-through-0.14.2-missing-authentication-via-hub-mode-browser-clip"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T22:18:17Z"
+  }
+}

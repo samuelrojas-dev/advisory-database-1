@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hv4r-g99p-2pjx",
+  "modified": "2026-12-05T03:30:24Z",
+  "published": "2026-12-05T03:30:24Z",
+  "aliases": [
+    "CVE-2026-144497"
+  ],
+  "details": "Chaptarr before 0.9.999 contains an authentication bypass vulnerability that allows remote attackers to access the UI by exploiting missing HTTP Host header validation when local-address authentication is disabled. Attackers can lure a local user to a DNS rebinding page and read /initialize.json for the API key, gaining control of settings, stored credentials, and the library.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144497"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Chaptarr/chaptarr/commit/c93697ef54de52d228526a9b9efef40567cffdaf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Chaptarr/chaptarr/blob/v0.9.965/src/Chaptarr.Http/Authentication/UiAuthorizationHandler.cs#L25-L31"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Chaptarr/chaptarr/blob/v0.9.965/src/Chaptarr.Http/Frontend/InitializeJsonController.cs#L23-L33"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Chaptarr/chaptarr/releases/tag/v0.9.999"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/chaptarr-before-0.9.999-dns-rebinding-authentication-bypass-via-missing-host-validation"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-346"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T01:16:40Z"
+  }
+}

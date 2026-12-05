@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8j24-26r6-75cg",
+  "modified": "2026-12-04T18:32:48Z",
+  "published": "2026-12-04T18:32:48Z",
+  "aliases": [
+    "CVE-2026-145182"
+  ],
+  "details": "Mullvad gotatun 0.1.0 before 0.10.1 contains a denial of service vulnerability that allows unauthenticated remote attackers to crash the Linux UDP receive task by sending an empty datagram. The recvmmsg receive path panics on a zero-length datagram before WireGuard parsing or authentication, stopping inbound traffic for every peer until restart.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/mullvad/gotatun/security/advisories/GHSA-6gxq-8xp9-742r"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mullvad/gotatun/commit/07f77737c611ccf7af61c3b578f6644ccc1d22d7"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mullvad/gotatun/blob/v0.10.0/gotatun/src/udp/socket/linux.rs#L198"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/mullvad/gotatun/releases/tag/v0.10.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gotatun-0.1.0-before-0.10.1-denial-of-service-via-empty-udp-datagram"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-617"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:52Z"
+  }
+}

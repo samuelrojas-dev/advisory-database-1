@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-f3m8-wg2f-6jqm",
+  "modified": "2026-12-04T18:32:48Z",
+  "published": "2026-12-04T18:32:48Z",
+  "aliases": [
+    "CVE-2026-145186"
+  ],
+  "details": "Internxt drive-server-wip before commit 3487e5e contains an authorization bypass vulnerability that allows workspace owners to manipulate teams in other workspaces by supplying foreign team IDs. Attackers knowing a non-default team UUID can call DELETE /workspaces/:workspaceId/teams/:teamId or the member role-change route to delete teams or alter member roles.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/internxt/drive-server-wip/security/advisories/GHSA-wjmx-m49r-9rrh"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145186"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/internxt/drive-server-wip/commit/3487e5e133bdf1d2cf3410c2cab6a1fed186610a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/internxt/drive-server-wip/blob/7d7a8be20234a4a891cd691322bf3ef5831b3ee0/src/modules/workspaces/workspaces.controller.ts#L250-L264"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/internxt/drive-server-wip/blob/7d7a8be20234a4a891cd691322bf3ef5831b3ee0/src/modules/workspaces/workspaces.usecase.ts#L2478-L2575"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/internxt-drive-server-wip-before-commit-3487e5e-cross-workspace-team-deletion-via-teams-routes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T17:19:53Z"
+  }
+}

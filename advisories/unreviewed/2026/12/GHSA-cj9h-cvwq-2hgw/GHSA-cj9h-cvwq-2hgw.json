@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-cj9h-cvwq-2hgw",
+  "modified": "2026-12-05T12:30:20Z",
+  "published": "2026-12-05T12:30:19Z",
+  "aliases": [
+    "CVE-2026-137039"
+  ],
+  "details": "The Kirki – Freeform Page Builder, Website Builder & Customizer plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'properties.attributes.href' parameter in all versions up to, and including, 6.4.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires an administrator to approve the attacker's submitted comment and subsequently run Kirki's Convert migration and publish the page, at which point the unescaped href is persisted into block storage and fires for every visitor without further interaction.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137039"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/kirki/tags/6.4.2/includes/Frontend/Preview/Preview.php#L1990"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/kirki/tags/6.4.2/includes/Frontend/Preview/Preview.php#L2371"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset/3826520/kirki/trunk/includes/Frontend/Preview/Preview.php"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/plugins/kirki/#developers"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/8390d619-4007-474e-84ea-d16311101c86?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T10:17:31Z"
+  }
+}

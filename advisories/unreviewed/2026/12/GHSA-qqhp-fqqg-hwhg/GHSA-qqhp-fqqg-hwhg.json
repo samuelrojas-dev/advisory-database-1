@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qqhp-fqqg-hwhg",
+  "modified": "2026-12-04T18:32:49Z",
+  "published": "2026-12-04T18:32:49Z",
+  "aliases": [
+    "CVE-2026-144812"
+  ],
+  "details": "A security flaw has been discovered in imamhs OpenOBJ3D up to f5a522c409428de7bf68844cf8951522e3d09485. This impacts the function ooj_loadmesh of the file src/openobj3d.c of the component OBJ MTL Mesh Loader. The manipulation results in heap-based buffer overflow. The attack must be initiated from a local position. The exploit has been released to the public and may be used for attacks. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:R/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:P/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144812"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-144812"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1084237"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449635"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449635/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-119"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T18:17:33Z"
+  }
+}

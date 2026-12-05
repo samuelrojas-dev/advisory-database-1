@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v364-68wq-7chv",
-  "modified": "2026-12-04T03:30:59Z",
+  "modified": "2026-12-04T21:31:17Z",
   "published": "2026-12-04T03:30:59Z",
   "aliases": [
     "CVE-2026-144608"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/fushengqian/fuint/blob/567e2c872fea81859d8a0bfcbc92342498ab6ff0/fuint-application/src/main/java/com/fuint/module/clientApi/controller/ClientUserCouponController.java#L99-L116"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieuPenguinnn/cve-2026-144608-fuint-usercoupon-detail-cross-merchant-idor"
     },
     {
       "type": "WEB",

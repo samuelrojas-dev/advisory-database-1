@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q8cq-gm7j-2v2j",
-  "modified": "2026-12-04T03:30:57Z",
+  "modified": "2026-12-04T18:32:32Z",
   "published": "2026-12-04T03:30:57Z",
   "aliases": [
     "CVE-2026-144585"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/veops/cmdb/blob/v2.6.2/cmdb-api/api/views/cmdb/ci.py#L97-L118"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieuPenguinnn/cve-2026-144585-veops-cmdb-ci-put-missing-authz-cross-type-overwrite"
     },
     {
       "type": "WEB",

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xhmm-cr5c-6g78",
+  "modified": "2026-12-04T21:31:23Z",
+  "published": "2026-12-04T21:31:23Z",
+  "aliases": [
+    "CVE-2026-115984"
+  ],
+  "details": "Missing or incorrect authorization checks in several legacy Struts actions in dotCMS allow an authenticated back-end user who holds a single portlet to perform actions that belong to other portlets: run the maintenance search and replace across content, containers, templates, field values and links on the whole instance (the administrator check validated a user id supplied with the request instead of the logged-in user), drop old asset versions and run other maintenance commands, create or delete system languages, add comments to other users' workflow tasks, and upload files for content import before any validation. Fixed in 26.11.06-03 and later: the search and replace, maintenance command and language actions now require the matching permissions, writing to a workflow task requires READ on its content, and a content import checks the caller and validates the request before the upload is stored.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115984"
+    },
+    {
+      "type": "WEB",
+      "url": "https://dev.dotcms.com/docs/manage/access-and-security/security-and-privacy/known-security-issues?issueNumber=SI-93"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T20:19:13Z"
+  }
+}

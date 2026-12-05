@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7qmx-hvwq-rj4v",
+  "modified": "2026-12-05T15:31:21Z",
+  "published": "2026-12-05T15:31:21Z",
+  "aliases": [
+    "CVE-2026-136082"
+  ],
+  "details": "Path Traversal: '.../...//' vulnerability in Visual Composer Visual Composer Website Builder visualcomposer allows Path Traversal.This issue affects Visual Composer Website Builder: from n/a before 45.16.5.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136082"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/visualcomposer/vulnerability/wordpress-visual-composer-website-builder-plugin-45-16-5-path-traversal-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-35"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-05T13:18:09Z"
+  }
+}

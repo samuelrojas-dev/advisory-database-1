@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m93w-4r9c-vc2x",
+  "modified": "2026-12-04T21:31:25Z",
+  "published": "2026-12-04T21:31:25Z",
+  "aliases": [
+    "CVE-2026-144817"
+  ],
+  "details": "A vulnerability was found in EZVIZ CS-C2C and CS-C6c 5.3. Affected by this vulnerability is an unknown functionality of the component RTSP Service. The manipulation results in resource consumption. The attack may be performed from remote. The exploit has been made public and could be used. The vendor was contacted early about this disclosure but did not respond in any way.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144817"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/kkkk2222874/cve_ID_report/blob/main/EZVIZ_C6c_C2C/EZVIZ_C6c_C2C_4th/README.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-144817"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1084280"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449659"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/449659/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-400"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T20:19:22Z"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qc9r-798p-v985",
+  "modified": "2026-12-05T00:31:55Z",
+  "published": "2026-12-04T21:31:34Z",
+  "aliases": [
+    "CVE-2026-55109"
+  ],
+  "details": "Missing Authorization vulnerability in Apache Ozone Recon.\n\nRecon exposes a state-changing administrative endpoint, PUT /api/v1/datanodes/remove, to any authenticated but non-administrative user.\n\n\nThis issue affects Apache Ozone: 2.0.0, from 2.1.0 through 2.1.1.\n\n\n\nUsers are recommended to upgrade to version 2.1.2, 2.2.0 or later, which fix the issue.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-55109"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread.html/1l0vnp86zq8p84w6oby5rgb61jynjpbc"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/04/2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-04T21:17:58Z"
+  }
+}
