@@ -33,6 +33,25 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "RubyGems",
+        "name": "katello"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.20.0"
+            },
+            {
+              "fixed": "4.20.1"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
