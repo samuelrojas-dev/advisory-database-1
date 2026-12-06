@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mw54-j2v2-42hr",
-  "modified": "2026-07-15T22:55:24Z",
+  "modified": "2026-07-15T22:55:25Z",
   "published": "2026-07-15T22:55:24Z",
   "aliases": [
     "CVE-2026-50271"
@@ -25,7 +25,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "2.16.0"
             },
             {
               "fixed": "4.8.2"
