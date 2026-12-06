@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-829w-829g-xpfq",
-  "modified": "2026-12-05T03:30:29Z",
+  "modified": "2026-12-06T00:30:32Z",
   "published": "2026-12-05T03:30:29Z",
   "aliases": [
     "CVE-2026-143442"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndmaengine: ste_dma40: Fix event group bounds\n\nThe dev_type validation can allow values whose derived event group has no\nmatching physical channel pair. d40_allocate_channel() then indexes\nphy_res with j + event_group * 2, and __d40_set_prio_rt() uses the same\ngroup to select priority and realtime registers.\n\nThe physical-mode validation also compares dev_type with the number of\nphysical channels. However, dev_type identifies an event line: DB8500 has\neight physical channels but 64 source and 64 destination event lines. The\nevent group determines which physical channel pair can serve an event, so\nthe physical channel count is not a valid dev_type limit.\n\nReject dev_type values outside the hardware event-group range, remove the\nincorrect physical channel count limit, and stop the physical-channel\nsearch before a partial final channel group can index past phy_res.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -37,7 +42,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-05T03:19:56Z"

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r44f-533m-3cjg",
-  "modified": "2026-12-05T03:30:29Z",
+  "modified": "2026-12-06T00:30:32Z",
   "published": "2026-12-05T03:30:29Z",
   "aliases": [
     "CVE-2026-143448"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/bnxt_re: Validate SRQ max_sge at create time\n\nbnxt_re_create_srq() stored attr.max_sge into srq->qplib_srq.max_sge\nunvalidated, which defeats the num_sge check in\nbnxt_re_post_srq_recv() since that check compares against this same\nattacker-chosen value. Reject max_sge > dev_attr->max_srq_sges at\ncreate time, and clamp dev_attr->max_srq_sges to BNXT_STATIC_MAX_SGE\nsince SRQ WQEs use the fixed-size SGE array.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -37,7 +42,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-05T03:19:57Z"
