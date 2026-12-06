@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ppjg-fpj7-635m",
-  "modified": "2026-12-03T12:31:01Z",
+  "modified": "2026-12-06T03:31:37Z",
   "published": "2026-12-03T12:31:01Z",
   "aliases": [
     "CVE-2026-142981"
@@ -28,7 +28,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9bf09433aea6206f5735e4041e14930f41dc5d80"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/c8aafd2351a834df9f371219895505d9e7a20952"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f957f075af672a85c31559ba6a7a645718fad463"
     }
   ],
   "database_specific": {

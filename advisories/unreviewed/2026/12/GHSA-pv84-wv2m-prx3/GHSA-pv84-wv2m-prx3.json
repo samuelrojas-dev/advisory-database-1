@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pv84-wv2m-prx3",
-  "modified": "2026-12-03T12:31:14Z",
+  "modified": "2026-12-06T03:33:05Z",
   "published": "2026-12-03T12:31:14Z",
   "aliases": [
     "CVE-2026-143398"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143398"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0d83551b2a82ad8453df5f4284e9029f5d8e331b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/12abeda01a69cc4471fe8149a3c925e2da081df0"
     },
     {
       "type": "WEB",

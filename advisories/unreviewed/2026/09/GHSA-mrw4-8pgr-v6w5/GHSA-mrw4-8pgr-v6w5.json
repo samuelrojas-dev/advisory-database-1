@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mrw4-8pgr-v6w5",
-  "modified": "2026-09-17T18:31:51Z",
+  "modified": "2026-12-06T03:30:30Z",
   "published": "2026-09-17T18:31:51Z",
   "aliases": [
     "CVE-2026-90129"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/bdef50a8226fc04899ef6815dd08a002247d47d5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/bf10a77a03a022f6eaecf568aa8d6c2ede889bf0"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rxcv-px2g-2fm5",
-  "modified": "2026-12-03T12:31:12Z",
+  "modified": "2026-12-06T03:32:55Z",
   "published": "2026-12-03T12:31:12Z",
   "aliases": [
     "CVE-2026-143334"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143334"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/44981b84668d006bf78662a3c011641862ab9d1b"
     },
     {
       "type": "WEB",

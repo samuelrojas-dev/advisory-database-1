@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jfrx-pxfw-w878",
-  "modified": "2026-12-03T12:31:02Z",
+  "modified": "2026-12-06T03:31:39Z",
   "published": "2026-12-03T12:31:02Z",
   "aliases": [
     "CVE-2026-142999"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/230db52ccd19c86a17548cdc826dbf5341b125c1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/56691183b880e7d2ebd6b5e3dc7936922463b7d4"
     },
     {
       "type": "WEB",

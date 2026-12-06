@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fx87-3mf7-jv2w",
-  "modified": "2026-11-30T15:32:26Z",
+  "modified": "2026-12-06T03:31:01Z",
   "published": "2026-11-30T15:32:26Z",
   "aliases": [
     "CVE-2026-139318"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/3ccd700543f16a2b2ab656f35dcaeb6bd7c45e22"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7faa8575003a8cc461e789fc09c6f97d0cfdb860"
     },
     {
       "type": "WEB",

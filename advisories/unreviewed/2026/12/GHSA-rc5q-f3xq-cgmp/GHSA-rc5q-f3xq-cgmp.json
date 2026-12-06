@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rc5q-f3xq-cgmp",
-  "modified": "2026-12-03T12:31:14Z",
+  "modified": "2026-12-06T03:33:03Z",
   "published": "2026-12-03T12:31:14Z",
   "aliases": [
     "CVE-2026-143385"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143385"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/56df68067b4f101c82c0b1bc56a479cf84078e37"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pmjw-rj44-w725",
-  "modified": "2026-11-23T09:30:54Z",
+  "modified": "2026-12-06T03:30:41Z",
   "published": "2026-11-20T06:32:05Z",
   "aliases": [
     "CVE-2026-99634"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-99634"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/38c1bbe1821eecfc40ae72a9379fcc4af8197d1f"
     },
     {
       "type": "WEB",

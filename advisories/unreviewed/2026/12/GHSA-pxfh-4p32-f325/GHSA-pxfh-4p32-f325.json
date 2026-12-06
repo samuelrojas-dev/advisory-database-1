@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pxfh-4p32-f325",
-  "modified": "2026-12-03T12:31:09Z",
+  "modified": "2026-12-06T03:32:42Z",
   "published": "2026-12-03T12:31:09Z",
   "aliases": [
     "CVE-2026-143235"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143235"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/14c7b4925ce2ec416501b068882fc5d69c9469a8"
     },
     {
       "type": "WEB",

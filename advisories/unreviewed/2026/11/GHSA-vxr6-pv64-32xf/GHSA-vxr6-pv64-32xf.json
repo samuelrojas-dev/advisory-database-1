@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vxr6-pv64-32xf",
-  "modified": "2026-11-30T15:32:23Z",
+  "modified": "2026-12-06T03:30:56Z",
   "published": "2026-11-30T15:32:23Z",
   "aliases": [
     "CVE-2026-139234"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139234"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4288a24bb4a8d2bf7ef2ccdc5d068a5151e24196"
     },
     {
       "type": "WEB",

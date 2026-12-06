@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rj55-vvh4-38rv",
-  "modified": "2026-12-03T12:31:09Z",
+  "modified": "2026-12-06T03:32:42Z",
   "published": "2026-12-03T12:31:09Z",
   "aliases": [
     "CVE-2026-143252"
@@ -28,11 +28,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6baca9aac92dc31867551e452dc37b23b68bb1cc"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/70f7db5d01498b73569e7bf2c4799557832e3b28"
     },
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/864eed53e970e9a46c4f315d7924bf1f987caba8"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ace82c940ef833bd2e713586286a133e76965039"
     }
   ],
   "database_specific": {

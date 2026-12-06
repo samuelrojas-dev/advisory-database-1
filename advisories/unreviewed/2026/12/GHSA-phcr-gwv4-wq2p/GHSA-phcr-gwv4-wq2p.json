@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-phcr-gwv4-wq2p",
-  "modified": "2026-12-03T12:31:02Z",
+  "modified": "2026-12-06T03:31:45Z",
   "published": "2026-12-03T12:31:02Z",
   "aliases": [
     "CVE-2026-143022"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143022"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1f8c50faadcf2798ae9af525c8bd557cd5c24dcb"
     },
     {
       "type": "WEB",
@@ -37,6 +41,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/bfd2dd730629938245eee61c5d561cb740395f88"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e2c1484bf51c4145a1b3c3a62c045caf001de150"
     }
   ],
   "database_specific": {

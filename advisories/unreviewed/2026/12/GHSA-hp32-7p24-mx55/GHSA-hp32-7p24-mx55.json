@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hp32-7p24-mx55",
-  "modified": "2026-12-03T12:31:07Z",
+  "modified": "2026-12-06T03:32:22Z",
   "published": "2026-12-03T12:31:07Z",
   "aliases": [
     "CVE-2026-143175"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143175"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0c5ebe840bc2733daec238c44fba4d975bf1ddf7"
     },
     {
       "type": "WEB",

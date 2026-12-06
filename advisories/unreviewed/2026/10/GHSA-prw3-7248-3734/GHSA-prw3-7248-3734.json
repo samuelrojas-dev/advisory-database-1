@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-prw3-7248-3734",
-  "modified": "2026-10-18T18:31:54Z",
+  "modified": "2026-12-06T03:30:35Z",
   "published": "2026-10-18T18:31:54Z",
   "aliases": [
     "CVE-2026-98558"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/06e3f54e8b22040ada01a28343badf1990b4dd7d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7993d9d10fba2b3e50eb22bc7bb2b4c9d4f5697a"
     },
     {
       "type": "WEB",

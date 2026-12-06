@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-f964-xrp2-x33j",
-  "modified": "2026-12-03T12:31:13Z",
+  "modified": "2026-12-06T03:32:55Z",
   "published": "2026-12-03T12:31:12Z",
   "aliases": [
     "CVE-2026-143340"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/7e86d6a8aba86ed6adbf2c54ee16dba52df14fcb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a1a93df90ee692699e99fe5eefb609aeea350dc2"
     },
     {
       "type": "WEB",

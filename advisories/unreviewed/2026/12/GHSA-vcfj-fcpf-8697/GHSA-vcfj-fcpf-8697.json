@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vcfj-fcpf-8697",
-  "modified": "2026-12-03T12:31:09Z",
+  "modified": "2026-12-06T03:32:41Z",
   "published": "2026-12-03T12:31:08Z",
   "aliases": [
     "CVE-2026-143221"
@@ -20,7 +20,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/65e0300955dad9f451b0d1fb39f590de1c682d8e"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/73d21ec628e7dbf23eca4842667b151b5489fe40"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9264b09307ddb34f0f6a7a441a9e6489d2885cb0"
     },
     {
       "type": "WEB",

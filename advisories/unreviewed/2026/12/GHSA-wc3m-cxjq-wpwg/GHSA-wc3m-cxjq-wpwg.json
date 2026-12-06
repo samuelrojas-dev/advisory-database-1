@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wc3m-cxjq-wpwg",
-  "modified": "2026-12-03T12:31:12Z",
+  "modified": "2026-12-06T03:32:53Z",
   "published": "2026-12-03T12:31:12Z",
   "aliases": [
     "CVE-2026-143322"
@@ -16,6 +16,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/749ecaa43cbbd61c4293f2682305289bb895a555"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/82fa7bfab6b961a03d6575348334e0ec15fdc712"
     },
     {
@@ -25,6 +29,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/b3305778691445740101a0e75643714789370739"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b581cf6a819ea1ebf7b6d655478459d9c2057ca3"
     },
     {
       "type": "WEB",

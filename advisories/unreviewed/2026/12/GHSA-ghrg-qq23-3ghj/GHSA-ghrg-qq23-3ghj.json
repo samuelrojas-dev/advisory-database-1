@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ghrg-qq23-3ghj",
-  "modified": "2026-12-03T12:31:05Z",
+  "modified": "2026-12-06T03:32:01Z",
   "published": "2026-12-03T12:31:05Z",
   "aliases": [
     "CVE-2026-143092"
@@ -13,6 +13,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143092"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/37161cd769feb2ac3958c145a34b68960ec8324e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/467d07f0551a4b0a1ac7e172f019384d5a270eb2"
     },
     {
       "type": "WEB",

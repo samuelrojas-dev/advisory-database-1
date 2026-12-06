@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pjg5-cjm5-2468",
+  "modified": "2026-12-06T03:33:28Z",
+  "published": "2026-12-06T03:33:27Z",
+  "aliases": [
+    "CVE-2026-145666"
+  ],
+  "details": "pyLoad before 0.5.0b3.dev102 contains a server-side request forgery vulnerability in SafeAiaChaser because is_global_host() validates only IPv4 addresses and never pins them. Authenticated users can submit HTTPS links whose certificate AIA CA-issuers URI uses private AAAA records or DNS rebinding to send blind requests to internal hosts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/pyload/pyload/security/advisories/GHSA-r7g6-cg3j-rmc2"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145666"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/pyload-before-0.5-0b3-dev102-ssrf-guard-bypass-via-safeaiachaser-aia-fetching"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T01:18:30Z"
+  }
+}

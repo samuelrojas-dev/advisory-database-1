@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rv54-whcr-722q",
-  "modified": "2026-12-03T12:31:12Z",
+  "modified": "2026-12-06T03:32:58Z",
   "published": "2026-12-03T12:31:12Z",
   "aliases": [
     "CVE-2026-143349"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/035e45b333c90606ecbbe4b47c1d5d473541ea88"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7efb41dc897b91d7e23edb7f44436a22b710e0db"
     },
     {
       "type": "WEB",

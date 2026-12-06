@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m84x-7jp3-vxhm",
-  "modified": "2026-12-03T12:31:04Z",
+  "modified": "2026-12-06T03:31:56Z",
   "published": "2026-12-03T12:31:04Z",
   "aliases": [
     "CVE-2026-143073"
@@ -13,6 +13,22 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143073"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0a88dffb1772a26ad9afb3f3f0b6a6944917454e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/30be25303ded0c165e8cfcc8c9b97e93fc694d25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/666a3c9e71105b763329b408f68f897dcca29c41"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7f7f3513421070cf474a15b2716bc814f0267324"
     },
     {
       "type": "WEB",

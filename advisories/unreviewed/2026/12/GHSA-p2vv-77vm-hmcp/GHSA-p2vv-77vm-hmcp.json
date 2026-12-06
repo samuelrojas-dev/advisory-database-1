@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p2vv-77vm-hmcp",
-  "modified": "2026-12-03T12:31:13Z",
+  "modified": "2026-12-06T03:33:03Z",
   "published": "2026-12-03T12:31:13Z",
   "aliases": [
     "CVE-2026-143374"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143374"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0903f91a69f6b7acf81bc47f3f4589e5fd2d0d3f"
     },
     {
       "type": "WEB",
@@ -29,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/adf81653ab2407769c49490c58d9ebec84e4a279"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c49e66d00844d5273e30f3fbc5b0eddb6806bd21"
     },
     {
       "type": "WEB",

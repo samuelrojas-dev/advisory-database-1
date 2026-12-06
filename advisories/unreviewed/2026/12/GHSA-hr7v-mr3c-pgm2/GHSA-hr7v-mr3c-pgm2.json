@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hr7v-mr3c-pgm2",
+  "modified": "2026-12-06T03:33:09Z",
+  "published": "2026-12-06T03:33:09Z",
+  "aliases": [
+    "CVE-2026-145363"
+  ],
+  "details": "VideoLAN libdca through 0.0.7 contains an out-of-bounds read vulnerability in bitstream_fill_current() because the bitstream reader lacks end-of-buffer tracking. Attackers can supply a crafted DTS frame whose header fields demand excess bits, causing heap over-reads in dca_subframe_header() and dca_block() that crash the decoder.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145363"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/libdca"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.videolan.org/videolan/libdca/-/blob/95c4bd8baee808ec563120f463111e2cd6cd240e/libdca/bitstream.c#L51-L66"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ojaneri/security-advisories/blob/main/advisories/libdca-bitstream-oob-read.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.openwall.com/lists/oss-security/2026/11/15/1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/videolan-libdca-through-0.0.7-out-of-bounds-read-via-bitstream-fill-current"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-06T01:18:09Z"
+  }
+}

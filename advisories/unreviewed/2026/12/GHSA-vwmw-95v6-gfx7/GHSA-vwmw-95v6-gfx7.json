@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vwmw-95v6-gfx7",
-  "modified": "2026-12-04T06:31:08Z",
+  "modified": "2026-12-06T03:32:38Z",
   "published": "2026-12-03T12:31:08Z",
   "aliases": [
     "CVE-2026-143211"
@@ -37,7 +37,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ca60d2a03965ad55d38b66f9c178f0eb05f4b8ec"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/d6cf2ad9172ced724bfcf12ff965573f60e43ecb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/df65ecc7326890b9a53de5f3d7d35d84d6cd287f"
     }
   ],
   "database_specific": {

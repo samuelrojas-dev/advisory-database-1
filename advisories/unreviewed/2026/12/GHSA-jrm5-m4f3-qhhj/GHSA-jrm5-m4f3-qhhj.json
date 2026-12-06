@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jrm5-m4f3-qhhj",
-  "modified": "2026-12-03T12:31:11Z",
+  "modified": "2026-12-06T03:32:50Z",
   "published": "2026-12-03T12:31:11Z",
   "aliases": [
     "CVE-2026-143307"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143307"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0d9518ff32c61aec8aa139154d87e0ccab1ea52f"
     },
     {
       "type": "WEB",

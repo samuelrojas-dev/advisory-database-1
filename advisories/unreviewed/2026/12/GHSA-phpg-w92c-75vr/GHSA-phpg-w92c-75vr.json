@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-phpg-w92c-75vr",
-  "modified": "2026-12-03T12:31:04Z",
+  "modified": "2026-12-06T03:31:57Z",
   "published": "2026-12-03T12:31:04Z",
   "aliases": [
     "CVE-2026-143074"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143074"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1b454859729470e96d347e6a1c1cdb665a22be19"
     },
     {
       "type": "WEB",
@@ -33,6 +37,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/8d69583f2d5145f9bae4780b19a64b65aa6862bf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ba63a65a0949ab7b47d9727e8cf43967d15da65c"
     },
     {
       "type": "WEB",

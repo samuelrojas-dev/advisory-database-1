@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jrgr-53c5-gpcj",
-  "modified": "2026-12-03T12:31:07Z",
+  "modified": "2026-12-06T03:32:19Z",
   "published": "2026-12-03T12:31:07Z",
   "aliases": [
     "CVE-2026-143170"
@@ -25,6 +25,18 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/7d9c29ed8feec8bfbe5e5f673ba2b5926da11375"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/99afb0b28a23fab9f4c05b88e587b47e94b8af27"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c3e16982367f325ab5a5052f95666275efca3882"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ff62f86fba659abc179b21fc9f9a8416177287e0"
     }
   ],
   "database_specific": {

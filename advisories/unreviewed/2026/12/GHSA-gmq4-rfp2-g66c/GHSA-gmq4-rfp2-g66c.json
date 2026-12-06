@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gmq4-rfp2-g66c",
-  "modified": "2026-12-03T12:31:02Z",
+  "modified": "2026-12-06T03:31:43Z",
   "published": "2026-12-03T12:31:02Z",
   "aliases": [
     "CVE-2026-143016"
@@ -29,6 +29,14 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/341f197cfc0aaddfdeb97a82aa3289fa3a40adaf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9947d6c98a0d110c273290240623a3c009d51c03"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/bd8bea4746cddbf633886d85c09a2f871b3522c0"
     },
     {
       "type": "WEB",

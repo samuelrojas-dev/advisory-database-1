@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5h2w-c47p-959f",
-  "modified": "2026-12-06T00:30:32Z",
+  "modified": "2026-12-06T03:33:06Z",
   "published": "2026-12-05T03:30:29Z",
   "aliases": [
     "CVE-2026-143443"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143443"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/29db0686abc81bc2412c77db74b1aada5acb6f32"
     },
     {
       "type": "WEB",

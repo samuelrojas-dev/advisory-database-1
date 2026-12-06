@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pmpx-rm7m-8293",
-  "modified": "2026-12-04T06:31:07Z",
+  "modified": "2026-12-06T03:31:29Z",
   "published": "2026-12-03T12:31:00Z",
   "aliases": [
     "CVE-2026-142957"
@@ -26,6 +26,22 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/36eeb26031e90eeb81bbac3d3acad61d23fcbdf3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4725d341cf284625414d925b6426fc1f9141a4f0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7a5d8d66a199838a499861b87cf61b657d8eef48"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/81061ea8afdf5283b0198135714443d186446ebf"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/977efe6d1d66e499a72f7b3f334aa162930479e4"
     }
   ],
   "database_specific": {
