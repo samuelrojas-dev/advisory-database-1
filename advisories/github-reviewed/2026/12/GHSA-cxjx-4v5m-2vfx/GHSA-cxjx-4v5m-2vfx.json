@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cxjx-4v5m-2vfx",
-  "modified": "2026-12-04T22:08:39Z",
+  "modified": "2026-12-04T22:08:42Z",
   "published": "2026-12-04T22:08:39Z",
   "aliases": [
     "CVE-2026-144417"
@@ -33,6 +33,44 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.jeecgframework.jimureport:jimureport-spring-boot3-starter"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.5.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.jeecgframework.jimureport:jimureport-spring-boot-starter"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.5.4"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
@@ -46,7 +84,7 @@
     },
     {
       "type": "PACKAGE",
-      "url": "https://github.com/jeecgboot/JeecgBoot"
+      "url": "https://github.com/jeecgboot/jimureport"
     },
     {
       "type": "WEB",
