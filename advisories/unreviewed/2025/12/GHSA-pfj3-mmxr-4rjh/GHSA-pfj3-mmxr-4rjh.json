@@ -1,20 +1,48 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pfj3-mmxr-4rjh",
-  "modified": "2025-12-11T21:31:27Z",
+  "modified": "2025-12-11T21:32:36Z",
   "published": "2025-12-10T21:31:37Z",
   "aliases": [
     "CVE-2025-65512"
   ],
-  "details": "A Server-Side Request Forgery (SSRF) vulnerability was discovered in the webpage-to-markdown conversion feature of markdownify-mcp v0.0.2 and before. This vulnerability allows an attacker to bypass private IP restrictions through hostname-based bypass and HTTP redirect chains, enabling access to internal network services.",
+  "summary": "SSRF via unvalidated HTTP redirects in mcp-markdownify-server",
+  "details": "In mcp-markdownify-server <= 0.0.2, URL conversion tools (webpage-to-markdown, youtube-to-markdown, bing-search-to-markdown) validated only the initial user-supplied URL before calling fetch(url) with default redirect following enabled. An attacker could supply a public URL that responded with an HTTP 301/302/307/308 redirect pointing to loopback (127.0.0.1), RFC 1918 private networks, or cloud metadata endpoints (169.254.169.254), bypassing the initial SSRF check.\n\nThis vulnerability was first reported by @numbbvi on 2025-11-02 (GHSA-576m-mhc7-fgw7 / Issue #37) and patched in v1.0.1 (PR #80). See the official maintainer advisory at GHSA-f95v-6hph-fppf.",
   "severity": [
     {
       "type": "CVSS_V3",
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "mcp-markdownify-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 0.0.2"
+      }
+    }
+  ],
   "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/zcaceres/markdownify-mcp/security/advisories/GHSA-f95v-6hph-fppf"
+    },
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-65512"
@@ -22,6 +50,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/Team-Off-course/MCP-Server-Vuln-Analysis/blob/main/CVE-2025-65512.md"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/zcaceres/markdownify-mcp"
     },
     {
       "type": "WEB",
