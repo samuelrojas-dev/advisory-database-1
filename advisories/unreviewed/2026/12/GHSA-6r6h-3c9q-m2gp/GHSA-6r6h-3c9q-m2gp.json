@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6r6h-3c9q-m2gp",
-  "modified": "2026-12-05T06:30:23Z",
+  "modified": "2026-12-06T18:30:24Z",
   "published": "2026-12-05T06:30:23Z",
   "aliases": [
     "CVE-2026-92988"
   ],
   "details": "The SendPress Newsletters WordPress plugin through 1.26.1.20 does not sanitise a value taken from an unauthenticated request before using it in a SQL query, allowing unauthenticated attackers to extract data from the database through SQL injection.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-05T06:16:43Z"
