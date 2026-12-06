@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wgxr-f4vr-8wj3",
-  "modified": "2026-04-01T21:30:29Z",
+  "modified": "2026-04-01T21:30:30Z",
   "published": "2026-04-01T18:36:37Z",
   "aliases": [
     "CVE-2024-43028"
   ],
+  "summary": "Add affected Maven package (jeecg-boot-base-core) and source code location for GHSA-wgxr-f4vr-8wj3",
   "details": "A command injection vulnerability in the component /jmreport/show of jeecg boot v3.0.0 to v3.5.3 allows attackers to execute arbitrary code via a crafted HTTP request.",
   "severity": [
     {
@@ -13,7 +14,27 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.jeecgframework.boot:jeecg-boot-base-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "last_affected": "3.5.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -22,6 +43,10 @@
     {
       "type": "WEB",
       "url": "https://gist.github.com/aqyoung/e3b7ba5d8b8261df7d09931dbe779b3b"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/jeecgboot/JeecgBoot"
     },
     {
       "type": "WEB",
