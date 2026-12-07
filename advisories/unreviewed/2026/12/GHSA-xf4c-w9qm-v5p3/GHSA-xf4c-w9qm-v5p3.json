@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xf4c-w9qm-v5p3",
+  "modified": "2026-12-07T03:31:06Z",
+  "published": "2026-12-07T03:31:05Z",
+  "aliases": [
+    "CVE-2026-143617"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndma-coherent: serialize reserved memory pool initialization\n\nMultiple devices can share the same \"shared-dma-pool\" reserved memory\nregion, in which case the dma_coherent_mem structure is created by the\nfirst device attached to it and stored in rmem->priv. To avoid the\npotential race, serialize the check and initialization of rmem->priv\nwith a mutex.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143617"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0076c0089ec855f2d203c73204f8eb8bfc60d64d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1397eaf029481a6278eeb846b0681f13b2f95c81"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/494f40ffabcdc8d9fa4012b2c972690f25a0a40f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4aec653bcdf0cf183daa417bb8d292c56876efba"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d9d789269285e3fb55b835a47be38f8ac4d829f0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e84bc6b9436ad91d6c620242d62290328009d733"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:33Z"
+  }
+}

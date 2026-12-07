@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pw2w-5m42-hxhh",
+  "modified": "2026-12-07T03:31:39Z",
+  "published": "2026-12-07T03:31:38Z",
+  "aliases": [
+    "CVE-2026-143767"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nBluetooth: MSFT: Protect the event prefix with hdev->lock\n\nmsft_vendor_evt() read msft->evt_prefix_len and compared evt_prefix before\ntaking hdev->lock, while msft_do_open() (and the supported features\nreply) free and reallocate the prefix without it, so an event received\nwhile the controller is being opened could access freed memory. Take\nhdev->lock for the whole event processing and while updating the prefix.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143767"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0434cd10518c1b58ca3f5366341f0b1c469afbca"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/330625b2be69055e44c92166571eaae39573781f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7531c36080c017b3b1f78e4e9c3825f9afac70e5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7a44402fdef0098c3d908d4a4c8f2e86a2a3f464"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a56546fd4706cfb65341af75d49a72e433c7d42a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c8e7ac952f2b2d92e71412b26c4e84a250cfcade"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:50Z"
+  }
+}

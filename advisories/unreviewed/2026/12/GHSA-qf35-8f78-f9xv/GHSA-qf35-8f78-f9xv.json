@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qf35-8f78-f9xv",
+  "modified": "2026-12-07T03:31:14Z",
+  "published": "2026-12-07T03:31:13Z",
+  "aliases": [
+    "CVE-2026-143649"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdkfd: Acquire cwsr buffer during CRIU resume\n\nIn normal kfd queue create, a reference to the cwsr svm range\nis acquired so that this buffer is not freed from underneath the\nqueue. We weren't doing that.\n\nAfter svm ranges are restored in RESUME phase of CRIU, go through\nall the queues and acquire a reference to the cwsr.\n\n(cherry picked from commit 5a00bdd267a5d87307f9aaddabf550f2410c9d40)",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143649"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/28567b6aade25ac6c89a794a816d966002085f22"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/52521f6e7592d207c9d9f483a0b5f2749ebd50ee"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/86aa8332ab2b2296cda98cde189e2ec539c4e1b3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d50a10d1ec1d235e0965b0eeeca7fe4e5baf510a"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T02:18:36Z"
+  }
+}

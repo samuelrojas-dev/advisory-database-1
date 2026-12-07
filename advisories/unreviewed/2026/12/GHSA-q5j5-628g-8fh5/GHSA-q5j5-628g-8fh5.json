@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q5j5-628g-8fh5",
+  "modified": "2026-12-07T03:32:06Z",
+  "published": "2026-12-07T03:32:05Z",
+  "aliases": [
+    "CVE-2026-146400"
+  ],
+  "details": "Webmin before 2.680 contains a credential disclosure vulnerability in send_status_webhook in status/monitor.pl that sends stored monitor user and pass values in webhook query strings. Users with only the sched permission can set the webhook URL via save_sched.cgi to a server they control and collect stored HTTP, FTP, LDAP, and MySQL credentials when monitors change state.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146400"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/webmin/webmin/issues/2941"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/webmin/webmin/commit/8d9055be577e7a94334b0d22405349e144ac0e0d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://doi.org/10.5281/zenodo.24396540"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/webmin/webmin"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/webmin/webmin/blob/2.670/status/monitor.pl#L511-L536"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/webmin/webmin/blob/2.670/status/save_sched.cgi#L78-L84"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/webmin-before-2.680-credential-disclosure-via-scheduled-monitoring-webhook"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-201"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-07T03:18:26Z"
+  }
+}

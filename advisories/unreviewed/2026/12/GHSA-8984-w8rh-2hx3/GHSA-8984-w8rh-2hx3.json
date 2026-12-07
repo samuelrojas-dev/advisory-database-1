@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8984-w8rh-2hx3",
-  "modified": "2026-12-05T00:31:57Z",
+  "modified": "2026-12-07T03:30:28Z",
   "published": "2026-12-05T00:31:57Z",
   "aliases": [
     "CVE-2026-145357"
@@ -22,6 +22,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145357"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/metorial/metorial-platform/pull/1437"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/metorial/metorial-platform/commit/8cfba7bfba4cd194de459e12d00e38e5fadcad0c"
     },
     {
       "type": "WEB",
