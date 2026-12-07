@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qc6m-pwr3-g72p",
-  "modified": "2026-06-30T03:35:26Z",
+  "modified": "2026-06-30T03:35:27Z",
   "published": "2026-01-20T21:31:34Z",
   "aliases": [
     "CVE-2025-56005"
   ],
+  "summary": "Add affected pip package (ply) and source code location for GHSA-qc6m-pwr3-g72p",
   "details": "An undocumented and unsafe feature in the PLY (Python Lex-Yacc) library 3.11 allows Remote Code Execution (RCE) via the `picklefile` parameter in the `yacc()` function. This parameter accepts a `.pkl` file that is deserialized with `pickle.load()` without validation. Because `pickle` allows execution of embedded code via `__reduce__()`, an attacker can achieve code execution by passing a malicious pickle file. The parameter is not mentioned in official documentation or the GitHub repository, yet it is active in the PyPI version. This introduces a stealthy backdoor and persistence risk.",
   "severity": [
     {
@@ -13,7 +14,27 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "ply"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "3.11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -38,6 +59,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/bohmiiidd/Undocumument_RCE_PLY-yacc-CVE-2025-56005"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/dabeaz/ply](https://github.com/dabeaz/ply"
     },
     {
       "type": "WEB",
