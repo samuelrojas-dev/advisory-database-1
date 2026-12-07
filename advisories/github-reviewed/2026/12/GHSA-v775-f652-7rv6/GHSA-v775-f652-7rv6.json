@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v775-f652-7rv6",
-  "modified": "2026-12-01T02:56:43Z",
+  "modified": "2026-12-01T02:56:44Z",
   "published": "2026-12-01T02:56:43Z",
   "aliases": [
     "CVE-2026-137200"
@@ -25,10 +25,29 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "4.0.0-alpha.0"
             },
             {
               "fixed": "6.6.12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "engine.io"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.6.3"
             }
           ]
         }
