@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mg7r-r9vm-rcj2",
-  "modified": "2026-12-05T15:31:25Z",
+  "modified": "2026-12-07T15:31:00Z",
   "published": "2026-12-05T15:31:25Z",
   "aliases": [
     "CVE-2026-145558"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/WuKongIM/WuKongIM/blob/v2.2.5-20260422/internal/options/options.go#L705-L714"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/cve-2026-145558-wukongim-default-jwt-secret-manager-api-auth-bypass"
     },
     {
       "type": "WEB",

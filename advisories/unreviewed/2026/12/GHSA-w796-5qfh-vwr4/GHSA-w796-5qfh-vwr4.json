@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w796-5qfh-vwr4",
-  "modified": "2026-12-07T03:31:14Z",
+  "modified": "2026-12-07T15:31:22Z",
   "published": "2026-12-07T03:31:13Z",
   "aliases": [
     "CVE-2026-143654"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/amdgpu: Fix VCE buffer size check for DPB and input surface\n\nIn create command we get pitch and height for DPB, input surface\npitch and height is in encode command.\nFix the calculation to also consider different luma and chroma pitch.\n\n(cherry picked from commit 24c0be8ac3ef2eaa20f614b540e41382b5e97afc)",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T02:18:37Z"

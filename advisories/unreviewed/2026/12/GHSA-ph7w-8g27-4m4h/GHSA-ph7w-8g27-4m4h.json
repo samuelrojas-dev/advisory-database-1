@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ph7w-8g27-4m4h",
-  "modified": "2026-12-07T03:30:38Z",
+  "modified": "2026-12-07T15:31:11Z",
   "published": "2026-12-07T03:30:37Z",
   "aliases": [
     "CVE-2026-143499"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ntracing/user_events: Don't free an event that a dynamic event still references\n\nAn eprobe takes a reference on the call of the event it attaches to,\nand kprobe, uprobe, fprobe and synth events all refuse to go away while\ntrace_event_dyn_busy() says such a reference exists. user_events never\nchecks it, so a user event can be freed under an eprobe:\n\n  echo 'u:test u32 a' >> dynamic_events\n  echo 'e:ep user_events/test a=$a' >> dynamic_events\n  echo '-:user_events/test u32 a' >> dynamic_events\n  echo '-:eprobes/ep' >> dynamic_events\n\nThe last write drops the reference on the freed call.\n\nIf the last fd of a non-persistent event closes while such a reference\nis held, the delayed destroy now fails. Mark the event persistent then,\nso it can still be deleted once the reference is gone instead of being\nleaked.\n\nReturn -EBUSY from destroy_user_event() in that case.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -37,7 +42,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T02:18:18Z"

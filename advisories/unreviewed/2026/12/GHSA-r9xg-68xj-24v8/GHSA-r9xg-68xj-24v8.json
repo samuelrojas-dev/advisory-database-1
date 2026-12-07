@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r9xg-68xj-24v8",
-  "modified": "2026-12-07T03:31:46Z",
+  "modified": "2026-12-07T15:31:28Z",
   "published": "2026-12-07T03:31:45Z",
   "aliases": [
     "CVE-2026-145906"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nfirmware: arm_scmi: imx: Validate MISC control response size\n\nscmi_imx_misc_ctrl_get() uses @num to report the number of\nvalues returned by firmware, but it did not retain the caller's value\nas the capacity of @val.\n\nA response with more values than the caller allocated was copied into\n@val unchecked. For example, the MQS regmap callback supplies storage\nfor one value. Retain the input capacity and reject responses exceeding\nit before copying, then update @num only after a successful copy.\n\nDocument the in/out @num contract of the exported helper.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-07T02:18:56Z"

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p68j-4998-6884",
-  "modified": "2026-10-13T21:33:36Z",
+  "modified": "2026-12-07T15:30:44Z",
   "published": "2026-10-13T21:33:36Z",
   "aliases": [
     "CVE-2026-110211"
@@ -25,6 +25,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/iflytek/skillhub/commit/6d436d664e326779c0a7d9f207803f7368df16a5"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/iflytek/skillhub"
     },
     {
@@ -38,6 +42,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/iflytek/skillhub/blob/v0.2.22/server/skillhub-app/src/main/java/com/iflytek/skillhub/service/cli/CliSkillAppService.java#L149-L161"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/iflytek/skillhub/releases/tag/v0.2.29"
     },
     {
       "type": "WEB",
