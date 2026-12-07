@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rf6p-7387-jvm8",
-  "modified": "2026-12-05T00:32:02Z",
+  "modified": "2026-12-07T21:30:58Z",
   "published": "2026-12-05T00:32:02Z",
   "aliases": [
     "CVE-2026-142519"
   ],
   "details": "Incorrect Authorization vulnerability in Drupal Login History allows Forceful Browsing. This issue affects Login History versions: from 0.0.0 to 2.0.1.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T23:16:56Z"

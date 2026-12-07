@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m3qh-x3pm-h8xw",
-  "modified": "2026-12-05T00:32:01Z",
+  "modified": "2026-12-07T21:30:57Z",
   "published": "2026-12-05T00:32:01Z",
   "aliases": [
     "CVE-2026-142436"
   ],
   "details": "Improper Verification of Cryptographic Signature vulnerability in Drupal Commerce Checkout URL allows Signature Spoof. This issue affects Commerce Checkout URL versions: from 0.0.0 to 2.1.1.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-347"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T23:16:55Z"
