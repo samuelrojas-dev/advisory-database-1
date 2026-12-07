@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p73p-xhh9-39j6",
-  "modified": "2026-12-05T00:32:01Z",
+  "modified": "2026-12-07T18:31:16Z",
   "published": "2026-12-05T00:32:01Z",
   "aliases": [
     "CVE-2026-142426"
   ],
   "details": "Incorrect Authorization vulnerability in Drupal Allowed Formats allows Forceful Browsing. This issue affects Allowed Formats versions: from 0.0.0 to 3.0.2.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T23:16:54Z"
