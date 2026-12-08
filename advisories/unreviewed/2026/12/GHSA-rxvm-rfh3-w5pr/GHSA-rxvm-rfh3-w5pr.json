@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rxvm-rfh3-w5pr",
+  "modified": "2026-12-08T15:33:00Z",
+  "published": "2026-12-08T15:32:59Z",
+  "aliases": [
+    "CVE-2026-147288"
+  ],
+  "details": "RT-Thread through 5.3.0 contains a type confusion vulnerability in mqueue.c that allows local RT-Smart user processes to read and write kernel memory by passing non-mqueue descriptors to mq_*() functions. Attackers can pass a signalfd whose user-controlled sigmask plants a fake rt_mq_t pointer, then use mq_getattr() and mq_send() to overwrite kernel function pointers and hijack control flow.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RT-Thread/rt-thread/pull/12131"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RT-Thread/rt-thread"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RT-Thread/rt-thread/blob/v5.3.0/components/libc/posix/ipc/mqueue.c#L235-L245"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/rt-thread-through-5.3.0-type-confusion-via-posix-message-queue-functions"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-843"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T15:18:01Z"
+  }
+}

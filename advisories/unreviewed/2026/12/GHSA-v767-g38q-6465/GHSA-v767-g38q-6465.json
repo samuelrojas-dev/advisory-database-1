@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v767-g38q-6465",
+  "modified": "2026-12-08T15:32:58Z",
+  "published": "2026-12-08T15:32:56Z",
+  "aliases": [
+    "CVE-2026-147268"
+  ],
+  "details": "InternLM LMDeploy 0.12.3 through 0.18.0 contains an uncontrolled resource consumption vulnerability that allows remote attackers to remove the video frame-sampling limit by supplying media_io_kwargs.video num_frames in chat completions requests. Unauthenticated attackers can submit small, highly compressible videos with num_frames set to -1 so every frame is decoded, and concurrent requests exhaust memory until the server is OOM-killed.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147268"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/InternLM/lmdeploy/issues/5242"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/InternLM/lmdeploy/blob/v0.18.0/lmdeploy/serve/processors/multimodal.py#L178-L182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/InternLM/lmdeploy/blob/v0.18.0/lmdeploy/vl/media/video_loader.py#L29-L44"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/internlm-lmdeploy-0.12.3-through-0.18.0-memory-exhaustion-via-media-io-kwargs-num-frames"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T15:17:57Z"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x5h9-q385-rc95",
+  "modified": "2026-12-08T15:32:51Z",
+  "published": "2026-12-08T15:32:50Z",
+  "aliases": [
+    "CVE-2026-132186"
+  ],
+  "details": "In SmartOS 26.6.7.1 and prior versions, an unauthenticated attacker can rapidly call the list JSON-RPC method without reading responses, causing a DoS via memory exhaustion by orangerpcd. The cause of this vulnerabilitity is the JSON-RPC over websocket server, orangerpcd, not tracking and limiting the size of the server's RX queue and client's TX queue, allowing them to grow without bounds when requests are sent faster than the server can process them.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132186"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rileytheriault/smartos-vulnerabilities"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T15:17:44Z"
+  }
+}

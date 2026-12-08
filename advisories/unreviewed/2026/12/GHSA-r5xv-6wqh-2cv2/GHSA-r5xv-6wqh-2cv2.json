@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r5xv-6wqh-2cv2",
+  "modified": "2026-12-08T15:32:55Z",
+  "published": "2026-12-08T15:32:55Z",
+  "aliases": [
+    "CVE-2026-147278"
+  ],
+  "details": "ProcessWire before 3.0.260 contains an authorization bypass vulnerability in ListerBookmarks::isBookmarkEditable() that allows authenticated Page Lister users to open other users' shared bookmark edit forms. Attackers can request the edit form by bookmark id to read the owner's hidden bookmark description text without ownership checks.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/processwire/processwire/security/advisories/GHSA-xpcq-6mr9-7376"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147278"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/processwire/processwire/commit/fb163ab99b5762769e5105e73622eba6af29f3dc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/processwire/processwire/blob/ed19baf6833a16e8612ee6f5eccb17f018ab2e35/wire/modules/Process/ProcessPageLister/ListerBookmarks.php#L522-L526"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/processwire-before-3.0.260-authorization-bypass-via-page-lister-bookmarks"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T15:17:59Z"
+  }
+}

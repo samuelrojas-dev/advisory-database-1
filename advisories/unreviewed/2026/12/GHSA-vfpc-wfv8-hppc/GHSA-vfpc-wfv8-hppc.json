@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vfpc-wfv8-hppc",
+  "modified": "2026-12-08T15:33:00Z",
+  "published": "2026-12-08T15:32:59Z",
+  "aliases": [
+    "CVE-2026-147285"
+  ],
+  "details": "qpdf before 12.4.3 contains a denial of service vulnerability in QPDF_linearization.cc that allows attackers to trigger huge memory allocations via unbounded shared object counts in hint tables. Attackers can supply a small crafted linearized PDF with large nshared_total or nshared_objects values and zero bit widths, causing multi-GiB allocations that crash qpdf --check or checkLinearization().",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/qpdf/qpdf/security/advisories/GHSA-248r-xqc3-9538"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147285"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qpdf/qpdf/issues/1739"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qpdf/qpdf/commit/1894bd5a3e12aafe1624d92b5eff9ad1ca6024ee"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qpdf/qpdf/blob/v12.4.2/libqpdf/QPDF_linearization.cc#L738-L760"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/qpdf/qpdf/releases/tag/v12.4.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/qpdf-before-12.4.3-denial-of-service-via-linearization-hint-table-parsing"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T15:18:01Z"
+  }
+}
