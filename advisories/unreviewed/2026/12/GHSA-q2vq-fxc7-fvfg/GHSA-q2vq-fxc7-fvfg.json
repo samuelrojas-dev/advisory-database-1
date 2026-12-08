@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q2vq-fxc7-fvfg",
+  "modified": "2026-12-08T18:38:28Z",
+  "published": "2026-12-08T18:38:28Z",
+  "aliases": [
+    "CVE-2026-144518"
+  ],
+  "details": "AWS::S3 versions before 3.00 for Perl allow an object key to add other objects to a delete_multi request, as keys go into the request XML unescaped.\n\nAWS::S3 is a lightweight interface to Amazon S3.\n\ndelete_multi places each key between Key tags in the Multi-Object Delete body without XML escaping. A key containing \"</Key></Object><Object><Key>\" closes its own entry and opens another naming an object of its choosing.\n\nAn attacker who controls part of a key passed to delete_multi can delete any object the application's credentials allow, including objects outside a per-user prefix.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144518"
+    },
+    {
+      "type": "WEB",
+      "url": "https://metacpan.org/release/LEEJO/AWS-S3-3.00/changes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-91"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T18:23:41Z"
+  }
+}

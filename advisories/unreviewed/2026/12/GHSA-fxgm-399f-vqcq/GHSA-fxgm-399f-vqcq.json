@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fxgm-399f-vqcq",
+  "modified": "2026-12-08T18:37:50Z",
+  "published": "2026-12-08T18:37:49Z",
+  "aliases": [
+    "CVE-2026-141373"
+  ],
+  "details": "A flaw was found in Red Hat OpenShift's Operator Lifecycle Manager. The k8s.io/client-go metadata client used by the OLM catalog-operator does not validate that referenced resource names are valid path segments before constructing API requests. An authenticated user who can create objects in a namespace may craft an object with a malicious owner reference that causes the catalog-operator to issue an authenticated request to an attacker-controlled endpoint, disclosing its privileged service account token. The catalog-operator's service account can create and modify cluster-scoped RBAC, potentially allowing complete cluster compromise.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-141373"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-141373"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2588060"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T18:23:11Z"
+  }
+}

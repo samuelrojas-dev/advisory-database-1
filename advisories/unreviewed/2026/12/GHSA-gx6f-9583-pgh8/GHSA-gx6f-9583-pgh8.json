@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-gx6f-9583-pgh8",
+  "modified": "2026-12-08T18:38:51Z",
+  "published": "2026-12-08T18:38:50Z",
+  "aliases": [
+    "CVE-2026-147571"
+  ],
+  "details": "llm-d-router 0.4.0 through 1.1.0 contains a server-side request forgery vulnerability in the P/D routing sidecar because --enable-ssrf-protection defaults to false. Unauthenticated attackers reaching the sidecar port can set the x-llm-d-prefiller-host-port header to make the decode pod send requests to internal pods, cluster services, or node-local endpoints.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147571"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/llm-d/llm-d-router/issues/3087"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/llm-d/llm-d/issues/3043"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/llm-d/llm-d-router/commit/f3c97a3d2130bcbcd88c447008e932a3c9c02a97"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/llm-d/llm-d-router/blob/16d145f3078621f2ed4a7b795259be4692c58505/docs/disaggregation.md#ssrf-protection"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/llm-d/llm-d-router/blob/16d145f3078621f2ed4a7b795259be4692c58505/pkg/sidecar/proxy/dispatch.go#L93"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/llm-d/llm-d-router/blob/16d145f3078621f2ed4a7b795259be4692c58505/pkg/sidecar/proxy/options.go#L301"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/llm-d-router-0.4.0-through-1.1.0-ssrf-via-x-llm-d-prefiller-host-port-header"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T18:24:18Z"
+  }
+}
