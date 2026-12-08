@@ -25,29 +25,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "9.7.0-beta.1"
-            },
-            {
-              "fixed": "9.7.3"
-            }
-          ]
-        }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 9.7.1"
-      }
-    },
-    {
-      "package": {
-        "ecosystem": "Go",
-        "name": "github.com/redis/go-redis/v9"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "9.6.0b1"
+              "introduced": "9.6.0"
             },
             {
               "fixed": "9.6.3"
@@ -74,6 +52,28 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/redis/go-redis/v9"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "9.7.0-beta.1"
+            },
+            {
+              "fixed": "9.7.3"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 9.7.1"
+      }
     }
   ],
   "references": [
