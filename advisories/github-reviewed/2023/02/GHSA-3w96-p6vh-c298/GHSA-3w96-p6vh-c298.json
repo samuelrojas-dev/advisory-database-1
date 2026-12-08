@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3w96-p6vh-c298",
-  "modified": "2023-02-14T21:25:17Z",
+  "modified": "2023-02-22T05:05:48Z",
   "published": "2023-02-14T15:30:27Z",
   "aliases": [
     "CVE-2023-0827"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "1.5.17"
+              "fixed": "10.5.17"
             }
           ]
         }
