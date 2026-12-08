@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v5f2-3jr7-gqg5",
-  "modified": "2026-12-01T00:30:32Z",
+  "modified": "2026-12-08T18:31:14Z",
   "published": "2026-12-01T00:30:32Z",
   "aliases": [
     "CVE-2026-140281"
@@ -42,6 +42,22 @@
     {
       "type": "WEB",
       "url": "https://github.com/RVC-Boss/GPT-SoVITS/blob/d7c2210da8c013e81a94bfc7b811a477c99fd506/api.py#L376-L377"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bilibili/GPT-SoVITS"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bilibili/GPT-SoVITS/blob/d7c2210da8c013e81a94bfc7b811a477c99fd506/api.py#L1040"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bilibili/GPT-SoVITS/blob/d7c2210da8c013e81a94bfc7b811a477c99fd506/api.py#L1142-L1155"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bilibili/GPT-SoVITS/blob/d7c2210da8c013e81a94bfc7b811a477c99fd506/api.py#L376-L377"
     },
     {
       "type": "WEB",

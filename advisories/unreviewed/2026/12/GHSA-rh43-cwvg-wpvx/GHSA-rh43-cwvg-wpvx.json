@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rh43-cwvg-wpvx",
+  "modified": "2026-12-08T18:33:05Z",
+  "published": "2026-12-08T18:33:05Z",
+  "aliases": [
+    "CVE-2026-142465"
+  ],
+  "details": "A link following vulnerability in WatchGuard Fireware OS's firewall daemon allows a local attacker with code execution as a low-privileged system process to truncate arbitrary files with root privileges, resulting in a denial of service, by planting a crafted file system object before a scheduled update. Written content is not attacker-controlled.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:H/SC:N/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142465"
+    },
+    {
+      "type": "WEB",
+      "url": "https://psirt.watchguard.com/CVE-2026-142465"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-59"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T17:17:28Z"
+  }
+}

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wx8w-cppj-rqwr",
-  "modified": "2026-12-03T21:33:07Z",
+  "modified": "2026-12-08T18:31:36Z",
   "published": "2026-12-03T21:33:07Z",
   "aliases": [
     "CVE-2026-136829"
   ],
   "details": "Use of Non-Canonical URL Paths for Authorization Decisions in the password-reset session check in Apache OFBiz 24.09 before 24.09.09 on all platforms allows an attacker holding a valid password-reset token for an account to render other views with that account's permissions, without changing its password, via a view name appended to the passwordChange, updatePassword or logout request path. Users are recommended to upgrade to version 24.09.09, which fixes this issue.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -23,7 +28,7 @@
     "cwe_ids": [
       "CWE-647"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-03T20:17:39Z"

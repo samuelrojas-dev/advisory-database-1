@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fxvx-g27w-xh8q",
-  "modified": "2026-12-02T09:30:32Z",
+  "modified": "2026-12-08T18:31:18Z",
   "published": "2026-12-02T09:30:32Z",
   "aliases": [
     "CVE-2026-59377"
@@ -29,7 +29,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-284"
+    ],
     "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r5xr-gmph-j27r",
+  "modified": "2026-12-08T18:33:14Z",
+  "published": "2026-12-08T18:33:13Z",
+  "aliases": [
+    "CVE-2026-147507"
+  ],
+  "details": "Friendica through 2026.05-1 contains an information disclosure vulnerability in Module\\Photo::getPhotoById that allows unauthenticated attackers to retrieve media from private posts without permission checks. Attackers can enumerate sequential post-media and post-link ids via /photo/{media,preview,link}/{id} to obtain externally hosted images and link previews from private or limited posts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147507"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/friendica/friendica/issues/16605"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/friendica/friendica/pull/16606"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/friendica/friendica/blob/2026.05-1/src/Module/Photo.php#L257-L315"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/friendica-photo-module-cross-user-private-post-media-link-disclosure-idor"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/friendica-through-2026.05-1-information-disclosure-via-photo-module"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-08T17:17:37Z"
+  }
+}
