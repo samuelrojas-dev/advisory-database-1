@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c6xg-rfqh-85cp",
-  "modified": "2026-08-05T12:31:32Z",
+  "modified": "2026-08-05T12:31:36Z",
   "published": "2026-08-05T12:31:32Z",
   "aliases": [
     "CVE-2026-71243"
   ],
+  "summary": "Add affected npm package (backmeup) and source code location for GHSA-c6xg-rfqh-85cp",
   "details": "The backmeup npm package assembles shell command strings by directly concatenating its option values (name, source, destination, filter) - e.g. cmd = \"mkdir -p \" + path.join(info.destination, info.name) + \"; \" - and executes the resulting string through a shell via ssh2-exec (locally via child_process, or remotely via SSH when an ssh handle is supplied), rather than using execFile/spawn with an argument array. The only processing applied is path.normalize()/path.join(), which do not neutralize shell metacharacters (;, |, &, $(), backticks, newline). Any application that passes attacker-influenced values into these options (e.g. a user-chosen backup name) is vulnerable to arbitrary OS command execution on the backup host, or on the remote SSH target when one is configured.",
   "severity": [
     {
@@ -13,7 +14,24 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "backmeup"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -22,6 +40,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/adaltas/node-backmeup"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://www.npmjs.com/package/backmeup"
     }
   ],
   "database_specific": {
