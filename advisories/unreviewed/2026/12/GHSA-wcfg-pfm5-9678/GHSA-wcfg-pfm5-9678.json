@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wcfg-pfm5-9678",
-  "modified": "2026-12-08T15:32:46Z",
+  "modified": "2026-12-08T21:32:47Z",
   "published": "2026-12-08T15:32:46Z",
   "aliases": [
     "CVE-2026-147138"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://www.mozilla.org/security/advisories/mfsa2026-136"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.mozilla.org/security/advisories/mfsa2026-140"
     }
   ],
   "database_specific": {

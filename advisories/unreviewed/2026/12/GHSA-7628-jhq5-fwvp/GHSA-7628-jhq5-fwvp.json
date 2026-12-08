@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7628-jhq5-fwvp",
-  "modified": "2026-12-08T18:34:38Z",
+  "modified": "2026-12-08T21:32:58Z",
   "published": "2026-12-08T18:34:37Z",
   "aliases": [
     "CVE-2026-123771"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://man7.org/linux/man-pages/man3/tzset.3.html"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/08/9"
     }
   ],
   "database_specific": {
