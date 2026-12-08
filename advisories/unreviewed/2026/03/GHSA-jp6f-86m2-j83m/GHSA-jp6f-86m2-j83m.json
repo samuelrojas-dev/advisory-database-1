@@ -1,31 +1,41 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jp6f-86m2-j83m",
-  "modified": "2026-03-18T15:30:46Z",
+  "modified": "2026-03-18T15:31:47Z",
   "published": "2026-03-17T21:31:45Z",
   "aliases": [
     "CVE-2026-30707"
   ],
-  "details": "An issue was discovered in SpeedExam Online Examination System (SaaS) after v.FEV2026. It allows Broken Access Control via the ReviewAnswerDetails ASP.NET PageMethod. Authenticated attackers can bypass client-side restrictions and invoke this method directly to retrieve the full answer key",
+  "summary": "SpeedExam Online Examination System (SaaS) Broken Access Control in ReviewAnswerDetails",
+  "details": "An issue was discovered in SpeedExam Online Examination System (SaaS) after v.FEV2026. It allows Broken Access Control via the ReviewAnswerDetails ASP.NET PageMethod. Authenticated attackers can bypass client-side restrictions and invoke this method directly to retrieve the full answer key. The provider states that this issue is \"Fixed in [02/2026] backend service update.\"",
   "severity": [
     {
       "type": "CVSS_V3",
       "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "GitHub Actions",
+        "name": ""
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
-      "type": "ADVISORY",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-30707"
-    },
-    {
       "type": "WEB",
-      "url": "https://github.com/Maarckz/VulnReports/blob/main/CVE-2026-30707.md"
-    },
-    {
-      "type": "WEB",
-      "url": "https://github.com/Maarckz/VulnReports/blob/main/SpeedExam%20%28SECOPS.GROUP%29.md"
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-30707"
     }
   ],
   "database_specific": {
