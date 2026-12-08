@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gx9m-whjm-85jf",
-  "modified": "2025-11-03T22:48:34Z",
+  "modified": "2025-11-03T22:48:35Z",
   "published": "2024-10-11T17:27:29Z",
   "aliases": [
     "CVE-2024-47875"
@@ -9,10 +9,6 @@
   "summary": "DOMpurify has a nesting-based mXSS",
   "details": "DOMpurify was vulnerable to nesting-based mXSS \n\nfixed by [0ef5e537](https://github.com/cure53/DOMPurify/tree/0ef5e537a514f904b6aa1d7ad9e749e365d7185f) (2.x) and\n[merge 943](https://github.com/cure53/DOMPurify/pull/943)\n\nBackporter should be aware of GHSA-mmhx-hmjr-r674 (CVE-2024-45801) when cherry-picking\n\nPOC is avaible under [test](https://github.com/cure53/DOMPurify/blob/0ef5e537a514f904b6aa1d7ad9e749e365d7185f/test/test-suite.js#L2098)",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:N/SC:L/SI:H/SA:H"
@@ -32,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "2.5.0"
+              "fixed": "2.5.1"
             }
           ]
         }
