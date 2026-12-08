@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vxr8-fq34-vvx9",
-  "modified": "2026-07-23T13:59:23Z",
+  "modified": "2026-07-23T13:59:24Z",
   "published": "2026-06-15T20:12:53Z",
   "aliases": [
     "CVE-2026-65899"
@@ -39,6 +39,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/cure53/DOMPurify/security/advisories/GHSA-vxr8-fq34-vvx9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/cure53/DOMPurify/commit/52102472d46035857c52df19e44285f8a1e102fc"
     },
     {
       "type": "PACKAGE",
