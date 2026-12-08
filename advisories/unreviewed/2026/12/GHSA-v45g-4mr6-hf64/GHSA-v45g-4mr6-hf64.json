@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v45g-4mr6-hf64",
-  "modified": "2026-12-07T15:31:13Z",
+  "modified": "2026-12-08T00:30:50Z",
   "published": "2026-12-07T03:30:44Z",
   "aliases": [
     "CVE-2026-143532"
@@ -18,6 +18,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143532"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/cve-2026-143532"
+    },
+    {
+      "type": "WEB",
+      "url": "https://agus.red/writeups/tcp-port-hijack"
     },
     {
       "type": "WEB",
@@ -42,6 +50,18 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/f675070191f202010b010160b509a543dd232ae6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://kimmo.cloud/CVE-2026-143532"
+    },
+    {
+      "type": "WEB",
+      "url": "https://news.ycombinator.com/item?id=50800677"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/07/3"
     }
   ],
   "database_specific": {
