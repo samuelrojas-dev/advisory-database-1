@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xf5p-87ch-gxw2",
-  "modified": "2022-08-02T17:43:57Z",
+  "modified": "2023-01-11T05:08:03Z",
   "published": "2019-06-05T14:10:03Z",
   "aliases": [],
   "summary": "Marked ReDoS due to email addresses being evaluated in quadratic time",
@@ -40,7 +40,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://github.com/markedjs/marked/commit/b15e42b67cec9ded8505e9d68bb8741ad7a9590d"
+      "url": "https://github.com/markedjs/marked/commit/b1ddd3cd59bd20ccbd35197a4c64699b910d63d4"
     },
     {
       "type": "PACKAGE",
