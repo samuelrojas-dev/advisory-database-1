@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6c4r-fmh3-7rh8",
-  "modified": "2026-07-17T16:52:53Z",
+  "modified": "2026-07-17T16:52:54Z",
   "published": "2026-07-17T16:52:53Z",
   "aliases": [
     "CVE-2026-34760"
@@ -28,11 +28,14 @@
               "introduced": "0.5.5"
             },
             {
-              "fixed": "0.18.0"
+              "fixed": "0.19.0"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 0.18.0"
+      }
     }
   ],
   "references": [
