@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cjw5-f2x5-r4q5",
-  "modified": "2022-04-19T14:12:53Z",
+  "modified": "2023-01-27T05:01:22Z",
   "published": "2022-04-06T00:01:29Z",
   "aliases": [
     "CVE-2022-0602"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "3.3.0"
+              "fixed": "3.4.0"
             }
           ]
         }
