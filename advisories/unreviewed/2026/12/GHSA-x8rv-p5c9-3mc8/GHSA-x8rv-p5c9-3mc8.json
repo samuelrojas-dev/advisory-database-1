@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x8rv-p5c9-3mc8",
+  "modified": "2026-12-09T21:32:49Z",
+  "published": "2026-12-09T21:32:48Z",
+  "aliases": [
+    "CVE-2026-147844"
+  ],
+  "details": "Horde Imap_Client before 3.3.4 contains an IMAP command injection vulnerability that allows attackers to inject commands by supplying unvalidated keyword names to Horde_Imap_Client_Search_Query::flag(). Attackers can embed CR LF sequences in the flag criterion, such as via the Horde IMP basic search page, to run IMAP commands that expunge mailboxes or change ACLs.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147844"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/horde/Imap_Client/commit/2a677fdf02d31b915fa9879bb0aa4933e76a2d4d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/horde/Imap_Client/commit/49f82ed4693f2cf7ec9106836b45cca73446b4ac"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/horde/Imap_Client/commit/4a6074299da33b01e8e7b1dc8286670881b0422d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/horde/Imap_Client/commit/7d559c4828e4164a7b53637a777068c50a72579c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/horde/Imap_Client/blob/v3.3.3/lib/Horde/Imap/Client/Data/Format/List.php#L52-L66"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/horde/Imap_Client/blob/v3.3.3/lib/Horde/Imap/Client/Search/Query.php#L537-L554"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/horde/Imap_Client/releases/tag/v3.3.4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/horde-imap-client-before-3.3.4-imap-command-injection-via-search-flag-keyword"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-93"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:47Z"
+  }
+}

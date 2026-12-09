@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wxwg-9q3v-fvxv",
+  "modified": "2026-12-09T21:32:26Z",
+  "published": "2026-12-09T21:32:26Z",
+  "aliases": [
+    "CVE-2026-124660"
+  ],
+  "details": "The GreenPay Payment Service WordPress plugin before 1.0.8 does not verify a payment confirmation with the payment processor before marking an order as paid, allowing unauthenticated attackers to obtain ordered goods without paying.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124660"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/c3ae5721-6ddb-4391-9a17-f08acdc3d61d"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:23Z"
+  }
+}

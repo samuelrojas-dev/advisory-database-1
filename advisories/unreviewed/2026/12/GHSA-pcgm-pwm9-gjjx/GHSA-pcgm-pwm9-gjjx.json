@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pcgm-pwm9-gjjx",
+  "modified": "2026-12-09T21:32:26Z",
+  "published": "2026-12-09T21:32:26Z",
+  "aliases": [
+    "CVE-2026-123120"
+  ],
+  "details": "The گیت‌لند | درگاه پرداخت هوشمند گیت‌لند WordPress plugin through 2.5.2 does not authenticate its payment return callbacks with a keyed cryptographic MAC, allowing unauthenticated attackers who have started and abandoned two orders of their own to forge a valid callback for any other customer's pending order and force it to fail, even if that customer then completes payment.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123120"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/0a52bb78-7605-4811-b1ac-5991698c1f3f"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-326"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:21Z"
+  }
+}

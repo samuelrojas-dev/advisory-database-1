@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rvmp-hqj9-q6vx",
+  "modified": "2026-12-09T21:32:34Z",
+  "published": "2026-12-09T21:32:34Z",
+  "aliases": [
+    "CVE-2026-136708"
+  ],
+  "details": "The Travelly  WordPress plugin before 2.3.2 does not check that the user is allowed to edit the targeted post in its itinerary AJAX actions, relying only on a nonce available to every user with access to the admin dashboard, allowing users with a role as low as Contributor to add, overwrite, delete and reorder the itinerary of any tour, including tours owned by administrators, and to write itinerary data onto other posts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136708"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/d04417dc-6b72-4b35-b2f9-cd04495768c3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:20:37Z"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vg9r-98mg-4rjc",
+  "modified": "2026-12-09T21:33:51Z",
+  "published": "2026-12-09T21:33:50Z",
+  "aliases": [
+    "CVE-2026-148947"
+  ],
+  "details": "C-COM Satellite Systems iNetVu 7715 Firmware before 9.11.1.1 contains an authentication bypass vulnerability that allows unauthenticated remote attackers to hijack administrator sessions because the web interface keeps one global session state. While an administrator is logged in, attackers reaching the management interface gain full administrative access without credentials, letting them change the admin password and command the antenna.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148947"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Basil2077/inetvu-7715-advisory"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/c-com-inetvu-7715-firmware-before-9.11.1.1-authentication-bypass-via-unbound-session-state"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-488"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:52Z"
+  }
+}

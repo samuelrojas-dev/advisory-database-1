@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p898-5jpr-3cvg",
+  "modified": "2026-12-09T21:33:07Z",
+  "published": "2026-12-09T21:33:07Z",
+  "aliases": [
+    "CVE-2026-148499"
+  ],
+  "details": "Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not apply the restrictions on triggers configured by watchers to triggers submitted through the user account configuration form, allowing attackers with Item/Read permission who watch a job to configure triggers that send emails with custom content to arbitrary recipients, as well as triggers that watchers are not allowed to use.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148499"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.jenkins.io/security/advisory/2026-12-09/#SECURITY-3819"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:18:56Z"
+  }
+}

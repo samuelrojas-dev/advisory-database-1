@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x25j-h8j7-jfxq",
+  "modified": "2026-12-09T21:33:31Z",
+  "published": "2026-12-09T21:33:30Z",
+  "aliases": [
+    "CVE-2026-148868"
+  ],
+  "details": "OpenEMR before 8.6.0 contains an authorization bypass vulnerability in add_edit_issue.php that allows squad-restricted staff to access other patients' issues by pairing an allowed thispid with a foreign issue ID. Attackers can enumerate issue IDs to disclose diagnoses, allergies, and medications, overwrite foreign medication dosage and adherence details, and create false issue-encounter links.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/security/advisories/GHSA-52fh-mqq2-wmh9"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148868"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/releases/tag/v8_6_0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/openemr-before-8.6.0-squad-restriction-bypass-via-add-edit-issue-php"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:24:31Z"
+  }
+}

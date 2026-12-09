@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p7wx-q38w-rrvq",
+  "modified": "2026-12-09T21:32:59Z",
+  "published": "2026-12-09T21:32:58Z",
+  "aliases": [
+    "CVE-2026-136860"
+  ],
+  "details": "The ACF Frontend Admin by DynamiApps plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'acff[user][<display_name_field_key>]' parameter in all versions up to, and including, 3.30.4 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The unescaped sink is only reached when the targeted user account has an image stored in the plugin's configured local avatar field, meaning the custom avatar code path must be active for the injected display name to execute.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136860"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/acf-frontend-form-element/tags/3.30.4/main/admin/admin-pages/main/local_avatar.php#L118"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/acf-frontend-form-element/tags/3.30.4/main/admin/admin-pages/main/local_avatar.php#L61"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/acf-frontend-form-element/tags/3.30.4/main/frontend/fields/user/class-display-name.php#L181"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/acf-frontend-form-element/trunk/main/admin/admin-pages/main/local_avatar.php%3A64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/6243f40e-ad8d-47aa-b667-f0f8d573a7d5?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T12:17:13Z"
+  }
+}

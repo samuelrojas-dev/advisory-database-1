@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r89c-7jh7-hjm6",
+  "modified": "2026-12-09T21:32:25Z",
+  "published": "2026-12-09T21:32:25Z",
+  "aliases": [
+    "CVE-2026-118441"
+  ],
+  "details": "The W3 Total Cache WordPress plugin before 2.11.1 does not sanitize and escape some user-supplied input before reusing it in page output, which allows unauthenticated attackers to inject arbitrary web scripts that execute whenever a user, including a logged-in administrator, accesses an affected front-end page.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118441"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/efd32ef3-1cc3-46a2-b341-577c30b5e4c2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:19:14Z"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rh83-8fvc-m5rg",
+  "modified": "2026-12-09T21:34:27Z",
+  "published": "2026-12-09T21:34:26Z",
+  "aliases": [
+    "CVE-2026-92828"
+  ],
+  "details": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-92828"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:32:14Z"
+  }
+}

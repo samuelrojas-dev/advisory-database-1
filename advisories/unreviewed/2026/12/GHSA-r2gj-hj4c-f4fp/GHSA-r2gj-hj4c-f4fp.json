@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r2gj-hj4c-f4fp",
+  "modified": "2026-12-09T21:32:40Z",
+  "published": "2026-12-09T21:32:39Z",
+  "aliases": [
+    "CVE-2026-147539"
+  ],
+  "details": "A security vulnerability has been detected in avarant typesense-mcp-server up to 41a304056292a59b5f24146368217a506960800b. The affected element is the function import_documents_from_csv of the file main.py. The manipulation of the argument csv_data_or_path leads to path traversal. The attack can be initiated remotely. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The identifier of the patch is 9cd0cfde02131111bcac3e70e329ad587bb97f7b. Applying a patch is the recommended action to fix this issue.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147539"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/avarant/typesense-mcp-server/issues/4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/avarant/typesense-mcp-server/pull/5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/avarant/typesense-mcp-server/commit/9cd0cfde02131111bcac3e70e329ad587bb97f7b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/avarant/typesense-mcp-server"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-147539"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1099311"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452382"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/452382/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:23Z"
+  }
+}

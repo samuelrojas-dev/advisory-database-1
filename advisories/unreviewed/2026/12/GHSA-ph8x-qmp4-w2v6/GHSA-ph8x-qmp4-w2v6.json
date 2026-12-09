@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-ph8x-qmp4-w2v6",
+  "modified": "2026-12-09T21:33:19Z",
+  "published": "2026-12-09T21:33:18Z",
+  "aliases": [
+    "CVE-2026-122991"
+  ],
+  "details": "In OpenStack Ironic before 39.0.1, an unauthenticated client can send a request to GET /v1/lookup which returns the agent token unredacted. Unlike in the OSSN-0106 issue, this requires no race and also can be used to extract tokens even when a node is using a virtual media-based boot interface.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-122991"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugs.launchpad.net/ironic/+bug/2172389"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.openstack.org/security-notes/OSSN-0106.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.openstack.org/ossa/OSSA-2026-056.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/09/10"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/09/10"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:23:11Z"
+  }
+}

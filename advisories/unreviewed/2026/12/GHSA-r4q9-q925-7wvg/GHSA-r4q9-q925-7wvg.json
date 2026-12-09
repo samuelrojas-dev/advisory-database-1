@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r4q9-q925-7wvg",
-  "modified": "2026-12-04T12:31:17Z",
+  "modified": "2026-12-09T21:31:34Z",
   "published": "2026-12-04T12:31:17Z",
   "aliases": [
     "CVE-2026-140849"
   ],
   "details": "Multiple malformed-packet handling vulnerabilities exist in a number of Nokia SR OS control-plane protocols (BGP-LS, BGP SR-TE, CMP, DHCP Client, DNS, FTP, GTPv2, OAM BIER, LSP Ping/Trace, TWAMP, STAMP, OSPFv3, PIMv6, PCEP, PFCP, PTP, RADIUS, RPKI, SNMP, WPP, Subscriber Management HTTP Redirect and the Deepfield Mitigation System ACE QUIC tracker). Successful exploitation can result in a denial of service when receiving specifically crafted malformed packets by causing the CPM or ISA/ESA card to reset.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-20"
+    ],
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-04T11:17:17Z"

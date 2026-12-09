@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q9rv-6jpv-6xph",
+  "modified": "2026-12-09T21:32:42Z",
+  "published": "2026-12-09T21:32:42Z",
+  "aliases": [
+    "CVE-2026-147641"
+  ],
+  "details": "Traefik 2.x before 2.11.64, 3.x before 3.7.20, and 3.8.0 release candidates before 3.8.0 have a TLS options conflict detection flaw: Host and HostSNI matchers treat trailing-dot host names as identical to undotted ones, but conflict detection does not. Attackers able to define routers, such as tenants of a shared instance, can serve hosts protected by client-certificate TLS options without mTLS, evading core.strictTLSOptions.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:N/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/traefik/traefik/security/advisories/GHSA-9657-c2gv-wjpj"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147641"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/traefik-before-2.11.64-tls-options-bypass-via-trailing-dot-host-names"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-289"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T07:22:34Z"
+  }
+}

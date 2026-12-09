@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wccf-4m99-f36p",
-  "modified": "2026-12-08T15:31:49Z",
+  "modified": "2026-12-09T21:32:03Z",
   "published": "2026-12-07T18:32:00Z",
   "aliases": [
     "CVE-2026-132192"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132192"
+    },
+    {
+      "type": "WEB",
+      "url": "https://daumega.github.io/reader.html?file=writeups%2F202612_cve-2026-132192.txt"
     },
     {
       "type": "WEB",

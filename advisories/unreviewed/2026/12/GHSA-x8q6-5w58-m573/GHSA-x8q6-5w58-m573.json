@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x8q6-5w58-m573",
+  "modified": "2026-12-09T21:34:02Z",
+  "published": "2026-12-09T21:34:02Z",
+  "aliases": [
+    "CVE-2026-149097"
+  ],
+  "details": "OpenIM Server through 3.8.3-patch.18 contains an authorization bypass vulnerability that allows authenticated users to manipulate other users' read state by supplying a victim's userID in read-receipt requests. Attackers can call /msg/mark_msgs_as_read, /msg/mark_conversation_as_read, and related endpoints to read victims' read positions, clear unread indicators, and send forged read receipts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149097"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openimsdk/open-im-server/issues/3826"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openimsdk/open-im-server/blob/v3.8.3-patch.18/internal/rpc/msg/as_read.go#L32-L135"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/openim-server-through-3.8.3-patch.18-cross-user-read-state-manipulation-via-read-receipt-apis"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T20:25:02Z"
+  }
+}

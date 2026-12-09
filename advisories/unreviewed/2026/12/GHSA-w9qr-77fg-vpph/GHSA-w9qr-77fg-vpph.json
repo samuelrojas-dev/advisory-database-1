@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w9qr-77fg-vpph",
-  "modified": "2026-12-08T18:38:15Z",
+  "modified": "2026-12-09T21:32:15Z",
   "published": "2026-12-08T18:38:14Z",
   "aliases": [
     "CVE-2026-142748"
@@ -22,6 +22,26 @@
     {
       "type": "WEB",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748"
+    },
+    {
+      "type": "WEB",
+      "url": "https://nemesiis.org"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.aikido.dev/blog/nemesiis"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142748"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.slcyber.io/research/nemesiis"
     }
   ],
   "database_specific": {

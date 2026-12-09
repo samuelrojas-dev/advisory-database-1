@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r5m9-w847-65p8",
+  "modified": "2026-12-09T21:33:16Z",
+  "published": "2026-12-09T21:33:16Z",
+  "aliases": [
+    "CVE-2026-147807"
+  ],
+  "details": "Prospero Flow CRM before 5.57.34 contains an authorization bypass through user-controlled key vulnerability in the web Company edit view (Company/CompanyUpdateController::update()) that allows authenticated users with the update company permission, such as the CompanyAdmin of one tenant, to read another tenant's Company profile by requesting GET /company/update/{id} with the target company's ID. CompanyUpdateRequest only checks the update company permission and the controller loads the record with Company::find($id) without verifying that the requested company belongs to the user, so the targeted tenant's Company record is rendered into the edit form; saving the form remains restricted to the user's own company.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147807"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Roskus/prospero-flow-crm/pull/271"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Roskus/prospero-flow-crm/commit/1665480ee11e016db60218c1e1ca4b1c5f942785"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Roskus/prospero-flow-crm/releases/tag/v5.57.34"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/prospero-flow-crm-before-5.57.34-cross-tenant-company-profile-disclosure-via-company-edit-view"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:56:19Z"
+  }
+}
