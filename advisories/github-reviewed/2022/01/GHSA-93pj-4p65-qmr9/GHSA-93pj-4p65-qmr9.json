@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-93pj-4p65-qmr9",
-  "modified": "2022-02-02T16:13:31Z",
+  "modified": "2023-02-03T05:05:20Z",
   "published": "2022-01-28T22:07:40Z",
   "aliases": [
     "CVE-2022-0334"
@@ -47,11 +47,14 @@
               "introduced": "3.10"
             },
             {
-              "fixed": "3.10.8"
+              "fixed": "3.10.9"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 3.10.8"
+      }
     },
     {
       "package": {
@@ -66,11 +69,14 @@
               "introduced": "0"
             },
             {
-              "fixed": "3.9.11"
+              "fixed": "3.9.12"
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 3.9.11"
+      }
     }
   ],
   "references": [
