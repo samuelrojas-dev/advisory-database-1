@@ -1,23 +1,40 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3q25-v86w-jrm2",
-  "modified": "2026-12-08T15:32:09Z",
+  "modified": "2026-12-08T15:32:18Z",
   "published": "2026-12-08T15:32:08Z",
   "aliases": [
     "CVE-2026-137897"
   ],
-  "details": "A vulnerability has been identified in debsbom (All versions < V0.11.0). Affected versions of debsbom do not properly verify the integrity of downloaded source files.\n\nThis could allow an attacker who can manipulate downloaded file contents to cause debsbom to save modified source files and incorrectly report them as successfully verified.",
+  "summary": "Improper checksum verification in debsbom before 0.11.0",
+  "details": "Versions of debsbom prior to 0.11.0 do not properly verify the integrity of downloaded source package artifacts.\n\nThis may allow an attacker who can manipulate downloaded file contents to introduce modified source files that are incorrectly reported as successfully verified.\n\nThe vulnerability is fixed in version 0.11.0.\n\nUsers should upgrade to debsbom 0.11.0 or later.",
   "severity": [
     {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:L/A:N"
-    },
-    {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "debsbom"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.11.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -26,6 +43,22 @@
     {
       "type": "WEB",
       "url": "https://cert-portal.siemens.com/productcert/html/ssa-008010.html"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/siemens/debsbom"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/siemens/debsbom/blob/v0.11.0/pyproject.toml"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/siemens/debsbom/releases/tag/v0.11.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://pypi.org/project/debsbom/0.11.0"
     }
   ],
   "database_specific": {
