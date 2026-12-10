@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qg4g-7745-xjfg",
-  "modified": "2026-12-06T03:33:11Z",
+  "modified": "2026-12-10T06:30:34Z",
   "published": "2026-12-06T03:33:10Z",
   "aliases": [
     "CVE-2026-145585"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-3q59-v69g-m9vc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/unclecode/crawl4ai/security/advisories/GHSA-8696-2734-9jqw"
     },
     {
       "type": "ADVISORY",

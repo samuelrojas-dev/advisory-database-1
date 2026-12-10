@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-8gwf-5pr4-vc4j",
+  "modified": "2026-12-10T06:31:19Z",
+  "published": "2026-12-10T06:31:19Z",
+  "aliases": [
+    "CVE-2026-81157"
+  ],
+  "details": "The Robo Gallery  WordPress plugin before 6.0.0 does not enforce its private gallery access restriction in one of its access modes, allowing unauthenticated visitors to view the content of galleries an administrator has marked as private.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-81157"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/90be0d70-72d8-49a0-ba03-41c851d3c29e"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T06:17:03Z"
+  }
+}

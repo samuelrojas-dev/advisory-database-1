@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pcj8-hcmh-83ph",
-  "modified": "2026-12-04T21:31:27Z",
+  "modified": "2026-12-10T06:30:34Z",
   "published": "2026-12-04T21:31:27Z",
   "aliases": [
     "CVE-2026-92728"
@@ -30,6 +30,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/aniziki/grub2boot"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.freedesktop.org/gnu-grub/grub/-/commit/9ed762f4d7d9b184dca478f7a16fc0c0eed501d0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.freedesktop.org/gnu-grub/grub/-/releases/grub-2.18-rc1"
     }
   ],
   "database_specific": {

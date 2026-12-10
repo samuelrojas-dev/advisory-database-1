@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jw8g-p429-8mj3",
+  "modified": "2026-12-10T06:31:18Z",
+  "published": "2026-12-10T06:31:18Z",
+  "aliases": [
+    "CVE-2026-145501"
+  ],
+  "details": "The PayTR Sanal POS WooCommerce  WordPress plugin before 3.2.2 does not reject payment notifications when its merchant key and salt are empty, which is their state until the merchant enters them, allowing unauthenticated attackers to compute a valid notification signature and mark pending or failed orders as paid or failed.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145501"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/a1495ff9-9f00-42a0-a9af-5fb845363fbd"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-10T06:17:02Z"
+  }
+}
