@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v2c6-62qq-rjcr",
-  "modified": "2026-08-18T21:31:53Z",
+  "modified": "2026-12-10T00:31:07Z",
   "published": "2026-08-18T21:31:52Z",
   "aliases": [
     "CVE-2026-76032"
@@ -25,11 +25,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/pydio/cells/issues/1019"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/pydio/cells/issues/981"
     },
     {
       "type": "WEB",
+      "url": "https://github.com/pydio/cells/commit/b7600800f3ccc651c61d6b5b5e7bd6b4767ab036"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/pydio/cells"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pydio/cells/blob/v4.4.18/idm/share/rest/rest.go#L231-L246"
     },
     {
       "type": "WEB",
@@ -46,6 +58,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/pydio/cells/blob/v5.0.2/idm/share/rest/handler.go#L193-L203"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pydio/cells/releases/tag/v5.1.2"
     },
     {
       "type": "WEB",

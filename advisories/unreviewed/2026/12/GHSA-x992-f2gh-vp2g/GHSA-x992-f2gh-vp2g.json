@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x992-f2gh-vp2g",
-  "modified": "2026-12-09T21:33:22Z",
+  "modified": "2026-12-10T00:31:52Z",
   "published": "2026-12-09T21:33:22Z",
   "aliases": [
     "CVE-2026-147192"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/ETHER/YAML-Tiny-1.77/changes"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/09/14"
     }
   ],
   "database_specific": {

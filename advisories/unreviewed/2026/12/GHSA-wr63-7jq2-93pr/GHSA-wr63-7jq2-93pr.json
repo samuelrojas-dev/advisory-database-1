@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wr63-7jq2-93pr",
-  "modified": "2026-12-09T21:33:15Z",
+  "modified": "2026-12-10T00:31:50Z",
   "published": "2026-12-09T21:33:15Z",
   "aliases": [
     "CVE-2026-145717"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://my.f5.com/manage/s/article/K000163963"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717"
     }
   ],
   "database_specific": {

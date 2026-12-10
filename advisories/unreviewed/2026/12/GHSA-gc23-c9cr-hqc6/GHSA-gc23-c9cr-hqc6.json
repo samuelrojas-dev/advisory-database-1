@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gc23-c9cr-hqc6",
-  "modified": "2026-12-09T21:34:04Z",
+  "modified": "2026-12-10T00:31:53Z",
   "published": "2026-12-09T21:34:04Z",
   "aliases": [
     "CVE-2026-149100"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/lowcoder-org/lowcoder/blob/aa1b660355340837c5918c43a1a696786ad7be22/server/api-service/lowcoder-server/src/main/java/org/lowcoder/api/datasource/DatasourceController.java#L113-L119"
+    },
+    {
+      "type": "WEB",
+      "url": "https://hackmd.io/@hieund/lowcoder-datasource-structure-cross-org-idor"
     },
     {
       "type": "WEB",

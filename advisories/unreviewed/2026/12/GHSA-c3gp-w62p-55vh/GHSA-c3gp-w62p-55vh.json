@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c3gp-w62p-55vh",
-  "modified": "2026-12-09T21:33:23Z",
+  "modified": "2026-12-10T00:31:53Z",
   "published": "2026-12-09T21:33:22Z",
   "aliases": [
     "CVE-2026-147373"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/HAX/Uniform-HTMX-0.18/changes"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/09/16"
     }
   ],
   "database_specific": {

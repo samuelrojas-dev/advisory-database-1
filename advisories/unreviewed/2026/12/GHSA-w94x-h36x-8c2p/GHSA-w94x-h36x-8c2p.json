@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w94x-h36x-8c2p",
-  "modified": "2026-12-09T21:33:26Z",
+  "modified": "2026-12-10T00:31:53Z",
   "published": "2026-12-09T21:33:25Z",
   "aliases": [
     "CVE-2026-148636"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/ETHER/CPAN-Meta-YAML-0.021/diff/ETHER/CPAN-Meta-YAML-0.020#lib/CPAN/Meta/YAML.pm"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/09/15"
     }
   ],
   "database_specific": {
