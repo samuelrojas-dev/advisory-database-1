@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fphf-479j-5c8x",
-  "modified": "2025-12-18T21:31:43Z",
+  "modified": "2025-12-18T21:31:51Z",
   "published": "2025-12-18T21:31:43Z",
   "aliases": [
     "CVE-2025-67163"
   ],
+  "summary": "Add source code location for GHSA-fphf-479j-5c8x",
   "details": "A stored cross-site scripting (XSS) vulnerability in Simple Machines Forum v2.1.6 allows attackers to execute arbitrary web scripts or HTML via injecting a crafted payload into the Forum Name parameter.",
   "severity": [
     {
@@ -13,7 +14,24 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": ""
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "WEB",
@@ -24,7 +42,7 @@
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-67163"
     },
     {
-      "type": "WEB",
+      "type": "PACKAGE",
       "url": "https://github.com/SimpleMachines/SMF"
     },
     {
