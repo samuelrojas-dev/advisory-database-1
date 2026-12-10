@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5wrp-cwcj-q835",
-  "modified": "2026-06-09T11:53:08Z",
+  "modified": "2026-06-09T11:53:09Z",
   "published": "2026-05-28T17:04:19Z",
   "aliases": [
     "CVE-2026-41178"
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "Go",
-        "name": "go.opentelemetry.io/otel/baggage"
+        "name": "go.opentelemetry.io/otel"
       },
       "ranges": [
         {
@@ -28,79 +28,10 @@
               "introduced": "1.41.0"
             },
             {
-              "fixed": "1.42.0"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "1.41.0"
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "Go",
-        "name": "go.opentelemetry.io/otel/propagation"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.41.0"
-            },
-            {
-              "fixed": "1.42.0"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "1.41.0"
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "Go",
-        "name": "go.opentelemetry.io/otel/baggage"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.43.0"
-            },
-            {
               "fixed": "1.44.0"
             }
           ]
         }
-      ],
-      "versions": [
-        "1.43.0"
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "Go",
-        "name": "go.opentelemetry.io/otel/propagation"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.43.0"
-            },
-            {
-              "fixed": "1.44.0"
-            }
-          ]
-        }
-      ],
-      "versions": [
-        "1.43.0"
       ]
     }
   ],
@@ -118,8 +49,24 @@
       "url": "https://github.com/open-telemetry/opentelemetry-go/pull/7880"
     },
     {
+      "type": "WEB",
+      "url": "https://github.com/open-telemetry/opentelemetry-go/pull/8222"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/open-telemetry/opentelemetry-go/commit/97447f5c54c66f4b8773aefeafad260e4e91d92b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/open-telemetry/opentelemetry-go/commit/f02feacf8652b69c051851cfa2945d2ed5f0d568"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/open-telemetry/opentelemetry-go"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/open-telemetry/opentelemetry-go/releases/tag/v1.44.0"
     }
   ],
   "database_specific": {
