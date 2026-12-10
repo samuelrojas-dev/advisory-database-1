@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7v47-4g5v-vqj7",
-  "modified": "2026-12-10T06:31:15Z",
+  "modified": "2026-12-10T15:32:22Z",
   "published": "2026-12-10T06:31:15Z",
   "aliases": [
     "CVE-2026-137804"
   ],
   "details": "The LifterLMS  WordPress plugin before 11.1.2 does not check that a user can manage the content they are previewing before honouring its \"view as student\" mode, allowing users with the Instructor's Assistant role and above to read other instructors' paid lessons and membership-restricted pages without being enrolled.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-284"
+    ],
+    "severity": "LOW",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T06:17:01Z"

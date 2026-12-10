@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-93hg-5jq7-4x26",
-  "modified": "2026-12-10T06:31:13Z",
+  "modified": "2026-12-10T15:32:20Z",
   "published": "2026-12-10T06:31:13Z",
   "aliases": [
     "CVE-2026-137619"
   ],
   "details": "The Redux Framework WordPress plugin before 4.5.16 does not check a user profile field's capability restriction against the user actually saving the profile, allowing users with at least the Subscriber role to save values into their own profile for fields that a  or Redux Framework WordPress plugin before 4.5.16 built on the framework has restricted to higher-privileged users.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "LOW",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T06:17:00Z"

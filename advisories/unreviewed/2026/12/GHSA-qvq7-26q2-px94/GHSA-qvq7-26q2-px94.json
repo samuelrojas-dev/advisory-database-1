@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qvq7-26q2-px94",
-  "modified": "2026-12-10T06:31:15Z",
+  "modified": "2026-12-10T15:32:22Z",
   "published": "2026-12-10T06:31:15Z",
   "aliases": [
     "CVE-2026-137802"
   ],
   "details": "The Mollie Forms WordPress plugin before 2.11.4 does not verify that the price option submitted with a form exists and belongs to that form before using it to calculate the amount due, allowing unauthenticated users to register at the price of an option configured on another form, or to have a registration recorded as paid at zero without any payment being made.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T06:17:00Z"

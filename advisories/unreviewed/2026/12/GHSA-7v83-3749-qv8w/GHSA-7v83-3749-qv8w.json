@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7v83-3749-qv8w",
-  "modified": "2026-12-10T12:31:06Z",
+  "modified": "2026-12-10T15:32:36Z",
   "published": "2026-12-10T12:31:06Z",
   "aliases": [
     "CVE-2026-2574"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2440139"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.gnome.org/GNOME/glib-networking/-/issues/228"
     }
   ],
   "database_specific": {

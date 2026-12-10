@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v538-wwqv-27fp",
-  "modified": "2026-12-10T12:31:08Z",
+  "modified": "2026-12-10T15:32:36Z",
   "published": "2026-12-10T12:31:08Z",
   "aliases": [
     "CVE-2026-120352"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/bd7wkvnjzz6pnz3v4tcqy2gj86jqjx52"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/09/24"
     }
   ],
   "database_specific": {
