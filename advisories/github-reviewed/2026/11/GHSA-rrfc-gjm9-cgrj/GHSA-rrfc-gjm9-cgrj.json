@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rrfc-gjm9-cgrj",
-  "modified": "2026-11-13T19:08:10Z",
+  "modified": "2026-11-13T19:08:13Z",
   "published": "2026-11-13T19:08:10Z",
   "aliases": [
     "CVE-2026-128086"
@@ -18,26 +18,7 @@
     {
       "package": {
         "ecosystem": "Go",
-        "name": "go.opentelemetry.io/otel/baggage"
-      },
-      "ranges": [
-        {
-          "type": "ECOSYSTEM",
-          "events": [
-            {
-              "introduced": "1.0.0-RC1"
-            },
-            {
-              "fixed": "1.47.0"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "package": {
-        "ecosystem": "Go",
-        "name": "go.opentelemetry.io/otel/propagation"
+        "name": "go.opentelemetry.io/otel"
       },
       "ranges": [
         {
