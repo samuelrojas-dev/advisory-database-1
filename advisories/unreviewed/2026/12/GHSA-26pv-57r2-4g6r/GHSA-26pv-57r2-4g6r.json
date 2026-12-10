@@ -1,23 +1,43 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-26pv-57r2-4g6r",
-  "modified": "2026-12-04T03:30:59Z",
+  "modified": "2026-12-04T03:31:04Z",
   "published": "2026-12-04T03:30:59Z",
   "aliases": [
     "CVE-2026-144616"
   ],
+  "summary": "Axios allowAbsoluteUrls bypass in combineURLs() (CVE-2026-144616)",
   "details": "Axios before 0.36.0 and 1.x before 1.22.0 contains an allowAbsoluteUrls bypass in combineURLs() that allows attackers to redirect browser requests to attacker-chosen hosts using backslash or tab-prefixed paths. Attackers controlling the start of a request path with a slash-only baseURL can send default credential headers such as bearer tokens to their server and return attacker-controlled responses.",
   "severity": [
     {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:L/A:N"
-    },
-    {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "axios"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": ">= 0.36.0"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 0.36.0"
+      }
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -58,6 +78,10 @@
     {
       "type": "WEB",
       "url": "https://www.vulncheck.com/advisories/axios-before-0.36.0-and-1.22.0-allowabsoluteurls-bypass-via-combineurls"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "Added missing package mapping for npm/axios and corrected affected/patched version ranges. Versions <0.36.0 and >=1.0.0 <1.22.0 are affected. Fixed in 0.36.0 and 1.22.0 respectively. Source: official axios release notes and PRs #11476 / #11517."
     }
   ],
   "database_specific": {
