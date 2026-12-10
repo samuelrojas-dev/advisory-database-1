@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c7v4-m269-4995",
-  "modified": "2021-10-20T16:46:12Z",
+  "modified": "2023-02-01T05:06:23Z",
   "published": "2021-10-21T17:49:08Z",
   "aliases": [
     "CVE-2020-25703"
@@ -89,7 +89,10 @@
             }
           ]
         }
-      ]
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 3.10.0-stable"
+      }
     }
   ],
   "references": [
