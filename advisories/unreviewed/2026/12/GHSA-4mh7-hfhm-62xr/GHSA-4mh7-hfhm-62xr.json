@@ -1,23 +1,59 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4mh7-hfhm-62xr",
-  "modified": "2026-12-10T15:32:07Z",
+  "modified": "2026-12-10T15:32:09Z",
   "published": "2026-12-10T15:32:06Z",
   "aliases": [
     "CVE-2026-147848"
   ],
+  "summary": "Reading files outside a shared folder in Seafile 13.0.29 (CVE-2026-147848)",
   "details": "Seafile Seahub before 13.0.30 and 14.0.0 before 14.0.11 contains an incorrect authorization vulnerability in view_media_file_via_share_link() that allows unauthenticated attackers to read files in a shared library. Attackers holding a public Markdown or Excalidraw share link can supply a path whose basename suffix-matches a referenced image to read non-image files outside the shared folder.",
   "severity": [
     {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
-    },
-    {
       "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "Seahub"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "13.0.30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "Seahub"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "14.0.0"
+            },
+            {
+              "fixed": "14.0.11"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
