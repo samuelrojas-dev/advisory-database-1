@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9q88-gf34-vpp5",
-  "modified": "2026-12-10T09:32:20Z",
+  "modified": "2026-12-11T18:31:45Z",
   "published": "2026-12-09T21:33:21Z",
   "aliases": [
     "CVE-2026-146431"
@@ -38,6 +38,10 @@
     {
       "type": "WEB",
       "url": "https://matt.ucc.asn.au/dropbear/CHANGES"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/4"
     }
   ],
   "database_specific": {
