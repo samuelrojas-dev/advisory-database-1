@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wfwp-vp87-j6j6",
+  "modified": "2026-12-12T03:30:36Z",
+  "published": "2026-12-12T03:30:35Z",
+  "aliases": [
+    "CVE-2026-150510"
+  ],
+  "details": "OneDev 17.2.6 before 17.2.9 contains a missing authorization vulnerability in AccessTokenAuthorizationResource that lets authenticated users modify other users' access token authorizations. Attackers can call createAuthorization() or updateAuthorization() on others' or service accounts' tokens to widen them to any project and role the owner manages, or strip their authorizations.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150510"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/theonedev/onedev/commit/44ec3d62662c3c25a2b77e270e4fcc11f132e4ad"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/theonedev/onedev/commit/535841313a74b4668196070ea1423f788a321878"
+    },
+    {
+      "type": "WEB",
+      "url": "https://code.onedev.io/onedev/server/~issues/3310"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/theonedev/onedev/blob/v17.2.6/server-core/src/main/java/io/onedev/server/rest/resource/AccessTokenAuthorizationResource.java#L52-L88"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/theonedev/onedev/releases/tag/v17.2.9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/onedev-17.2.6-before-17.2.9-missing-authorization-in-access-token-authorization-resource"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T01:17:11Z"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7whv-pc7c-fmch",
+  "modified": "2026-12-12T03:30:35Z",
+  "published": "2026-12-12T03:30:34Z",
+  "aliases": [
+    "CVE-2026-150504"
+  ],
+  "details": "Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/security/advisories/GHSA-3wc3-pjc7-wg3m"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-150504"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/commit/e0618fad80cf004a7a47960088fe851a2ec0a85d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/blob/v2026.10.1/app/blueprints/auth/routes.py#L137-L176"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/blob/v2026.10.1/app/blueprints/webauthn/routes.py#L384-L386"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/wizarrrr/wizarr/releases/tag/v2026.12.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wizarr-2025.7.5-before-2026.12.0-authentication-bypass-via-complete-2fa-passkey"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-288"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-12T01:17:10Z"
+  }
+}
