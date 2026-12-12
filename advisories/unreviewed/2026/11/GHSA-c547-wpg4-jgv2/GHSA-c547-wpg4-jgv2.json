@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c547-wpg4-jgv2",
-  "modified": "2026-11-13T12:31:27Z",
+  "modified": "2026-12-12T18:31:04Z",
   "published": "2026-11-13T12:31:26Z",
   "aliases": [
     "CVE-2026-126455"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/openemr/openemr/commit/71da6605dc3bcc1405ee9a65cb9f579ecbc8a1c6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/openemr/openemr/commit/99cb819f4d4ff93975221b8dfcac2e2d90429163"
     },
     {
       "type": "WEB",
