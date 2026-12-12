@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x6x2-r266-cx9p",
-  "modified": "2026-07-31T21:31:52Z",
+  "modified": "2026-07-31T21:31:53Z",
   "published": "2026-07-30T21:31:49Z",
   "aliases": [
     "CVE-2026-15978"
   ],
+  "summary": "Add affected pip package (sglang) and source code location for GHSA-x6x2-r266-cx9p",
   "details": "SGLang contains a model weight exfiltration vulnerability when no API keys are configured, as SGLang will expose two endpoints that allow a remote attacker to trigger distributed weight broadcasting using NCCL and then triggering data transfer, attackers can exfiltrate all model weights.",
   "severity": [
     {
@@ -13,7 +14,24 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "sglang"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "WEB",
@@ -22,6 +40,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-15978"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/sgl-project/sglang"
     },
     {
       "type": "WEB",
