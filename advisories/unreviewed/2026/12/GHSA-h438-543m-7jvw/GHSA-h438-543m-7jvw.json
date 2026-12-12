@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h438-543m-7jvw",
-  "modified": "2026-12-11T18:32:21Z",
+  "modified": "2026-12-12T00:31:13Z",
   "published": "2026-12-11T18:32:20Z",
   "aliases": [
     "CVE-2026-96517"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/ComplianceAsCode/content/commit/a4362984e41f96b381d475d913162ba953960541"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:110999"
     },
     {
       "type": "WEB",

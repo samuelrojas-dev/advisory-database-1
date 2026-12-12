@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3rx9-8534-c5w7",
-  "modified": "2026-12-11T15:32:04Z",
+  "modified": "2026-12-12T00:31:10Z",
   "published": "2026-12-11T15:32:04Z",
   "aliases": [
     "CVE-2026-147483"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/python/cpython/pull/163346"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/11/36"
     }
   ],
   "database_specific": {
