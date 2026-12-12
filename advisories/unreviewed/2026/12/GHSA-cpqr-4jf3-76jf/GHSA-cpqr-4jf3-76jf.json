@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cpqr-4jf3-76jf",
-  "modified": "2026-12-12T03:30:38Z",
+  "modified": "2026-12-12T09:30:20Z",
   "published": "2026-12-12T03:30:37Z",
   "aliases": [
     "CVE-2026-8246"
@@ -29,6 +29,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/TODDR/XML-LibXML-2.0211/changes"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/12/2"
     }
   ],
   "database_specific": {
