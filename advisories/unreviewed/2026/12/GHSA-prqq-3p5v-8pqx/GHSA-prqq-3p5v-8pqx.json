@@ -1,23 +1,52 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-prqq-3p5v-8pqx",
-  "modified": "2026-12-10T21:33:26Z",
+  "modified": "2026-12-10T21:34:31Z",
   "published": "2026-12-10T00:32:27Z",
   "aliases": [
     "CVE-2026-148965"
   ],
-  "details": "Incorrect Authorization vulnerability in Drupal Publish Content allows Forceful Browsing. This issue affects Publish Content versions: from 0.0.0 to 1.9.0.",
+  "summary": "Drupal Publish Content has an access bypass when changing translation publication status",
+  "details": "The Drupal Publish Content module does not sufficiently check access when changing the publication status of a specific translation.\n\nThis issue affects versions earlier than 1.9.0. It is mitigated by the requirement that the site has multiple languages with translatable content and that the attacker has a publish or unpublish permission for the module.\n\nThe issue was fixed in version 1.9.0.",
   "severity": [
     {
       "type": "CVSS_V3",
       "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Packagist",
+        "name": "drupal/publishcontent"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.9.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-148965"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://git.drupalcode.org/project/publishcontent"
+    },
+    {
+      "type": "WEB",
+      "url": "https://osv.dev/vulnerability/DRUPAL-CONTRIB-2026-0392"
     },
     {
       "type": "WEB",
