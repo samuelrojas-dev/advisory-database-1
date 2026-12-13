@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-277c-5vvj-9pwx",
-  "modified": "2024-06-04T17:18:22Z",
+  "modified": "2024-06-04T17:18:23Z",
   "published": "2024-06-04T17:18:22Z",
   "aliases": [
     "CVE-2024-32871"
@@ -55,6 +55,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/pimcore/pimcore"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/pimcore/pimcore/releases/tag/v11.2.4"
     }
   ],
   "database_specific": {
