@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c74c-p4p7-r8q5",
-  "modified": "2024-09-30T16:46:23Z",
+  "modified": "2024-09-30T16:46:24Z",
   "published": "2022-05-24T16:55:55Z",
   "aliases": [
     "CVE-2019-16225"
@@ -9,10 +9,6 @@
   "summary": "py-lmdb Invalid write operation",
   "details": "An issue was discovered in py-lmdb 0.97. For certain values of `mp_flags`, `mdb_page_touch `does not properly set up `mc->mc_pg[mc->top]`, leading to an invalid write operation. NOTE: this outcome occurs when accessing a `data.mdb` file supplied by an attacker.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
@@ -32,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "0.97"
+              "fixed": "2.1.0"
             }
           ]
         }
