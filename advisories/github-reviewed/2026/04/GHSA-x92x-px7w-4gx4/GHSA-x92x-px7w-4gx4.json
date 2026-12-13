@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x92x-px7w-4gx4",
-  "modified": "2026-07-08T00:34:30Z",
+  "modified": "2026-05-04T20:08:38Z",
   "published": "2026-04-24T15:41:42Z",
   "aliases": [
     "CVE-2026-41328"
@@ -67,6 +67,25 @@
             },
             {
               "last_affected": "1.2.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/hypermodeinc/dgraph/v24"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "24.1.9"
             }
           ]
         }
