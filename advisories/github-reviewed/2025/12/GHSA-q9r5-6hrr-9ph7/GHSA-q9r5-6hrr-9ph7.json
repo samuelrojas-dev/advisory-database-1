@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q9r5-6hrr-9ph7",
-  "modified": "2026-05-07T05:44:44Z",
+  "modified": "2026-05-07T05:44:45Z",
   "published": "2025-12-23T21:30:29Z",
   "aliases": [
     "CVE-2025-14931"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "1.23.0"
+              "fixed": "1.25.0"
             }
           ]
         }
