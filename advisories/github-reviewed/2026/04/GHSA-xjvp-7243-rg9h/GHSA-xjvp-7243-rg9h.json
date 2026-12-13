@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xjvp-7243-rg9h",
-  "modified": "2026-05-08T21:47:01Z",
+  "modified": "2026-05-08T21:47:03Z",
   "published": "2026-04-18T01:09:46Z",
   "aliases": [
     "CVE-2026-41589"
@@ -47,7 +47,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "1.4.7"
+              "last_affected": "1.4.8"
             }
           ]
         }
