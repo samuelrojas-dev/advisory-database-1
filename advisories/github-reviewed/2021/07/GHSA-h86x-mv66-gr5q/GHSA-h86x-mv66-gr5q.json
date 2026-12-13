@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h86x-mv66-gr5q",
-  "modified": "2021-07-26T19:28:18Z",
+  "modified": "2023-09-07T22:30:40Z",
   "published": "2021-07-26T21:21:43Z",
   "aliases": [
     "CVE-2020-13619"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "2.0.11"
+              "fixed": "2.0.13"
             }
           ]
         }
