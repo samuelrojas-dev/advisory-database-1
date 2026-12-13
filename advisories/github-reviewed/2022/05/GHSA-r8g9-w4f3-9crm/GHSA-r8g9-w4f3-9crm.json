@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r8g9-w4f3-9crm",
-  "modified": "2024-09-30T16:46:56Z",
+  "modified": "2024-09-30T16:46:57Z",
   "published": "2022-05-24T16:55:55Z",
   "aliases": [
     "CVE-2019-16226"
@@ -9,10 +9,6 @@
   "summary": "LMDB invalid write ",
   "details": "An issue was discovered in py-lmdb 0.97. `mdb_node_del` does not validate a `memmove` in the case of an unexpected `node->mn_hi`, leading to an invalid write operation.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
@@ -32,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "0.97"
+              "fixed": "2.1.0"
             }
           ]
         }
