@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-ggwq-vrgp-6gv4",
-  "modified": "2024-09-30T16:40:25Z",
+  "modified": "2024-09-30T16:40:26Z",
   "published": "2022-05-24T16:55:56Z",
   "aliases": [
     "CVE-2019-16228"
@@ -9,10 +9,6 @@
   "summary": "py-lmdb Divide by Zero interruptions",
   "details": "An issue was discovered in py-lmdb 0.97. There is a divide-by-zero error in the function mdb_env_open2 if mdb_env_read_header obtains a zero value for a certain size field.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
@@ -32,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "0.97"
+              "fixed": "2.1.0"
             }
           ]
         }
