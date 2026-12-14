@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vchp-h7rc-8883",
-  "modified": "2026-12-06T03:32:53Z",
+  "modified": "2026-12-14T12:31:39Z",
   "published": "2026-12-03T12:31:11Z",
   "aliases": [
     "CVE-2026-143318"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/400485e80568b395bcf4ec94e6d85aad9aa7d162"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/51ab92445bf7c95e264bf34964f1410ea51c21aa"
     },
     {
       "type": "WEB",

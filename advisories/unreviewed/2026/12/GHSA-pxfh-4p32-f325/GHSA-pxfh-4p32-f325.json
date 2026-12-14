@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pxfh-4p32-f325",
-  "modified": "2026-12-06T03:32:42Z",
+  "modified": "2026-12-14T12:31:31Z",
   "published": "2026-12-03T12:31:09Z",
   "aliases": [
     "CVE-2026-143235"
@@ -29,6 +29,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/6c96e3284dfcfbc64fdd8ff37fe0c7bfb1060261"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d56129f695c7dfb2c4a23446527ced95778fb46f"
     },
     {
       "type": "WEB",

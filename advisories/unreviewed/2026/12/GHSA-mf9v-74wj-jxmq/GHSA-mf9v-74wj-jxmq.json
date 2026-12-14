@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mf9v-74wj-jxmq",
-  "modified": "2026-12-07T03:31:43Z",
+  "modified": "2026-12-14T12:32:17Z",
   "published": "2026-12-07T03:31:42Z",
   "aliases": [
     "CVE-2026-143785"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143785"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/32979bd2943ed853bf552e71b505d248b7c2dd08"
     },
     {
       "type": "WEB",

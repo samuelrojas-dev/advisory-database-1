@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jvp5-xj87-3242",
-  "modified": "2026-12-07T03:31:23Z",
+  "modified": "2026-12-14T12:32:09Z",
   "published": "2026-12-07T03:31:22Z",
   "aliases": [
     "CVE-2026-143701"
@@ -13,6 +13,22 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-143701"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/36256a8e6d0eb287950c18fbd3b1fa7467e87a90"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7c91d0e30e6c4c7e76ae242358b7b57edee2387a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8835464fa2120b3cd1b07f549a71617118836cf5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b3a22dd73525f60eea9fc6f164c143ccbc01b696"
     },
     {
       "type": "WEB",

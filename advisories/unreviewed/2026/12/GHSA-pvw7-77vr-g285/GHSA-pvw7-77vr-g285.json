@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pvw7-77vr-g285",
-  "modified": "2026-12-03T12:31:13Z",
+  "modified": "2026-12-14T12:31:41Z",
   "published": "2026-12-03T12:31:12Z",
   "aliases": [
     "CVE-2026-143342"
@@ -16,7 +16,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/004faa5f6a28ccf8676beb7022a371ff916cc374"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0a516ecf1ffc90b7fc66b377ecc42a93d91f50b2"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/68bdbffcae08699af5c16f7a2ec61a5489b78dbe"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/89c48b57f014cc9c7c0188642c90c330124fa7b4"
     },
     {
       "type": "WEB",

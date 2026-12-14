@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mpg2-9w2v-mxw6",
-  "modified": "2026-12-06T03:31:37Z",
+  "modified": "2026-12-14T12:31:21Z",
   "published": "2026-12-03T12:31:01Z",
   "aliases": [
     "CVE-2026-142988"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/d60e92dbea2b4b963e3c4a889eb4352a2679ecd5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dd93038f4724c56b0fcdf0bc40ffca5c8c5e6230"
     },
     {
       "type": "WEB",

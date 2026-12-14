@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jhjv-pfxc-cvrm",
-  "modified": "2026-12-07T03:30:48Z",
+  "modified": "2026-12-14T12:31:54Z",
   "published": "2026-12-07T03:30:48Z",
   "aliases": [
     "CVE-2026-143547"
@@ -24,7 +24,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5860251e1710bab0fff3d2e7a3d7a96c47f1ab7d"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/807b09be9c8f234ce758bcf43101f34e0a036b83"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c8d24aec0a841670a3afe1151240ef6d3b144981"
     },
     {
       "type": "WEB",

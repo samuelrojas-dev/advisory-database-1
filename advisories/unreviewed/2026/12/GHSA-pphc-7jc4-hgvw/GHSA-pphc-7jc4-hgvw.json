@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pphc-7jc4-hgvw",
-  "modified": "2026-12-03T12:31:11Z",
+  "modified": "2026-12-14T12:31:38Z",
   "published": "2026-12-03T12:31:11Z",
   "aliases": [
     "CVE-2026-143288"
@@ -24,7 +24,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9c7c2780aae47159135480e66d31e477c00b3f8a"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/bc2170d365861d29dce20f982093873baad09804"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c1d2a6a719bd2a9bca3b4fa56566365dc681d036"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d5efce191c69659b229ce96e649fa640a685ea76"
     }
   ],
   "database_specific": {

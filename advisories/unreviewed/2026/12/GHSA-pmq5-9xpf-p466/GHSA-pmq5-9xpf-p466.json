@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pmq5-9xpf-p466",
-  "modified": "2026-12-07T03:30:30Z",
+  "modified": "2026-12-14T12:31:48Z",
   "published": "2026-12-07T03:30:30Z",
   "aliases": [
     "CVE-2026-143470"
@@ -16,7 +16,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1124fbfc5670639ba22c8fb3010780c784ab2e4d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1e655a289aaa81be320cc302197e14aa1ef6d08f"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/3fdd20c047683c46683163b7b5af0d4177a2918c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/a357034ed251691c2f2b1ed2918fc277d812eb08"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/cdc25e9ac47c0157ad45de4b4abbf7855b06600a"
     },
     {
       "type": "WEB",

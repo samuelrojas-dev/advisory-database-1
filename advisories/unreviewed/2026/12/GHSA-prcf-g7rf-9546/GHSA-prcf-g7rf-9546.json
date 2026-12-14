@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-prcf-g7rf-9546",
-  "modified": "2026-12-03T12:31:11Z",
+  "modified": "2026-12-14T12:31:40Z",
   "published": "2026-12-03T12:31:11Z",
   "aliases": [
     "CVE-2026-143315"
@@ -20,6 +20,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c9307b4a3bc0c1a8d3a59d17021b02df6e05ca68"
+    },
+    {
+      "type": "WEB",
       "url": "https://git.kernel.org/stable/c/d2c150bd9460f0df9359174fe89f68f36692f8c7"
     },
     {
@@ -29,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/f18a5502805a29ce6a0d314031a83a4d3869483d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/f3f4c4d2ec58861335b5a217ab7658e791442bed"
     }
   ],
   "database_specific": {
