@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7cw4-v5x8-9q36",
-  "modified": "2026-12-11T00:32:20Z",
+  "modified": "2026-12-11T00:32:29Z",
   "published": "2026-12-11T00:32:20Z",
   "aliases": [
     "CVE-2026-143946"
   ],
+  "summary": "Add vendor release notes, source repository, and external references for CVE-2026-143946",
   "details": "A time-of-check to time-of-use race in the Node.js Permission Model lets code read and write files outside the paths granted by --allow-fs-read and --allow-fs-write. The one-round-trip fast paths of fs.readFile(), fs.writeFile() and their fs.promises variants, implemented by the native ReadFileJob and WriteFileJob, copy the path twice from the same JavaScript value: the copy stored at construction is the one later opened on the thread pool, while only a second copy taken in run() is checked against the permission grants. When the path is a Buffer or Uint8Array, its bytes can change between the two copies, for example through a pending fs.read() into the same buffer, so the check covers an allowed path while the file actually opened is outside the grant. Code running under the Permission Model can therefore read the contents of, or create, truncate and write, files it was not granted access to, without any additional permission. This vulnerability affects Node.js 26.x.",
   "severity": [
     {
@@ -13,7 +14,24 @@
       "score": "CVSS:3.0/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": ""
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
@@ -24,8 +42,20 @@
       "url": "https://cna.openjsf.org/security-advisories.html"
     },
     {
+      "type": "PACKAGE",
+      "url": "https://github.com/nodejs/node"
+    },
+    {
       "type": "WEB",
       "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security.snyk.io/vuln/SNYK-ALPINE325-NODEJSCURRENT-24185499"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-143946"
     }
   ],
   "database_specific": {
