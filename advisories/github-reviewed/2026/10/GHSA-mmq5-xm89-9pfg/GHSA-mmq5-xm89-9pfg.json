@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mmq5-xm89-9pfg",
-  "modified": "2026-10-30T22:55:49Z",
+  "modified": "2026-10-30T22:55:52Z",
   "published": "2026-10-30T22:55:49Z",
   "aliases": [],
   "summary": "imgproxy has unbounded memory allocation in ICO loader that allows unauthenticated memory-exhaustion DoS via crafted data_size field",
@@ -34,6 +34,25 @@
       "database_specific": {
         "last_known_affected_version_range": "<= 4.0.15"
       }
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/imgproxy/imgproxy/v4"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.0.16"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
