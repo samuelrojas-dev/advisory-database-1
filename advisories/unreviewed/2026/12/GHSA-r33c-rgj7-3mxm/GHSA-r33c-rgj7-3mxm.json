@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r33c-rgj7-3mxm",
-  "modified": "2026-12-15T18:33:56Z",
+  "modified": "2026-12-15T21:32:24Z",
   "published": "2026-12-15T18:33:56Z",
   "aliases": [
     "CVE-2026-112206"
@@ -18,6 +18,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-112206"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:115616"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:115617"
     },
     {
       "type": "WEB",

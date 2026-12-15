@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vmph-p26j-j3wg",
-  "modified": "2026-12-15T18:32:46Z",
+  "modified": "2026-12-15T21:31:24Z",
   "published": "2026-12-08T15:32:50Z",
   "aliases": [
     "CVE-2026-132189"
   ],
   "details": "In SmartOS 10.8.12.1 and prior versions, an attacker on an adjacent network can SSH into a clish interface using the admin, support or ISP subscriber accounts where the tcl command runs arbitrary commands as root.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:A/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -24,8 +29,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-08T15:17:45Z"
