@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p9jg-fcr6-3mhf",
-  "modified": "2026-07-01T21:51:17Z",
+  "modified": "2026-07-01T21:51:18Z",
   "published": "2026-07-01T21:51:17Z",
   "aliases": [
     "CVE-2026-53712"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "3.3"
+              "fixed": "3.2.1"
             }
           ]
         }
@@ -50,7 +50,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "3.3"
+              "fixed": "3.2.1"
             }
           ]
         }
