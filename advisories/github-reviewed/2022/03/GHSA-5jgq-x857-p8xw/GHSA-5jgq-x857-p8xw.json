@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-5jgq-x857-p8xw",
-  "modified": "2022-03-18T20:07:34Z",
+  "modified": "2024-01-16T13:44:29Z",
   "published": "2022-03-07T21:45:59Z",
   "aliases": [
     "CVE-2022-24738"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/tharsis/evmos"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.0.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/tharsis/evmos/v2"
       },
       "ranges": [
         {
