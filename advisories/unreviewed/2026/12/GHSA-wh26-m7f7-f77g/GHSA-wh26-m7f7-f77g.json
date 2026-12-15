@@ -1,14 +1,35 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wh26-m7f7-f77g",
-  "modified": "2026-12-14T15:30:55Z",
+  "modified": "2026-12-14T15:31:02Z",
   "published": "2026-12-14T15:30:55Z",
   "aliases": [
     "CVE-2026-101030"
   ],
+  "summary": "Apache Airflow: Incomplete redaction allowlist exposes provider-declared Connection extras via the connections API",
   "details": "The Apache Airflow connections API masked secrets in Connection `extra` fields by matching field names against a fixed list, which did not cover several credential fields that providers declare as secrets (for example `kube_config`, `keytab`, `certificate`, `oauth`, `routing_key` and `write_key`). A user with permission to read connections could retrieve these credentials in cleartext through the connections API, although Airflow 3 treats connection credentials as write-only. This is a further incomplete fix for CVE-2026-25219 and CVE-2026-45192; users who upgraded for those must upgrade again. Users are advised to upgrade to apache-airflow 3.4.1 or later.",
   "severity": [],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "apache-airflow-core"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.4.1"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
