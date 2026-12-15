@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-xv59-gc3r-rf92",
-  "modified": "2022-07-15T20:44:19Z",
+  "modified": "2023-01-27T05:05:23Z",
   "published": "2022-07-06T00:00:30Z",
   "aliases": [
     "CVE-2022-2306"
@@ -29,6 +29,25 @@
             },
             {
               "last_affected": "3.12.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/heroiclabs/nakama/v3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.13.0"
             }
           ]
         }
