@@ -111,7 +111,7 @@
     {
       "package": {
         "ecosystem": "Go",
-        "name": "github.com/go-chi/chi/v3"
+        "name": "github.com/go-chi/chi/v4"
       },
       "ranges": [
         {
@@ -121,7 +121,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "3.3.5"
+              "last_affected": "4.1.3"
             }
           ]
         }
