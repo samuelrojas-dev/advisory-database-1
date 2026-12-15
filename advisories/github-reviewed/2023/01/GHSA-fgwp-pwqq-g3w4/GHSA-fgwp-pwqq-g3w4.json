@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-fgwp-pwqq-g3w4",
-  "modified": "2023-01-20T22:03:45Z",
+  "modified": "2023-01-20T22:03:47Z",
   "published": "2023-01-12T18:30:28Z",
   "aliases": [
     "CVE-2023-0247"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/bits-and-blooms/bloom"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.3.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/bits-and-blooms/bloom/v3"
       },
       "ranges": [
         {
