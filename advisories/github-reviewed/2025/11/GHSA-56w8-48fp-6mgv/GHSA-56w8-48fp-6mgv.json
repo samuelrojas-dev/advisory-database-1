@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-56w8-48fp-6mgv",
-  "modified": "2026-06-19T14:34:03Z",
+  "modified": "2026-06-19T14:34:04Z",
   "published": "2025-11-14T00:30:27Z",
   "aliases": [
     "CVE-2025-47913"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "golang.org/x/crypto/ssh/agent"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.43.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "golang.org/x/crypto"
       },
       "ranges": [
         {
