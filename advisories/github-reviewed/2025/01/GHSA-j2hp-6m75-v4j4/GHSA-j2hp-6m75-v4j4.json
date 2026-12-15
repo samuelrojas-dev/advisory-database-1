@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j2hp-6m75-v4j4",
-  "modified": "2025-01-27T20:50:21Z",
+  "modified": "2025-01-27T20:50:24Z",
   "published": "2025-01-27T20:50:21Z",
   "aliases": [
     "CVE-2025-24354"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/imgproxy/imgproxy"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "3.27.2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/imgproxy/imgproxy/v3"
       },
       "ranges": [
         {
