@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-g3c2-rjq2-c763",
-  "modified": "2026-11-09T22:03:29Z",
+  "modified": "2026-11-09T22:03:31Z",
   "published": "2026-11-09T22:03:29Z",
   "aliases": [
     "CVE-2026-102657"
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "Go",
-        "name": "github.com/esm-dev/esm.sh/web"
+        "name": "github.com/esm-dev/esm.sh"
       },
       "ranges": [
         {
