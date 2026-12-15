@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w32m-9786-jp63",
-  "modified": "2025-03-16T17:24:07Z",
+  "modified": "2025-03-16T17:25:11Z",
   "published": "2024-12-18T21:59:48Z",
   "aliases": [
     "CVE-2024-45338"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "golang.org/x/net/html"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.33.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "golang.org/x/net"
       },
       "ranges": [
         {
