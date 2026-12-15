@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p8mm-23gg-jc9r",
-  "modified": "2026-03-27T17:08:07Z",
+  "modified": "2026-03-31T18:39:04Z",
   "published": "2026-03-27T17:08:07Z",
   "aliases": [
     "CVE-2026-33542"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/lxc/incus/v6/client"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "6.23.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/lxc/incus/v6"
       },
       "ranges": [
         {
