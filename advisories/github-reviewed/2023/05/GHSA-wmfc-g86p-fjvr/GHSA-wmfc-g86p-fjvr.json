@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wmfc-g86p-fjvr",
-  "modified": "2023-11-15T18:10:04Z",
+  "modified": "2023-11-15T18:10:05Z",
   "published": "2023-05-30T15:30:27Z",
   "aliases": [
     "CVE-2023-2981"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/pydio/cells"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/pydio/cells/v4"
       },
       "ranges": [
         {
