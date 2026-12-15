@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vpjc-4jcv-jc29",
-  "modified": "2023-09-21T17:09:04Z",
+  "modified": "2023-11-12T05:01:53Z",
   "published": "2023-09-19T03:30:34Z",
   "aliases": [
     "CVE-2022-28357"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/nats-io/nats-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "2.2.0"
+            },
+            {
+              "fixed": "2.7.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/nats-io/nats-server/v2"
       },
       "ranges": [
         {
