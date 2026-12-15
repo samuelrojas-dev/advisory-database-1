@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6gv4-m6gx-m32r",
-  "modified": "2026-12-03T15:31:23Z",
+  "modified": "2026-12-15T12:31:24Z",
   "published": "2026-11-12T18:31:48Z",
   "aliases": [
     "CVE-2026-127030"
@@ -34,6 +34,18 @@
     {
       "type": "WEB",
       "url": "https://access.redhat.com/errata/RHSA-2026:107673"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113936"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113948"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:113959"
     },
     {
       "type": "WEB",

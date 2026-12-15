@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rpc3-43rh-hpm4",
-  "modified": "2026-10-07T18:32:09Z",
+  "modified": "2026-12-15T12:31:21Z",
   "published": "2026-10-07T18:32:09Z",
   "aliases": [
     "CVE-2026-33586"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-33586"
+    },
+    {
+      "type": "WEB",
+      "url": "https://blog.ovhcloud.com/fr/posts/email-spoofing-cve-2026-33586"
     },
     {
       "type": "WEB",
