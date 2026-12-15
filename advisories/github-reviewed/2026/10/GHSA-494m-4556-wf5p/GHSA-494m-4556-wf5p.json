@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-494m-4556-wf5p",
-  "modified": "2026-10-30T22:56:14Z",
+  "modified": "2026-10-30T22:56:17Z",
   "published": "2026-10-30T22:56:14Z",
   "aliases": [],
   "summary": "imgproxy has out-of-bounds heap read/write in ICO loader BMP header reconstruction that allows unauthenticated remote worker crash",
@@ -24,6 +24,25 @@
           "events": [
             {
               "introduced": "3.3.0"
+            },
+            {
+              "fixed": "4.0.17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/imgproxy/imgproxy/v4"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
             },
             {
               "fixed": "4.0.17"
