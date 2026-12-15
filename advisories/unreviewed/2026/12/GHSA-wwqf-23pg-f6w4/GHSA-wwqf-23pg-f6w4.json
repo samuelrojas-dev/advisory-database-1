@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wwqf-23pg-f6w4",
-  "modified": "2026-12-15T03:31:20Z",
+  "modified": "2026-12-15T18:33:41Z",
   "published": "2026-12-14T21:32:20Z",
   "aliases": [
     "CVE-2026-79062"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://iptime.com/support/security/CVE-2026-79062"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.kb.cert.org/vuls/id/171529"
     },
     {
       "type": "WEB",

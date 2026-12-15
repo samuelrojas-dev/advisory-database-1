@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pfvc-29hw-x7w2",
-  "modified": "2026-12-08T15:32:51Z",
+  "modified": "2026-12-15T18:32:47Z",
   "published": "2026-12-08T15:32:50Z",
   "aliases": [
     "CVE-2026-132191"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/rileytheriault/smartos-vulnerabilities"
+    },
+    {
+      "type": "WEB",
+      "url": "https://kb.cert.org/vuls/id/690630"
     }
   ],
   "database_specific": {

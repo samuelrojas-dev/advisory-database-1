@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wccf-4m99-f36p",
-  "modified": "2026-12-15T15:30:35Z",
+  "modified": "2026-12-15T18:32:44Z",
   "published": "2026-12-07T18:32:00Z",
   "aliases": [
     "CVE-2026-132192"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://www.adtran.com"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.kb.cert.org/vuls/id/368168"
     }
   ],
   "database_specific": {
