@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mv7x-27pc-8c96",
-  "modified": "2023-11-02T17:22:33Z",
+  "modified": "2023-11-11T05:04:03Z",
   "published": "2023-05-30T15:30:27Z",
   "aliases": [
     "CVE-2023-2978"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/pydio/cells"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "4.2.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/pydio/cells/v4"
       },
       "ranges": [
         {
