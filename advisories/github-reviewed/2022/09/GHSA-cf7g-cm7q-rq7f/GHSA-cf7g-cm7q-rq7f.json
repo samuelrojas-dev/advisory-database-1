@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cf7g-cm7q-rq7f",
-  "modified": "2022-09-23T17:07:44Z",
+  "modified": "2023-01-31T05:04:13Z",
   "published": "2022-09-20T21:22:55Z",
   "aliases": [
     "CVE-2022-39220"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "github.com/drakkan/sftpgo"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.3.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/drakkan/sftpgo/v2"
       },
       "ranges": [
         {
