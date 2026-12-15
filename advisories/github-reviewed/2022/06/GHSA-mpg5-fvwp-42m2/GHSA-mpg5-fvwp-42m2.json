@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mpg5-fvwp-42m2",
-  "modified": "2022-06-16T23:52:24Z",
+  "modified": "2023-06-13T17:30:43Z",
   "published": "2022-06-16T23:52:24Z",
   "aliases": [],
   "summary": "Unsoundness in `dashmap` references",
@@ -35,6 +35,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/xacrimon/dashmap/issues/167"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/xacrimon/dashmap/pull/180"
     },
     {
       "type": "PACKAGE",
