@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r637-334f-q323",
+  "modified": "2026-12-15T00:33:28Z",
+  "published": "2026-12-15T00:33:28Z",
+  "aliases": [
+    "CVE-2026-151970"
+  ],
+  "details": "ION-DTN through 4.2.1-a.2 contains an integer overflow vulnerability in handleFileDataPdu() in cfdp/library/libcfdpP.c that allows unauthenticated remote CFDP peers to terminate the receiving CFDP process. Attackers can send a single File Data PDU with a large-file offset of 0x8000000000000000, producing a negative ilseek() offset that triggers an unrecoverable SDR error and crashes processes such as bputa.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151970"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/pull/161"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.1-a.2/cfdp/library/libcfdpP.c#L4271-L4278"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nasa-jpl/ION-DTN/blob/ion-open-source-4.2.1-a.2/cfdp/library/libcfdpP.c#L4580-L4584"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ion-dtn-through-4.2.1-a.2-dos-via-cfdp-large-file-offset-integer-overflow"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-190"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T23:18:07Z"
+  }
+}

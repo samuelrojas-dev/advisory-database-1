@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-p3hw-pgw4-gc42",
+  "modified": "2026-12-15T00:33:10Z",
+  "published": "2026-12-15T00:33:09Z",
+  "aliases": [
+    "CVE-2026-151256"
+  ],
+  "details": "A vulnerability was determined in NocoBase up to 2.2.53. This vulnerability affects the function handleChuckRows of the file packages/plugins/@nocobase/plugin-action-import/src/server/services/xlsx-importer.ts. Executing a manipulation of the argument rowDefaultValues can lead to missing authorization. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 2.2.54 is able to resolve this issue. This patch is called 4f72698b614d283491c4284563596b3e1ca8d8b4. It is recommended to upgrade the affected component.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151256"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocobase/nocobase/pull/11731"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocobase/nocobase/commit/4f72698b614d283491c4284563596b3e1ca8d8b4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocobase/nocobase"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/nocobase/nocobase/releases/tag/v2.2.54"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-151256"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1122982"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457373"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/457373/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:19:19Z"
+  }
+}

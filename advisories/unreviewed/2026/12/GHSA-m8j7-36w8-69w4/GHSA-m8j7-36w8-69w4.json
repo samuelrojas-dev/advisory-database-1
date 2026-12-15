@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m8j7-36w8-69w4",
+  "modified": "2026-12-15T00:32:24Z",
+  "published": "2026-12-15T00:32:24Z",
+  "aliases": [
+    "CVE-2026-132361"
+  ],
+  "details": "The issue was addressed with improved memory protection. This issue is fixed in Safari 27.3, macOS Golden Gate 27.3. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132361"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150143"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.apple.com/en-us/150149"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-14T22:18:24Z"
+  }
+}
