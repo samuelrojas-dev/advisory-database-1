@@ -72,6 +72,10 @@
       "url": "https://github.com/tokio-rs/tokio/issues/5372"
     },
     {
+      "type": "WEB",
+      "url": "https://github.com/tokio-rs/tokio/pull/5375"
+    },
+    {
       "type": "PACKAGE",
       "url": "https://github.com/tokio-rs/tokio"
     },
