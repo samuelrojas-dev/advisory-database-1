@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w4gw-w5jq-g9jh",
-  "modified": "2026-02-12T22:06:13Z",
+  "modified": "2026-02-12T22:06:18Z",
   "published": "2026-02-12T22:06:13Z",
   "aliases": [
     "CVE-2025-47911"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "Go",
         "name": "golang.org/x/net/html"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.45.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "golang.org/x/net"
       },
       "ranges": [
         {
