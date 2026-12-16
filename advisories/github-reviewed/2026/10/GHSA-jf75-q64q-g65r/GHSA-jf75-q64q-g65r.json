@@ -59,7 +59,7 @@
     },
     {
       "type": "WEB",
-      "url": "https://github.com/walinejs/waline/releases/tag/%40waline%2Fvercel%401.41.0"
+      "url": "https://github.com/walinejs/waline/tree/@waline/vercel@1.41.0"
     }
   ],
   "database_specific": {
