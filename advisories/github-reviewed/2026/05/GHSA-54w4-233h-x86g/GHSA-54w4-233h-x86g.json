@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-54w4-233h-x86g",
-  "modified": "2026-05-08T23:07:56Z",
+  "modified": "2026-05-08T23:07:57Z",
   "published": "2026-05-05T21:31:31Z",
   "aliases": [
     "CVE-2026-42997"
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "PyPI",
-        "name": "ironic-python-agent"
+        "name": "ironic"
       },
       "ranges": [
         {
@@ -37,7 +37,7 @@
     {
       "package": {
         "ecosystem": "PyPI",
-        "name": "ironic-python-agent"
+        "name": "ironic"
       },
       "ranges": [
         {
@@ -56,7 +56,7 @@
     {
       "package": {
         "ecosystem": "PyPI",
-        "name": "ironic-python-agent"
+        "name": "ironic"
       },
       "ranges": [
         {
@@ -75,14 +75,14 @@
     {
       "package": {
         "ecosystem": "PyPI",
-        "name": "ironic-python-agent"
+        "name": "ironic"
       },
       "ranges": [
         {
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0"
+              "introduced": "17.0.0"
             },
             {
               "fixed": "26.1.6"
