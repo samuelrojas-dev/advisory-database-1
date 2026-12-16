@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qwr4-m724-r92m",
-  "modified": "2026-12-16T12:31:51Z",
+  "modified": "2026-12-16T15:31:37Z",
   "published": "2026-12-16T12:31:50Z",
   "aliases": [
     "CVE-2026-17588"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.com/qemu-project/qemu/-/commit/f91b0544fe1f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/issues/3926"
     }
   ],
   "database_specific": {
