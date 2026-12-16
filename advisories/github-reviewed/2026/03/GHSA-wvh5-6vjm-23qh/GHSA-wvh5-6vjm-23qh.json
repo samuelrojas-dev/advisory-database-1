@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wvh5-6vjm-23qh",
-  "modified": "2026-03-16T17:06:49Z",
+  "modified": "2026-03-16T17:06:50Z",
   "published": "2026-03-13T20:00:38Z",
   "aliases": [
     "CVE-2026-32308"
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "npm",
-        "name": "oneuptime"
+        "name": "@oneuptime/common"
       },
       "ranges": [
         {
