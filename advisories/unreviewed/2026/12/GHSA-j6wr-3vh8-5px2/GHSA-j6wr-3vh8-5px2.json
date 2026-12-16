@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j6wr-3vh8-5px2",
+  "modified": "2026-12-16T18:33:28Z",
+  "published": "2026-12-16T18:33:27Z",
+  "aliases": [
+    "CVE-2026-146038"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: skbuff: limit folio refcount when copying skb frag references\n\nVarious networking features copy frag references of an skb, for example\nwhen unsharing a cloned skb (AF_PACKET trimming a clone), when copying an\nskb (nft dup) or when building NFQUEUE messages. This is an effective\nway for multiplying folio references held by an skb, allowing for\nexceeding folio refcount limits.\n\nThis is not specific to large pagecache folios, but with them it is a\nlot easier to reach the refcount limit, as page table mappings can cheaply\ncreate many references.\n\nLet's introduce skb_frag_try_ref() and skb_frags_try_ref(), which use\ntry_get_page(), and use them in pskb_expand_head(), __pskb_copy_fclone(),\nskb_zerocopy() and pskb_carve_inside_*(). All of these can already fail,\nand their callers handle that.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146038"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1047fd639b492530897b4ceb95e52703c5632a25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ce692df4f402ca54045e1e6fecd3187412c95d04"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ee5c8fcd02634e5a694f7fdcd352a0b0eb90de6a"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T16:19:17Z"
+  }
+}

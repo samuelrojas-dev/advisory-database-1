@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m922-7xg6-p9pc",
+  "modified": "2026-12-16T18:34:40Z",
+  "published": "2026-12-16T18:34:40Z",
+  "aliases": [
+    "CVE-2026-154386"
+  ],
+  "details": "Veniqa through 2.0 contains an authorization bypass vulnerability in the deleteAddress function of userService.js that allows authenticated shoppers to delete other users' addresses by supplying arbitrary addressId values. Attackers can send DELETE requests to /user/address with a victim's address id to remove saved shipping addresses and view the victim's remaining addresses.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154386"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Viveckh/Veniqa/issues/228"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Viveckh/Veniqa/blob/0bee6a8670b596193681d85e219fc93a47e5ee06/shopping-server/routes/user.js#L11-L19"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Viveckh/Veniqa/blob/0bee6a8670b596193681d85e219fc93a47e5ee06/shopping-server/services/userService.js#L103-L124"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/veniqa-through-2.0-authorization-bypass-via-delete-user-address"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:19:31Z"
+  }
+}

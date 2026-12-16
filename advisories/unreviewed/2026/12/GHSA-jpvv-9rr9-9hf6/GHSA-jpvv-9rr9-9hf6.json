@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jpvv-9rr9-9hf6",
+  "modified": "2026-12-16T18:34:25Z",
+  "published": "2026-12-16T18:34:24Z",
+  "aliases": [
+    "CVE-2024-58412"
+  ],
+  "details": "Strapi 5.0.0 through 5.67.0 contains an incorrect authorization vulnerability in the Content Manager collection-types controller that skips evaluation of create permission conditions. Authenticated admin users restricted to certain locales can send POST or PUT requests to collection-types endpoints to create entries in any locale.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-58412"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/strapi/strapi/issues/21239"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/strapi/strapi/blob/v5.67.0/packages/core/content-manager/server/src/controllers/collection-types.ts#L211-L241"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/strapi/strapi/blob/v5.67.0/packages/core/content-manager/server/src/controllers/collection-types.ts#L253-L292"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/strapi-5.0.0-through-5.67.0-incorrect-authorization-via-content-manager-locale-conditions"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T18:18:39Z"
+  }
+}
