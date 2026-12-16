@@ -48,12 +48,12 @@
       "url": "https://github.com/enspirit/elo/commit/2136da1f64eec8ebf99890d3100be9394534b842"
     },
     {
-      "type": "WEB",
-      "url": "https://github.com/enspirit/elo/commit/d2a89a8db76a244eb740687524a7e8529b7554b5"
-    },
-    {
       "type": "PACKAGE",
       "url": "https://github.com/enspirit/elo"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/enspirit/elo/tree/v1.0.1"
     }
   ],
   "database_specific": {
