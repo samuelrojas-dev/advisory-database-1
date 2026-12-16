@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qfjj-pwph-jhgp",
-  "modified": "2026-12-16T00:32:03Z",
+  "modified": "2026-12-16T09:31:16Z",
   "published": "2026-12-16T00:32:02Z",
   "aliases": [
     "CVE-2026-142554"
@@ -18,6 +18,14 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142554"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:116197"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/errata/RHSA-2026:116233"
     },
     {
       "type": "WEB",
