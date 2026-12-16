@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m8f9-rmcw-6m7f",
+  "modified": "2026-12-16T00:32:28Z",
+  "published": "2026-12-16T00:32:26Z",
+  "aliases": [
+    "CVE-2026-152981"
+  ],
+  "details": "libEtPan through 2.0.1 contains an improper certificate validation vulnerability in mailstream_openssl.c that fails to verify server hostnames and skips certificate verification unless mailstream_ssl_set_server_certicate() is called. On-path attackers can present any certificate to intercept IMAP, POP3 and SMTP sessions and capture passwords, OAuth2 tokens and message contents.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152981"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dinhvh/libetpan/pull/474"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dinhvh/libetpan/blob/2.0.1/src/data-types/mailstream_openssl.c#L1017-L1025"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dinhvh/libetpan/blob/2.0.1/src/data-types/mailstream_openssl.c#L383-L391"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/libetpan-through-2.0.1-improper-certificate-validation-in-openssl-backend"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-295"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T00:23:31Z"
+  }
+}

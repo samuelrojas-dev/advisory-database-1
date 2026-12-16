@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j349-9gcj-cfvv",
+  "modified": "2026-12-16T00:30:43Z",
+  "published": "2026-12-16T00:30:43Z",
+  "aliases": [
+    "CVE-2026-136218"
+  ],
+  "details": "Pentaho Data Integration and Analytics versions before 10.2.0.7 and 11.0.0.0, including 9.3.x and 8.3.x, contain XML parsers which do not protect against out-of-band XML External Entity Reference. By submitting an XML file that defines an external entity with a file:// URI, an authenticated user can cause the processing application to read the contents of a local file. Using URIs with other schemes such as http://, the attacker can force the application to make outgoing requests to servers that the attacker cannot reach directly, which can be used to bypass firewall restrictions or hide the source of attacks such as port scanning. We recommend you upgrade to the latest Pentaho Data Integration and Analytics release or Service Pack where this vulnerability is addressed.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136218"
+    },
+    {
+      "type": "WEB",
+      "url": "https://support.pentaho.com/hc/en-us/articles/50657495873037--Resolved-Pentaho-Data-Integration-and-Analytics-Improper-Restriction-of-XML-External-Entity-Reference-Versions-before-10-2-0-7-and-11-0-0-0-Impacted-CVE-2026-136218"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-611"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-09T15:18:12Z"
+  }
+}

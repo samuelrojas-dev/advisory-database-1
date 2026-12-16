@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4f8h-7rfx-vmjj",
-  "modified": "2026-12-15T21:32:22Z",
+  "modified": "2026-12-16T00:31:04Z",
   "published": "2026-12-15T12:31:56Z",
   "aliases": [
     "CVE-2026-129701"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/zp06lyrqodptzl94x7gpo95x13yhhv40"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/24"
     }
   ],
   "database_specific": {

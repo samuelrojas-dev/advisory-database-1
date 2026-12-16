@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2hx6-696g-xg37",
-  "modified": "2026-12-15T18:34:29Z",
+  "modified": "2026-12-16T00:31:05Z",
   "published": "2026-12-15T18:34:28Z",
   "aliases": [
     "CVE-2026-119252"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/SHLOMIF/Error-0.17032/changes"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/5"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gw24-f974-xqw2",
-  "modified": "2026-12-15T12:31:59Z",
+  "modified": "2026-12-16T00:31:04Z",
   "published": "2026-12-15T12:31:58Z",
   "aliases": [
     "CVE-2026-138232"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/4vjkrj5nqv7xghgn0g4zwrkrgj286o41"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/26"
     }
   ],
   "database_specific": {

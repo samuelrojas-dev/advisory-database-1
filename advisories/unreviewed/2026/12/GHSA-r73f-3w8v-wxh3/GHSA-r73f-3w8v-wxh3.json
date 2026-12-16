@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r73f-3w8v-wxh3",
-  "modified": "2026-12-15T18:34:29Z",
+  "modified": "2026-12-16T00:31:06Z",
   "published": "2026-12-15T18:34:28Z",
   "aliases": [
     "CVE-2026-118580"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/xbrmv3lpwjkc3tfyvr7b22zqztxnpfz6"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/29"
     }
   ],
   "database_specific": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wwqf-23pg-f6w4",
-  "modified": "2026-12-15T18:33:41Z",
+  "modified": "2026-12-16T00:30:49Z",
   "published": "2026-12-14T21:32:20Z",
   "aliases": [
     "CVE-2026-79062"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "http://www.openwall.com/lists/oss-security/2026/12/14/18"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/16"
     }
   ],
   "database_specific": {

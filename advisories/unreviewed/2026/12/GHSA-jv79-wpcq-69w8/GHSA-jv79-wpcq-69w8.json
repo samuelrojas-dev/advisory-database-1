@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jv79-wpcq-69w8",
-  "modified": "2026-12-15T18:34:29Z",
+  "modified": "2026-12-16T00:31:06Z",
   "published": "2026-12-15T18:34:29Z",
   "aliases": [
     "CVE-2026-135281"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/y54j4rdgj7gknsz5jh8r9kkjc758vyqd"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/33"
     }
   ],
   "database_specific": {

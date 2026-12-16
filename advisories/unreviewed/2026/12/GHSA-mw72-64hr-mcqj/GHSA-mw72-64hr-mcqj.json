@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mw72-64hr-mcqj",
+  "modified": "2026-12-16T00:32:09Z",
+  "published": "2026-12-16T00:32:07Z",
+  "aliases": [
+    "CVE-2026-152918"
+  ],
+  "details": "GPAC MP4Box through 26.07.0 contains a type confusion vulnerability in Bitmap_BuildGraph() because xmt_parse_element() stores child nodes in SFNode fields without validating node types. Attackers can supply a crafted XMT scene placing a node like Background2D in a Shape's appearance field, causing an invalid pointer dereference that crashes MP4Box.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152918"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/issues/4141"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/commit/84273878a1efa8fb5b26119b9bad6c768e075a01"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/commit/91bc121c0c6b1eae7a716b3467db0ad000803e78"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/blob/v26.07.0/src/compositor/mpeg4_bitmap.c#L55-L57"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/blob/v26.07.0/src/scene_manager/loader_xmt.c#L2081-L2084"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/gpac/gpac/blob/v26.07.0/src/scenegraph/base_scenegraph.c#L1309-L1313"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/gpac-mp4box-through-26.07.0-type-confusion-in-bitmap-buildgraph-via-xmt"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-843"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-15T22:20:06Z"
+  }
+}

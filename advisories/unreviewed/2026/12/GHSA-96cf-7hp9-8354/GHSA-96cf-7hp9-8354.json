@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-96cf-7hp9-8354",
-  "modified": "2026-12-15T12:31:55Z",
+  "modified": "2026-12-16T00:31:02Z",
   "published": "2026-12-15T12:31:55Z",
   "aliases": [
     "CVE-2026-118031"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/3oqbq2y10gcc2gjxfjdllxdwb4zr8sp7"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/22"
     }
   ],
   "database_specific": {

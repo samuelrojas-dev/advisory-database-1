@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m2mx-jpq9-qm4m",
-  "modified": "2026-12-15T18:34:29Z",
+  "modified": "2026-12-16T00:31:07Z",
   "published": "2026-12-15T18:34:29Z",
   "aliases": [
     "CVE-2026-135329"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/hlkg9dzkl2vj8tjlcm7c61bykpfk77r2"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/34"
     }
   ],
   "database_specific": {

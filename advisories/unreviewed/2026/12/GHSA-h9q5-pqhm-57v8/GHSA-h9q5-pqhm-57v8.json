@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h9q5-pqhm-57v8",
-  "modified": "2026-12-15T18:34:31Z",
+  "modified": "2026-12-16T00:31:09Z",
   "published": "2026-12-15T18:34:31Z",
   "aliases": [
     "CVE-2026-151776"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://metacpan.org/release/MIK/CryptX-0.092/changes"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/4"
     }
   ],
   "database_specific": {

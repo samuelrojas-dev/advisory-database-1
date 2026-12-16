@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3c65-v9q5-8xx7",
-  "modified": "2026-12-15T18:34:32Z",
+  "modified": "2026-12-16T00:31:10Z",
   "published": "2026-12-15T18:34:32Z",
   "aliases": [
     "CVE-2026-137599"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread.html/9sxgll3gpmxs94dt11cznt8vl9n7wbt4"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/15/40"
     }
   ],
   "database_specific": {
