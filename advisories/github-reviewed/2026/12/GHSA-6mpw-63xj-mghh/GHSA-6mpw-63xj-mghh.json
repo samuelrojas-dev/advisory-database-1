@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6mpw-63xj-mghh",
-  "modified": "2026-12-09T19:28:05Z",
+  "modified": "2026-12-09T19:28:09Z",
   "published": "2026-12-09T19:28:04Z",
   "aliases": [
     "CVE-2026-85283"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "npm",
         "name": "enclave-vm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.15.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@enclave-vm/core"
       },
       "ranges": [
         {
