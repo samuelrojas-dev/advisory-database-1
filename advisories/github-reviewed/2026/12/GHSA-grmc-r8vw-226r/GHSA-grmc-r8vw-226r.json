@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-grmc-r8vw-226r",
-  "modified": "2026-12-09T19:27:29Z",
+  "modified": "2026-12-09T19:27:34Z",
   "published": "2026-12-09T19:27:28Z",
   "aliases": [
     "CVE-2026-85282"
@@ -19,6 +19,25 @@
       "package": {
         "ecosystem": "npm",
         "name": "enclave-vm"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.15.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@enclave-vm/core"
       },
       "ranges": [
         {
