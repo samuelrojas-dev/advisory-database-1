@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p72m-x2gp-hq55",
-  "modified": "2026-12-17T15:34:19Z",
+  "modified": "2026-12-17T18:34:33Z",
   "published": "2026-12-17T15:34:19Z",
   "aliases": [
     "CVE-2026-16288"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.com/qemu-project/qemu/-/issues/4039"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/work_items/4039"
     }
   ],
   "database_specific": {
