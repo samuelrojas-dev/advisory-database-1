@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8hh4-j897-p7qc",
-  "modified": "2026-12-16T18:34:19Z",
+  "modified": "2026-12-17T00:34:03Z",
   "published": "2026-12-16T18:34:19Z",
   "aliases": [
     "CVE-2026-131524"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524"
     }
   ],
   "database_specific": {

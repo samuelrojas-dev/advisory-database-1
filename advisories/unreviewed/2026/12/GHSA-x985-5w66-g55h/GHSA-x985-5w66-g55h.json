@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x985-5w66-g55h",
+  "modified": "2026-12-17T00:34:15Z",
+  "published": "2026-12-17T00:34:14Z",
+  "aliases": [
+    "CVE-2026-146778"
+  ],
+  "details": "Joomla Extension - joomlatools.com - Missing authorization in multi-document download in DOCman extension < 6.2.3 - The multi-document download did not check the download permission for each requested document, allowing unauthenticated attackers to download restricted documents if multi-download is enabled.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146778"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mysites.guru/blog/joomlatools-december-2026-security-releases"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomlatools.com/extensions/docman"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.joomlatools.com/extensions/docman/changelog/6.2.3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:21:36Z"
+  }
+}

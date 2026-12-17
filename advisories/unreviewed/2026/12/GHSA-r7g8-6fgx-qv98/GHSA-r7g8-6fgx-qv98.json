@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r7g8-6fgx-qv98",
-  "modified": "2026-12-16T18:34:25Z",
+  "modified": "2026-12-17T00:34:08Z",
   "published": "2026-12-16T18:34:24Z",
   "aliases": [
     "CVE-2026-146567"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146567"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/SSSD/sssd/pull/9804"
     },
     {
       "type": "WEB",

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x8p7-7759-6h46",
+  "modified": "2026-12-17T00:34:19Z",
+  "published": "2026-12-17T00:34:19Z",
+  "aliases": [
+    "CVE-2026-146792"
+  ],
+  "details": "Joomla Extension - extensionsforjoomla.com - Takeover of existing customer records in frontend booking in Vik Booking extension 1.0.0-1.18.23 - The frontend booking process matched existing customers by email address and a partial name comparison, allowing unauthenticated attackers who know the email address of a customer to overwrite the customer record, link it to their own account and view the bookings of that customer.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146792"
+    },
+    {
+      "type": "WEB",
+      "url": "https://extensionsforjoomla.com/components-modules/vik-booking"
+    },
+    {
+      "type": "WEB",
+      "url": "https://extensionsforjoomla.com/vikapi/changelog/vbo/1.18.24"
+    },
+    {
+      "type": "WEB",
+      "url": "https://mysites.guru/blog/vik-booking-1-18-24-security-release"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:21:37Z"
+  }
+}

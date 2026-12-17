@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w294-9j6c-377x",
+  "modified": "2026-12-17T00:34:50Z",
+  "published": "2026-12-17T00:34:49Z",
+  "aliases": [
+    "CVE-2026-154432"
+  ],
+  "details": "Ubi before 0.14.0 contains a path traversal vulnerability in Ubi::download_asset that allows malicious forge projects to write files outside the temporary directory by supplying unvalidated asset names. Project maintainers or self-hosted forge operators can set GitLab release link names to absolute paths or ../ sequences to overwrite user files such as ~/.bashrc.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:N/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/houseabsolute/ubi/security/advisories/GHSA-56xj-65jv-grxr"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154432"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/houseabsolute/ubi/commit/85e839a3959e0181873206e0cc47b1e2db32ca6f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/houseabsolute/ubi/blob/88c2ce36af284e675921dc00f9aafcbd49129883/ubi/src/ubi.rs#L137-L167"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/houseabsolute/ubi/releases/tag/v0.14.0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ubi-before-0.14.0-path-traversal-arbitrary-file-write-via-asset-name"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:22:28Z"
+  }
+}

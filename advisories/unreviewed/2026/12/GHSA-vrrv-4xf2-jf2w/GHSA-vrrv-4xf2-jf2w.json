@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vrrv-4xf2-jf2w",
+  "modified": "2026-12-17T00:34:30Z",
+  "published": "2026-12-17T00:34:30Z",
+  "aliases": [
+    "CVE-2026-151287"
+  ],
+  "details": "Insufficient Logging vulnerability in Wikimedia Foundation MediaWiki - CheckUser Extension. This vulnerability is associated with program files src/CheckUser/CheckUserPagerNavigationBuilder.php, src/CheckUser/Pagers/AbstractCheckUserPager.php, src/CheckUser/SpecialCheckUser.php, src/Investigate/Pagers/ComparePager.php, src/Investigate/Pagers/PreliminaryCheckPager.php, src/Investigate/Pagers/TimelinePager.php, src/Investigate/SpecialInvestigate.php, src/Services/TokenManager.php, src/Services/TokenQueryManager.php. This issue affects MediaWiki - CheckUser Extension: from 1.43.0 before 1.43.14, from 1.45.0 before 1.45.9, from 1.46.0 before 1.46.5, from 1.47.0 before 1.47.1.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151287"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gerrit.wikimedia.org/r/q/Ib76a2beaa3917e5b07e36342402526c5a9538820"
+    },
+    {
+      "type": "WEB",
+      "url": "https://phabricator.wikimedia.org/T444889"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-778"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-16T21:21:58Z"
+  }
+}
