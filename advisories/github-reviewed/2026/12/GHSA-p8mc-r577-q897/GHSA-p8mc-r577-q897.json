@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p8mc-r577-q897",
-  "modified": "2026-12-12T00:38:50Z",
+  "modified": "2026-12-12T00:38:51Z",
   "published": "2026-12-12T00:38:49Z",
   "aliases": [],
   "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
@@ -41,6 +41,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/convex/convex-backend/security/advisories/GHSA-qw8j-4xj7-6f28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/get-convex/convex-backend/commit/20c44474cdcabf45d86689c6590973efd21dface"
     },
     {
       "type": "PACKAGE",
