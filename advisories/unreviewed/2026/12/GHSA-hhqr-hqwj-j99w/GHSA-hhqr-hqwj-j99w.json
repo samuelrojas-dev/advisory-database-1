@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hhqr-hqwj-j99w",
+  "modified": "2026-12-17T15:33:51Z",
+  "published": "2026-12-17T15:33:50Z",
+  "aliases": [
+    "CVE-2026-154733"
+  ],
+  "details": "BootstrapBlazor before 11.2.3 contains a cross-site scripting vulnerability in the Toast component because Toast.razor casts ToastOption.Content to MarkupString and renders raw HTML. Attackers who control text shown in toast notifications, such as user input or exception messages, can inject script that executes in the recipient's browser.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154733"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/issues/9015"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/commit/7eeba05216561d883064d02b97ffde186b6fe71e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/blob/v11.2.0/src/BootstrapBlazor/Components/Toast/Toast.razor#L32-L35"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/releases/tag/v11.2.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bootstrapblazor-before-11.2.3-xss-via-toast-toastoption-content"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:49Z"
+  }
+}

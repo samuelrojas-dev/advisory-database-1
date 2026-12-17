@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jxj7-j94v-5g2w",
+  "modified": "2026-12-17T15:34:04Z",
+  "published": "2026-12-17T15:34:02Z",
+  "aliases": [
+    "CVE-2026-154821"
+  ],
+  "details": "Zero Spam for WordPress 5.7.0 before 6.0.2 contains an authorization bypass vulnerability that allows subsite administrators to export other sites' API usage data by supplying a user-controlled site_id parameter. On multisite networks with API Monitoring enabled, attackers can call the zero-spam/v1/api-usage/export REST route to obtain other sites' usage statistics, response times, and quota figures.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154821"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Highfivery/zero-spam-for-wordpress/commit/e3a2fba1df6931d7b7f9016ecd34e0f51669b57a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Highfivery/zero-spam-for-wordpress/blob/v6.0.1/includes/rest/class-apiusagecontroller.php#L135-L142"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Highfivery/zero-spam-for-wordpress/blob/v6.0.1/includes/rest/class-apiusagecontroller.php#L177-L206"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Highfivery/zero-spam-for-wordpress/releases/tag/v6.0.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wordpress.org/plugins/zero-spam/#developers"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpsec.com/vuln/WPSEC-2026-3743"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/zero-spam-for-wordpress-5.7.0-before-6.0.2-authorization-bypass-via-api-usage-export"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:01Z"
+  }
+}

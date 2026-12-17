@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m5cp-6h8p-h8g9",
-  "modified": "2026-12-16T18:33:26Z",
+  "modified": "2026-12-17T15:32:18Z",
   "published": "2026-12-16T18:33:25Z",
   "aliases": [
     "CVE-2026-146029"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: fix selector matching for IPv6 atomic fragments\n\nIPv6 atomic fragments contain a complete packet, but XFRM leaves the\nport, ICMPv6 and GRE selector fields unset. Plaintext can then miss a\nmatching policy.\n\nHave ipv6_find_hdr() mark non-atomic Fragment headers. Restore the fields\nonly when every Fragment header is atomic. Use its offset when the\ntransport header is before skb->data. Read with skb_header_pointer() so\ndecoding does not pull or reallocate the skb.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -29,7 +34,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:16Z"

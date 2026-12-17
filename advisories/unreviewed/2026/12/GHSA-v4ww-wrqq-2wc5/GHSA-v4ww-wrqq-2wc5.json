@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v4ww-wrqq-2wc5",
+  "modified": "2026-12-17T15:33:00Z",
+  "published": "2026-12-17T15:32:59Z",
+  "aliases": [
+    "CVE-2026-140174"
+  ],
+  "details": "The Apache Pinot controller omits the table-scoped DeleteSegment authorization check for time-window segment deletion. In deployments with a custom action-aware authorization provider, an authenticated caller who has coarse DELETE access on the table and passes the provider’s fallback check can delete matching segments despite a policy that denies both DeleteTable and DeleteSegment. The deletion can make the affected data unavailable or cause permanent data loss, depending on retention and recovery options. Built-in Basic Auth and ZooKeeper-backed Basic Auth use table scope and coarse CRUD permissions for these operations.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140174"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/apache/pinot/pull/20460"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.apache.org/thread/2hz3wrhcqd02pn6325xjxotg3wtgylx2"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:23:17Z"
+  }
+}

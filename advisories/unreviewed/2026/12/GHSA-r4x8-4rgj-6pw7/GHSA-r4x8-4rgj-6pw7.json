@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r4x8-4rgj-6pw7",
+  "modified": "2026-12-17T15:34:22Z",
+  "published": "2026-12-17T15:34:22Z",
+  "aliases": [
+    "CVE-2026-19528"
+  ],
+  "details": "Deserialization of untrusted data in the OIDC authorization persistence flow in Federal Office of Information Technology, Systems and Telecommunication (FOITT) trustbroker.swiss versions 1.12.0 through 1.14.0 allows a remote attacker who can complete an OIDC authorization flow to execute arbitrary operating-system commands with the privileges of the trustbroker.swiss service account, via crafted authorization parameters that trigger unsafe polymorphic deserialization and attacker-controlled Spring XML loading during authorization-code exchange.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19528"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/swiss/trustbroker.swiss/blob/release/1.16.0/trustbroker-docs/ReleaseNotes.md#bugfixes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:21Z"
+  }
+}

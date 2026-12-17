@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pff6-q8vf-x996",
+  "modified": "2026-12-17T15:32:52Z",
+  "published": "2026-12-17T15:32:51Z",
+  "aliases": [
+    "CVE-2026-131860"
+  ],
+  "details": "The PeproDev Ultimate Invoice plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_email' parameter in all versions up to, and including, 3.2.50 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Because WooCommerce's sanitize_email() and is_email() permit characters valid in an email local part — including single quotes, backticks, and braces — a crafted payload survives validation and is persisted verbatim to the order record via unauthenticated guest checkout, which is enabled by default.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131860"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/peprodev/ultimate-invoice/releases/tag/v3.2.53"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pepro-ultimate-invoice/tags/3.2.50/include/admin/class-column.php#L146"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pepro-ultimate-invoice/tags/3.2.50/include/admin/class-column.php#L148"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/pepro-ultimate-invoice/tags/3.2.50/pepro-ultimate-invoice.php#L1588"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/ddf38cc8-eb96-4e2f-b309-63fbef77ce84?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:22:37Z"
+  }
+}

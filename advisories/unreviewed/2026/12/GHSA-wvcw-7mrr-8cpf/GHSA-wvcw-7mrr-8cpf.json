@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wvcw-7mrr-8cpf",
+  "modified": "2026-12-17T15:33:32Z",
+  "published": "2026-12-17T15:33:32Z",
+  "aliases": [
+    "CVE-2026-152072"
+  ],
+  "details": "Sensitive information disclosure due to insecure folder permissions. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152072"
+    },
+    {
+      "type": "WEB",
+      "url": "https://security-advisory.acronis.com/advisories/SEC-12787"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-276"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:24:42Z"
+  }
+}

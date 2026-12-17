@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-w3rc-ghwh-2j9v",
+  "modified": "2026-12-17T15:32:48Z",
+  "published": "2026-12-17T15:32:47Z",
+  "aliases": [
+    "CVE-2026-123069"
+  ],
+  "details": "A use-after-free flaw was found in QEMU's KVM Xen emulation. The per-vCPU timers allocated by kvm_xen_init_vcpu() retain the owning CPUState pointer as their callback opaque, but no teardown path frees or cancels them on vCPU destruction. A guest can arm the periodic timer for a vCPU via VCPUOP_set_periodic_timer and then eject that vCPU via ACPI hotplug, leaving the armed timer pointing at a freed X86CPU object.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123069"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-123069"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2601618"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/issues/4098"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:22:06Z"
+  }
+}

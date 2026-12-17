@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w867-jhmm-v8m9",
-  "modified": "2026-12-14T12:32:23Z",
+  "modified": "2026-12-17T15:31:37Z",
   "published": "2026-12-10T09:32:33Z",
   "aliases": [
     "CVE-2026-145923"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/events: take xenbus device reference for events\n\nA concurrent spurious event for a device which is just being torn down\nmight access the already freed per-device data when incrementing the\nspurious event counter.\n\nIn order to avoid UAF, take a device reference when allocating a xenbus\nevent and put the reference only when freeing the event.\n\nThis is part of XSA-544.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "CRITICAL",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-10T09:17:35Z"

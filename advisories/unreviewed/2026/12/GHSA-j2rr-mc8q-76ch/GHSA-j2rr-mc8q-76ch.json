@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-j2rr-mc8q-76ch",
+  "modified": "2026-12-17T15:33:06Z",
+  "published": "2026-12-17T15:33:05Z",
+  "aliases": [
+    "CVE-2026-144097"
+  ],
+  "details": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Swings Bookings for WooCommerce mwb-bookings-for-woocommerce allows Stored XSS.This issue affects Bookings for WooCommerce: from n/a before 3.13.1.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144097"
+    },
+    {
+      "type": "WEB",
+      "url": "https://patchstack.com/database/wordpress/plugin/mwb-bookings-for-woocommerce/vulnerability/wordpress-bookings-for-woocommerce-plugin-3-13-1-cross-site-scripting-xss-vulnerability?_s_id=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:23:25Z"
+  }
+}

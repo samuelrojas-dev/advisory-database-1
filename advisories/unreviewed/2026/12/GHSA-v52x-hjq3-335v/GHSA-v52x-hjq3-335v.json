@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v52x-hjq3-335v",
+  "modified": "2026-12-17T15:33:51Z",
+  "published": "2026-12-17T15:33:50Z",
+  "aliases": [
+    "CVE-2026-154734"
+  ],
+  "details": "BootstrapBlazor before 11.2.3 contains a cross-site scripting vulnerability in ErrorRender.GetErrorContentMarkupString, which renders exception messages as unencoded MarkupString when DetailedErrors is false. Attackers who trigger an unhandled exception containing attacker-supplied text can inject HTML and script that executes in the browser of users viewing the error.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154734"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/issues/9011"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/commit/ff3d5494383973ff4d4db92000510463072b1c65"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/blob/v11.2.0/src/BootstrapBlazor/Components/ErrorLogger/ErrorRender.cs#L41-L59"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/dotnetcore/BootstrapBlazor/releases/tag/v11.2.3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/bootstrapblazor-before-11.2.3-xss-via-errorrender-exception-message"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:49Z"
+  }
+}

@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mpq4-4xhx-mxvq",
-  "modified": "2026-12-16T18:34:08Z",
+  "modified": "2026-12-17T15:32:31Z",
   "published": "2026-12-16T18:34:08Z",
   "aliases": [
     "CVE-2026-146211"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnvmet: zero the reservation report tail beyond NUMD\n\nThe reservation report handler allocates a buffer of 4 * (NUMD + 1)\nbytes and copies it to the command SGL, but the data is sent back to\nthe host using the SGL length, which is independent of NUMD. When the\nhost supplies a buffer larger than NUMD, the tail beyond the copied\ndata is returned uninitialised, leaking kernel heap contents to a\nfabric host.\n\nZero the SGL tail beyond the transferred data, as the discovery log\npage handler already does.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -29,7 +34,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:44Z"

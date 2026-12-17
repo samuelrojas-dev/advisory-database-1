@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pvvw-79mj-88f4",
-  "modified": "2026-12-16T18:33:58Z",
+  "modified": "2026-12-17T15:32:28Z",
   "published": "2026-12-16T18:33:58Z",
   "aliases": [
     "CVE-2026-146170"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nuser: don't let a chrooted task join a user namespace\n\ncreate_user_ns() refuses chrooted callers because CAP_SYS_CHROOT in the\nnew user namespace would let them chroot() their way out. Joining a user\nnamespace hands out the same capabilities but userns_install() never\nchecks. So a chrooted task can setns() into any user namespace owned by\nits uid, e.g., one an unchrooted process of the same user created, and\nescape. It doesn't need any capabilities for that and with pidfds it\ndoesn't need access to /proc either.\n\nRefuse it unless the caller has CAP_SYS_CHROOT in its current user\nnamespace. Such a caller can chroot() its way out anyway and this way we\ndon't break root in a chroot that uses nsenter to join a user namespace.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:35Z"

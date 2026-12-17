@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r2rw-6vc5-cr2x",
+  "modified": "2026-12-17T15:32:53Z",
+  "published": "2026-12-17T15:32:52Z",
+  "aliases": [
+    "CVE-2026-132228"
+  ],
+  "details": "The Hustle – Email Marketing, Lead Generation, Optins, Popups plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 7.8.14.6 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for unauthenticated attackers to arbitrarily overwrite the hustle_shares and hustle_timestamp post meta keys on any post, or overwrite the plugin's global sshare_counters option, allowing tampering with displayed social share counts across the site.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132228"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-popup/tags/7.8.14.6/inc/front/hustle-module-front-ajax.php#L1219"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-popup/tags/7.8.14.6/inc/front/hustle-module-front-ajax.php#L28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-popup/tags/7.8.14.6/inc/hustle-sshare-model.php#L464"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/browser/wordpress-popup/tags/7.8.14.6/inc/hustle-sshare-model.php#L483"
+    },
+    {
+      "type": "WEB",
+      "url": "https://plugins.trac.wordpress.org/changeset?reponame=&new=3856114%40wordpress-popup%2Ftags%2F7.8.14.7&old=3807481%40wordpress-popup%2Ftags%2F7.8.14.6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.wordfence.com/threat-intel/vulnerabilities/id/f763e5fb-effe-4b15-a4e1-711341808d3c?source=cve"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:22:38Z"
+  }
+}

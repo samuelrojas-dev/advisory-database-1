@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mvqw-phr4-vrmq",
-  "modified": "2026-12-16T18:33:39Z",
+  "modified": "2026-12-17T15:32:21Z",
   "published": "2026-12-16T18:33:38Z",
   "aliases": [
     "CVE-2026-146082"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/xe: Hold a fence reference while waiting for migration\n\nxe_migrate_wait() reads m->fence without job_mutex, while migration\nsubmissions replace the pointer and drop the previous reference under\nthat mutex. A concurrent replacement could leave the waiter accessing\na fence whose reference has been released.\n\nTake a fence reference under job_mutex, then wait and release\nthe reference outside the lock. This protects the snapshot without holding\nthe submission mutex throughout the wait. Callers must still quiesce\nsubmissions when they require the migration context to be idle.\n\n\n(cherry picked from commit bf8dbfda7968df072e703d8742d6f53d733af71e)",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -33,7 +38,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:23Z"

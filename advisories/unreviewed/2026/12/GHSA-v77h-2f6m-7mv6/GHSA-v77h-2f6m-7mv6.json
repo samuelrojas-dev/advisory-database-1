@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v77h-2f6m-7mv6",
+  "modified": "2026-12-17T15:32:43Z",
+  "published": "2026-12-17T15:32:42Z",
+  "aliases": [
+    "CVE-2025-71491"
+  ],
+  "details": "Graphviz before 16.1.1 contains an integer overflow vulnerability in the tree_adjust function in lib/common/ns.c that allows attackers to corrupt node ranks by supplying an extreme nodesep value. Attackers can supply a crafted DOT graph that triggers a NULL pointer dereference in make_flat_adj_edges, crashing dot or libgvc-based applications for denial of service.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-71491"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/graphviz/graphviz/-/blob/16.1.0/lib/common/ns.c#L577-L580"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/graphviz/graphviz/-/commit/0195c504daefa5d7c2d39f90985554cca01cf1c0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/graphviz/graphviz/-/commit/5160029302f410e32d41695fe1476335d1e53067"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/graphviz/graphviz/-/issues/2758"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/graphviz/graphviz/-/releases/16.1.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/graphviz-before-16.1.1-integer-overflow-via-tree-adjust-in-network-simplex"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-190"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:21:14Z"
+  }
+}

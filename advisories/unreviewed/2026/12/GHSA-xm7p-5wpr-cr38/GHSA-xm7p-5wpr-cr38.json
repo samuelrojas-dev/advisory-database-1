@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xm7p-5wpr-cr38",
+  "modified": "2026-12-17T15:33:49Z",
+  "published": "2026-12-17T15:33:48Z",
+  "aliases": [
+    "CVE-2026-154727"
+  ],
+  "details": "Staaash 2.0.0-rc.1 before 2.2.2 contains an open redirect vulnerability in the localPath() check in auth.ts that accepts insufficiently validated next parameter values. Attackers can craft sign-in links to the OIDC start or device-callback endpoints with a tab-prefixed next value, redirecting authenticated victims to attacker-controlled sites for phishing.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154727"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/itsmeares/staaash/pull/790"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/itsmeares/staaash/commit/20059aa1261fd696a4af010854671876ae124429"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/itsmeares/staaash/blob/v2.2.0/apps/web/server/http/routes/auth.ts#L268-L270"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/itsmeares/staaash/blob/v2.2.0/apps/web/server/http/routes/auth.ts#L511-L512"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/itsmeares/staaash/releases/tag/v2.2.2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/staaash-2.0.0-rc.1-before-2.2.2-open-redirect-via-post-login-next-parameter"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-601"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:47Z"
+  }
+}

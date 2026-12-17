@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wwm6-hqqx-cr8c",
+  "modified": "2026-12-17T15:34:23Z",
+  "published": "2026-12-17T15:34:23Z",
+  "aliases": [
+    "CVE-2026-63319"
+  ],
+  "details": "A flaw was found in QEMU's USB redirection subsystem. A malicious usbredir peer can send an ep_info message resetting max_packet_size to 0 after bulk receiving has started. The splitting loop in usbredir_buffered_bulk_packet() increments by max_packet_size, causing an infinite loop. For FTDI-quirk devices, actual_length % maxp causes a divide-by-zero.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:N/I:N/A:H"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-63319"
+    },
+    {
+      "type": "WEB",
+      "url": "https://access.redhat.com/security/cve/CVE-2026-63319"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2601579"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/issues/3995"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-835"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:26:24Z"
+  }
+}

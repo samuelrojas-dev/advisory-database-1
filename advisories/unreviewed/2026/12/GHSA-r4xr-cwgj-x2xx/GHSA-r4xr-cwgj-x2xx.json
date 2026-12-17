@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r4xr-cwgj-x2xx",
-  "modified": "2026-12-16T18:34:09Z",
+  "modified": "2026-12-17T15:32:31Z",
   "published": "2026-12-16T18:34:08Z",
   "aliases": [
     "CVE-2026-146206"
   ],
   "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: openvswitch: make transport checksums writable\n\nOVS can still rewrite an IP address after transport-header extraction\nfails. The checksum helpers check skb->len, which includes non-linear\ndata, before directly accessing the L4 checksum. If the transport header\nwas not pulled into the linear head, the checksum update can read or\nwrite beyond it.\n\nCall skb_ensure_writable() before IPv4 TCP/UDP and IPv6 TCP/UDP/ICMPv6\nchecksum updates. Save the original addresses and reload header pointers,\nsince even a failed pull can move the skb head.\n\nKeep failures nonfatal to preserve the existing policy of rewriting IP\naddresses when the transport header is unavailable. A failed pull or\nunshare may leave a stale checksum or CHECKSUM_PARTIAL seed; the receiver\nmay discard the packet.\n\nThe issue was found by an LLM.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -41,7 +46,7 @@
   ],
   "database_specific": {
     "cwe_ids": [],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T16:19:44Z"

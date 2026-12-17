@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qv2p-97jr-mfm7",
-  "modified": "2026-12-16T12:31:47Z",
+  "modified": "2026-12-17T15:32:14Z",
   "published": "2026-12-16T12:31:46Z",
   "aliases": [
     "CVE-2026-142016"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://gitlab.com/qemu-project/qemu/-/commit/0f98b46846eb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://gitlab.com/qemu-project/qemu/-/issues/3942"
     }
   ],
   "database_specific": {

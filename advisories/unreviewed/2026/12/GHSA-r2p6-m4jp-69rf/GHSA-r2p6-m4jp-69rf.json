@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-r2p6-m4jp-69rf",
+  "modified": "2026-12-17T15:33:50Z",
+  "published": "2026-12-17T15:33:49Z",
+  "aliases": [
+    "CVE-2026-154728"
+  ],
+  "details": "FamilyWell before 1.3.1 contains an authorization bypass vulnerability in the linkNote and linkList actions of ProjectsController.php that allows authenticated family members to read other members' private items. Attackers can link another member's private note or shopping list to an editable project to view its title, content excerpt, list name, store and item counts.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/bvdr/familywell/security/advisories/GHSA-f28p-pgph-9jx4"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154728"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bvdr/familywell/commit/58caa3a408d000e82ec46152d938e799d257b9dc"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bvdr/familywell/blob/v1.3.0/modules/projects/ProjectsController.php#L433-L446"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bvdr/familywell/blob/v1.3.0/modules/projects/ProjectsController.php#L505-L518"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/bvdr/familywell/releases/tag/v1.3.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/familywell-before-1.3.1-authorization-bypass-via-project-linknote-and-linklist"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:48Z"
+  }
+}

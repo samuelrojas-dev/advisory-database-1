@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rxqf-cw83-8x46",
+  "modified": "2026-12-17T15:33:54Z",
+  "published": "2026-12-17T15:33:54Z",
+  "aliases": [
+    "CVE-2026-154749"
+  ],
+  "details": "FFmpeg before 4.4.7, 5.0 before 5.1.9, 6.0 before 6.1.5, 7.0 before 7.1.4, 8.0 before 8.0.2, and 8.1 before 8.1.1 contains a heap out-of-bounds read in read_seek() in libavformat/cafdec.c due to an unchecked av_index_search_timestamp() return value. Attackers can supply a crafted CAF file with only negative packet timestamps so seeking reads before the index_entries array, corrupting demuxer packet counters and file position.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154749"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FFmpeg/FFmpeg/commit/5408059eb7f2ff628ba25db7ff8714e707467c49"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/FFmpeg/FFmpeg/blob/n8.1/libavformat/cafdec.c#L550-L580"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/ffmpeg-before-4.4.7-5.1.9-6.1.5-7.1.4-8.0.2-and-8.1.1-heap-out-of-bounds-read-via-caf-demuxer"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-129"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:52Z"
+  }
+}

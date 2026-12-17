@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pf27-gp3c-c9mp",
+  "modified": "2026-12-17T15:32:59Z",
+  "published": "2026-12-17T15:32:58Z",
+  "aliases": [
+    "CVE-2026-138604"
+  ],
+  "details": "Missing authorization in the search preview of the BI rule and aggregation editors in Checkmk <2.5.0p24, <2.4.0p44 and 2.3.0 (EOL) allows an authenticated user without the permission \"See all hosts and services\" in BI to list the names and aliases of all hosts of a site, their services, children and parents, including hosts they are not a contact for.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138604"
+    },
+    {
+      "type": "WEB",
+      "url": "https://checkmk.com/werk/22803"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:23:14Z"
+  }
+}

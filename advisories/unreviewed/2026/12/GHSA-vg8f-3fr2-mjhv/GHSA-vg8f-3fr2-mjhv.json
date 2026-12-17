@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vg8f-3fr2-mjhv",
+  "modified": "2026-12-17T15:33:41Z",
+  "published": "2026-12-17T15:33:41Z",
+  "aliases": [
+    "CVE-2026-154106"
+  ],
+  "details": "GNU SASL SECURID server-side out-of-bounds with malicious input from unauthenticated client",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154106"
+    },
+    {
+      "type": "WEB",
+      "url": "https://codeberg.org/gsasl/gsasl/commit/ff660fa5dd324f75e2bf6b87fb349ecf9d60283c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.gnu.org/archive/html/help-gsasl/2026-12/msg00000.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://lists.gnu.org/archive/html/help-gsasl/2026-12/msg00001.html"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/16/6"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-125"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-17T15:25:40Z"
+  }
+}
