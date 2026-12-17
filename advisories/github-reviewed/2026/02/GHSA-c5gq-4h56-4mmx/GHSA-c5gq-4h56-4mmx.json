@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c5gq-4h56-4mmx",
-  "modified": "2026-02-06T21:42:42Z",
+  "modified": "2026-02-06T21:42:43Z",
   "published": "2026-02-05T00:33:44Z",
   "aliases": [
     "CVE-2026-25751"
@@ -36,6 +36,44 @@
       "database_specific": {
         "last_known_affected_version_range": "<= 1.2.9"
       }
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@frangoteam/fuxa"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.2.10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@frangoteam/fuxa-min"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.2.10"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
