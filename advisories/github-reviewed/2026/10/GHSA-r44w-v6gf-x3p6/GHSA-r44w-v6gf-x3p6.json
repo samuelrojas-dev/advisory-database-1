@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r44w-v6gf-x3p6",
-  "modified": "2026-11-09T21:15:51Z",
+  "modified": "2026-11-09T21:15:53Z",
   "published": "2026-10-09T16:43:55Z",
   "aliases": [
     "CVE-2026-123816"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "0.5.0b3.dev101"
+              "fixed": "0.5.0b3.dev102"
             }
           ]
         }
