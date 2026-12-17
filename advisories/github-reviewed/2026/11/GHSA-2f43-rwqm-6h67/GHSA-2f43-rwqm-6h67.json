@@ -1,19 +1,39 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2f43-rwqm-6h67",
-  "modified": "2026-11-23T21:31:38Z",
+  "modified": "2026-12-16T21:47:38Z",
   "published": "2026-11-20T21:31:50Z",
-  "aliases": [
-    "CVE-2026-133968"
-  ],
-  "details": "monailabel (aka MONAI Label) through 0.8.5 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image endpoint, as exploited in the wild starting in September 2026.",
+  "withdrawn": "2026-12-16T21:47:37Z",
+  "aliases": [],
+  "summary": "Duplicate Advisory: MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
+  "details": "### Duplicate Advisory\nThis advisory has been withdrawn because it is a duplicate of GHSA-qc22-rmgc-vg94. This link is maintained to preserve external references.\n\n### Original Description\nmonailabel (aka MONAI Label) through 0.8.5 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image endpoint, as exploited in the wild starting in September 2026.",
   "severity": [
     {
       "type": "CVSS_V3",
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "monailabel"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0.8.6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "WEB",
@@ -26,6 +46,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/Project-MONAI/MONAILabel/pull/1915"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Project-MONAI/MONAILabel/commit/113527bf638585ee5de6a1839b985829331ea272"
     },
     {
       "type": "WEB",
@@ -49,8 +73,8 @@
       "CWE-24"
     ],
     "severity": "CRITICAL",
-    "github_reviewed": false,
-    "github_reviewed_at": null,
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-16T21:47:37Z",
     "nvd_published_at": "2026-11-20T19:18:51Z"
   }
 }
