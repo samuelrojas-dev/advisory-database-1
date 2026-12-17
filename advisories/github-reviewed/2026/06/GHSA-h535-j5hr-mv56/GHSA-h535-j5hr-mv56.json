@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h535-j5hr-mv56",
-  "modified": "2026-06-05T16:26:01Z",
+  "modified": "2026-06-05T16:26:03Z",
   "published": "2026-06-05T16:26:01Z",
   "aliases": [
     "CVE-2026-47669"
@@ -36,6 +36,25 @@
       "database_specific": {
         "last_known_affected_version_range": "<= 7.1.8"
       }
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "dbgate-api"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "7.1.9"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
