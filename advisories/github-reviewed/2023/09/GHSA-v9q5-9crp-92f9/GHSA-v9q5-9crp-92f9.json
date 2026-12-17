@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v9q5-9crp-92f9",
-  "modified": "2023-09-25T21:41:49Z",
+  "modified": "2023-11-07T05:04:43Z",
   "published": "2023-09-22T00:30:29Z",
   "aliases": [
     "CVE-2023-31717"
@@ -19,6 +19,44 @@
       "package": {
         "ecosystem": "npm",
         "name": "fuxa-server"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.1.12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@frangoteam/fuxa"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.1.12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@frangoteam/fuxa-min"
       },
       "ranges": [
         {
