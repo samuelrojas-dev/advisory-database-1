@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-w636-3fpw-xhxw",
-  "modified": "2026-12-16T18:34:31Z",
+  "modified": "2026-12-17T18:33:50Z",
   "published": "2026-12-16T18:34:30Z",
   "aliases": [
     "CVE-2026-154354"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://bugs.debian.org/1157860"
+    },
+    {
+      "type": "WEB",
+      "url": "https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157860"
     },
     {
       "type": "WEB",
