@@ -33,6 +33,44 @@
           ]
         }
       ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@frangoteam/fuxa"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.8"
+            },
+            {
+              "fixed": "1.2.11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@frangoteam/fuxa-min"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.2.8"
+            },
+            {
+              "fixed": "1.2.11"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
