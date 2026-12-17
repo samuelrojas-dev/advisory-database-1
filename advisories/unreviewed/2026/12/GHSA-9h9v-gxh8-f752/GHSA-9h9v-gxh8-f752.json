@@ -1,19 +1,37 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9h9v-gxh8-f752",
-  "modified": "2026-12-16T18:34:29Z",
+  "modified": "2026-12-16T18:34:37Z",
   "published": "2026-12-16T18:34:28Z",
   "aliases": [
     "CVE-2026-154194"
   ],
+  "summary": "Aws",
   "details": "A flaw was found in cryptsetup. An unprivileged local user can exploit this issue by creating a shared kernel keyring with a matching name prior to an administrator opening a Linux Unified Key Setup (LUKS) volume with key-linking enabled. Because cryptsetup fails to verify key ownership during lookup, it may store the volume key in the user-controlled keyring, resulting in information disclosure of sensitive encryption keys.",
   "severity": [
     {
       "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:N/A:N"
+      "score": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:L/A:H"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "GitHub Actions",
+        "name": "Cvss3"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
