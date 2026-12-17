@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m97m-q2wv-rp8r",
-  "modified": "2026-12-16T00:32:36Z",
+  "modified": "2026-12-17T21:33:09Z",
   "published": "2026-12-16T00:32:36Z",
   "aliases": [
     "CVE-2026-153135"
   ],
   "details": "Improper privilege management in Workers in Google Chrome prior to 159.0.8154.107 allowed a remote attacker to bypass web origin policy via a crafted HTML page. (Chromium security severity: High)",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-269"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-16T00:23:37Z"
