@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cjjf-27cc-pvmv",
-  "modified": "2026-04-24T21:09:37Z",
+  "modified": "2026-04-24T21:09:38Z",
   "published": "2025-10-09T15:19:48Z",
   "aliases": [
     "CVE-2025-61773"
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "0.5.0b3.dev91"
+              "fixed": "0.5.0b3.dev94"
             }
           ]
         }
