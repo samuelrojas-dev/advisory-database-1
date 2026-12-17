@@ -69,7 +69,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "9.0.0.M19"
+              "introduced": "9.0.2"
             },
             {
               "fixed": "9.0.125"
@@ -135,7 +135,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "9.0.0.M19"
+              "introduced": "9.0.2"
             },
             {
               "fixed": "9.0.125"
@@ -201,7 +201,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "9.0.0.M19"
+              "introduced": "9.0.2"
             },
             {
               "fixed": "9.0.125"
