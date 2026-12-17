@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mrhx-c7xc-m3w5",
-  "modified": "2026-10-23T18:26:50Z",
+  "modified": "2026-10-23T18:26:52Z",
   "published": "2026-10-01T18:32:46Z",
   "aliases": [
     "CVE-2023-54404"
@@ -9,10 +9,6 @@
   "summary": "Zod can exhaust memory while validating oversized constrained collections",
   "details": "Zod schema-validation library through 4.6.5 contains an uncontrolled resource consumption vulnerability that allows attackers to exhaust memory by submitting a large array to an application using an array schema without a length constraint. Attackers can exploit the handleArrayResult parse logic in $ZodArray, which accumulates every validation issue for each failing element with no cap or early termination, causing the process to allocate excessive issue objects and crash due to out-of-memory conditions.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
@@ -50,6 +46,10 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/colinhacks/zod/issues/6653"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/colinhacks/zod/pull/6475"
     },
     {
@@ -63,6 +63,14 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/colinhacks/zod"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/colinhacks/zod/blob/main/SECURITY.md"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2023-54404"
     },
     {
       "type": "WEB",
