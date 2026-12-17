@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-h4rx-7jm8-fr3g",
-  "modified": "2026-12-11T22:31:33Z",
+  "modified": "2026-12-11T22:31:38Z",
   "published": "2026-12-11T22:31:31Z",
   "aliases": [
     "CVE-2026-149199"
@@ -161,6 +161,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/alastairlundy/CliInvoke/security/advisories/GHSA-h4rx-7jm8-fr3g"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/alastairlundy/CliInvoke/commit/2f5db89395da92fd1efc5776595162e25ebfbac7"
     },
     {
       "type": "PACKAGE",
