@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p2hj-w28g-m55c",
-  "modified": "2026-12-17T15:34:01Z",
+  "modified": "2026-12-18T00:32:09Z",
   "published": "2026-12-17T15:34:01Z",
   "aliases": [
     "CVE-2026-154815"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/snbp40mfjm9joccdw095bhxm8880x66l"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/17/4"
     }
   ],
   "database_specific": {

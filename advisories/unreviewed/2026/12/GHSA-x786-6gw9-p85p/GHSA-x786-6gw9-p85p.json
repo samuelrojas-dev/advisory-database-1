@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x786-6gw9-p85p",
-  "modified": "2026-12-17T21:34:47Z",
+  "modified": "2026-12-18T00:32:24Z",
   "published": "2026-12-17T21:34:47Z",
   "aliases": [
     "CVE-2026-143945"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/17/12"
     }
   ],
   "database_specific": {

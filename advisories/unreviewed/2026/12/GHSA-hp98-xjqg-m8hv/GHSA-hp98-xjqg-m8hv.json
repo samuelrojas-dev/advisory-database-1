@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hp98-xjqg-m8hv",
-  "modified": "2026-12-17T15:34:07Z",
+  "modified": "2026-12-18T00:32:11Z",
   "published": "2026-12-17T15:34:06Z",
   "aliases": [
     "CVE-2026-154844"
@@ -34,6 +34,10 @@
     {
       "type": "WEB",
       "url": "https://wakefield.co/research"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/17/7"
     }
   ],
   "database_specific": {

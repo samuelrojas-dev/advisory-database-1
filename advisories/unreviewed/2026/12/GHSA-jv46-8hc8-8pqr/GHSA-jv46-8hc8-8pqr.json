@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jv46-8hc8-8pqr",
-  "modified": "2026-12-17T15:33:27Z",
+  "modified": "2026-12-18T00:32:06Z",
   "published": "2026-12-17T15:33:27Z",
   "aliases": [
     "CVE-2026-150738"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/40lkwbcq6fhjm7jlmjp0qwzox1ftj83m"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/17/6"
     }
   ],
   "database_specific": {
