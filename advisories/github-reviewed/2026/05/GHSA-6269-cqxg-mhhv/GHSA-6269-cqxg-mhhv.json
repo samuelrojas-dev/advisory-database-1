@@ -25,16 +25,13 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "3.2.0"
+              "introduced": "2.0.0a1"
             },
             {
               "fixed": "3.2.1"
             }
           ]
         }
-      ],
-      "versions": [
-        "3.2.0"
       ]
     }
   ],
