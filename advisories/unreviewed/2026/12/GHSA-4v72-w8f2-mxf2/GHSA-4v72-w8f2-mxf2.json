@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4v72-w8f2-mxf2",
-  "modified": "2026-12-18T12:34:10Z",
+  "modified": "2026-12-18T15:31:42Z",
   "published": "2026-12-18T12:34:10Z",
   "aliases": [
     "CVE-2026-155240"
   ],
   "details": "Source review identified potential unauthorized node-label changes through Node Feature Discovery Operator's NodeFeatureRule conversion controller. Tenant-created namespaced rules can be copied into the API consumed by a cluster-wide node-labeling operand without checking the requester's node authority. This may influence node labels and, when enabled, taints used by scheduling or policy decisions.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:N/I:L/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -35,7 +40,7 @@
     "cwe_ids": [
       "CWE-269"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-18T11:17:56Z"
