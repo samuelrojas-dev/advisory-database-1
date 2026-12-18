@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-7574-87vg-px7c",
+  "modified": "2026-12-18T20:51:49Z",
+  "published": "2026-12-18T20:51:46Z",
+  "aliases": [
+    "CVE-2026-93547"
+  ],
+  "summary": "Vaadin Spreadsheet allows unauthorized cell comment modification on protected sheets",
+  "details": "A missing authorization check in the Vaadin Spreadsheet component allows an authenticated user of an application that renders a spreadsheet to add or replace cell comments on a sheet that has protection enabled, including on cells that are locked. Writing a comment to a cell that does not exist yet also creates the row and the cell.\n\nSee https://vaadin.com/security/cve-2026-93547 for the full advisory, the affected version table and the fixed releases.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N"
+    }
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.1.0"
+            },
+            {
+              "fixed": "23.6.14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.0.0"
+            },
+            {
+              "fixed": "24.9.22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.10.0"
+            },
+            {
+              "fixed": "24.10.10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "25.0.0"
+            },
+            {
+              "fixed": "25.1.12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "25.2.0"
+            },
+            {
+              "fixed": "25.2.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin-spreadsheet-flow"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "23.1.0"
+            },
+            {
+              "fixed": "23.6.14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin-spreadsheet-flow"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.0.0"
+            },
+            {
+              "fixed": "24.9.22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin-spreadsheet-flow"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "24.10.0"
+            },
+            {
+              "fixed": "24.10.10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin-spreadsheet-flow"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "25.0.0"
+            },
+            {
+              "fixed": "25.1.12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "com.vaadin:vaadin-spreadsheet-flow"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "25.2.0"
+            },
+            {
+              "fixed": "25.2.7"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/security/advisories/GHSA-7574-87vg-px7c"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-93547"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9905"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9907"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9908"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9909"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9910"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/flow-components/pull/9956"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/vaadin/spreadsheet/pull/866"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/vaadin/flow-components"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vaadin.com/security/cve-2026-93547"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-285"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-18T20:51:46Z",
+    "nvd_published_at": null
+  }
+}
