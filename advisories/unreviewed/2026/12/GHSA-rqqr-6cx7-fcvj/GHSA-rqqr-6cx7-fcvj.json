@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rqqr-6cx7-fcvj",
-  "modified": "2026-12-17T15:33:34Z",
+  "modified": "2026-12-18T21:32:16Z",
   "published": "2026-12-17T15:33:33Z",
   "aliases": [
     "CVE-2026-152079"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://security-advisory.acronis.com/advisories/SEC-12778"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-152079"
     }
   ],
   "database_specific": {

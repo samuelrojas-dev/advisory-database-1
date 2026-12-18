@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v33r-m59m-7rv6",
-  "modified": "2026-12-17T15:32:56Z",
+  "modified": "2026-12-18T21:32:11Z",
   "published": "2026-12-17T15:32:56Z",
   "aliases": [
     "CVE-2026-138349"
   ],
   "details": "In Apache Pinot 0.12.0 through 1.6.0, controllers configured with ZooKeeper-backed Basic Auth did not consistently require administrator authorization for changes to user accounts. An authenticated non-administrator with access to the relevant controller operations could create an administrator account and gain controller administrator privileges.\n\n\n\nApache Pinot 1.6.1, released December 16, 2026, is the first release containing the fix. Users should upgrade to Apache Pinot 1.6.1. Until the upgrade is complete, restrict controller user and cluster management operations to dedicated administrators and review privileged account changes.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -27,7 +32,7 @@
     "cwe_ids": [
       "CWE-863"
     ],
-    "severity": null,
+    "severity": "HIGH",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-17T15:23:14Z"

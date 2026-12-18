@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q355-xpgm-4fv7",
-  "modified": "2026-12-16T18:34:29Z",
+  "modified": "2026-12-18T21:32:10Z",
   "published": "2026-12-16T18:34:29Z",
   "aliases": [
     "CVE-2026-154236"
@@ -30,6 +30,10 @@
     {
       "type": "WEB",
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2600576"
+    },
+    {
+      "type": "WEB",
+      "url": "https://webkitgtk.org/security/WSA-2026-0008.html"
     }
   ],
   "database_specific": {
