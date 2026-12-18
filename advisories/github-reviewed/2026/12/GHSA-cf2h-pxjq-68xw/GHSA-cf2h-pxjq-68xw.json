@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cf2h-pxjq-68xw",
-  "modified": "2026-12-01T18:00:15Z",
+  "modified": "2026-12-01T18:00:16Z",
   "published": "2026-12-01T18:00:15Z",
   "aliases": [
     "CVE-2026-140008"
@@ -54,6 +54,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/isaacs/minimatch"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/isaacs/minimatch/tree/v11.0.7"
     }
   ],
   "database_specific": {
