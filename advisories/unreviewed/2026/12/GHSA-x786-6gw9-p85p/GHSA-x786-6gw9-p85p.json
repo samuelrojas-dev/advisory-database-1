@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-x786-6gw9-p85p",
-  "modified": "2026-12-18T00:32:24Z",
+  "modified": "2026-12-18T03:32:24Z",
   "published": "2026-12-17T21:34:47Z",
   "aliases": [
     "CVE-2026-143945"
@@ -21,7 +21,23 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/v8/v8/commit/c00d450dc6098c50b94569ec8ae8a5c0ca77cb7f"
+    },
+    {
+      "type": "WEB",
       "url": "https://cna.openjsf.org/security-advisories.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/badrelhouari/cve-2026-143945"
+    },
+    {
+      "type": "WEB",
+      "url": "https://issues.chromium.org/issues/567483993"
+    },
+    {
+      "type": "WEB",
+      "url": "https://news.ycombinator.com/item?id=50940790"
     },
     {
       "type": "WEB",
@@ -30,6 +46,10 @@
     {
       "type": "WEB",
       "url": "http://www.openwall.com/lists/oss-security/2026/12/17/12"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/17/13"
     }
   ],
   "database_specific": {
