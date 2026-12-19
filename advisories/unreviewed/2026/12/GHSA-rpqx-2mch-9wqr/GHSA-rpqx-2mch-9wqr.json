@@ -1,23 +1,38 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rpqx-2mch-9wqr",
-  "modified": "2026-12-18T21:33:14Z",
+  "modified": "2026-12-18T21:33:20Z",
   "published": "2026-12-18T21:33:13Z",
   "aliases": [
     "CVE-2026-155910"
   ],
-  "details": "node-influx 4.0.0 before 5.13.1 contains a CRLF injection vulnerability in writePoints that allows attackers to inject line-protocol data because tag keys, tag values, field keys and measurement names do not escape newline characters. Attackers controlling these values passed to writePoints or writeMeasurement can embed carriage returns or line feeds to inject points into other measurements or overwrite existing field values.",
-  "severity": [
+  "summary": " CRLF Injection in node-influx writePoints and writeMeasurement",
+  "details": "node-influx 4.0.0 before 5.13.1 contains a CRLF injection vulnerability in writePoints that allows attackers to inject line-protocol data because tag keys, tag values, field keys and measurement names do not escape newline characters. Attackers controlling these values passed to writePoints or writeMeasurement can embed carriage returns or line feeds to inject points into other measurements or overwrite existing field values.\n\n\n## Summary\n\nnode-influx versions 4.0.0 through versions before 5.13.1 contain a CRLF injection vulnerability in `writePoints` and `writeMeasurement`.\n\n## Impact\n\nThe library does not properly escape newline characters in tag keys, tag values, field keys, and measurement names when generating InfluxDB line protocol.\n\nIf an application passes attacker-controlled values to these methods, an attacker may inject additional line-protocol data by including carriage return (`\\r`) or line feed (`\\n`) characters.\n\nThis can result in unauthorized insertion of data into other measurements or modification of existing field values.\n\n## Affected versions\n\n- node-influx >= 4.0.0\n- node-influx < 5.13.1\n\n## Fixed version\n\nUpgrade to node-influx 5.13.1 or later.\n",
+  "severity": [],
+  "affected": [
     {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N"
-    },
-    {
-      "type": "CVSS_V4",
-      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+      "package": {
+        "ecosystem": "npm",
+        "name": "influx"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": ">= 5.13.1"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 5.13.1"
+      }
     }
   ],
-  "affected": [],
   "references": [
     {
       "type": "WEB",
