@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m5q4-q9rr-m3vr",
-  "modified": "2026-12-09T19:36:26Z",
+  "modified": "2026-12-09T19:36:30Z",
   "published": "2026-12-09T19:36:25Z",
   "aliases": [
     "CVE-2026-102285"
@@ -48,6 +48,25 @@
             },
             {
               "fixed": "2.10.5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "crates.io",
+        "name": "apollo-router"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.53.0"
+            },
+            {
+              "last_affected": "1.61.13"
             }
           ]
         }
