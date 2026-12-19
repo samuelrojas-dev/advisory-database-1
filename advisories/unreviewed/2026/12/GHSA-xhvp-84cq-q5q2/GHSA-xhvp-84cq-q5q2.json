@@ -7,7 +7,7 @@
     "CVE-2026-141252"
   ],
   "summary": "Crowi Authorization Bypass via Stale Collaboration Credential",
-  "details": "## Summary\n\nCrowi before v2.0.0-alpha.30 contains an authorization bypass vulnerability in its real-time collaboration functionality that allows a user whose page access was revoked to continue modifying that page using a previously issued collaboration/WebSocket credential, because the collaboration authentication path does not re-check the current page ACL and ACL revocation does not advance the collabLifecycleVersion lifecycle epoch. Attackers with a legitimately issued but now-revoked collaboration token can authenticate to the collaboration layer for up to approximately 300 seconds and submit page modifications that persist as new page updates, resulting in unauthorized content changes.\n\n## PoC (Manual reproduction)\n\nSetup: 2 accounts (owner, victim), 2 browser sessions (separate/incognito)\n\n1. Owner creates a page, sets grant to specified-users, adds victim\n2. Open victim page in the editor. Keep this session open (do not reload or log out)\n3. Owner removes victim from the grant and saves\n4. Victim, in a new tab, reloads the page and receives `403 Access Denied`, confirming the ACL was revoked\n5. Victim, in the still-open session from step 2 (stale token, never reloaded), edits the content and saves\n6. Verify persistence by querying the database directly, e.g. via `mongosh`:\n   `db.revisions.find({ page: ObjectId(\"<pageId>\") }).sort({ createdAt: -1 }).limit(1)`",
+  "details": "## Summary\n\nCrowi before v2.0.0-alpha.30 contains an authorization bypass vulnerability in its real-time collaboration functionality that allows a user whose page access was revoked to continue modifying that page using a previously issued collaboration/WebSocket credential, because the collaboration authentication path does not re-check the current page ACL and ACL revocation does not advance the collabLifecycleVersion lifecycle epoch. Attackers with a legitimately issued but now-revoked collaboration token can authenticate to the collaboration layer for up to approximately 300 seconds and submit page modifications that persist as new page updates, resulting in unauthorized content changes.\n\n## PoC (Manual reproduction)\n\nSetup: 2 accounts (owner, victim), 2 browser sessions (separate/incognito)\n\n1. Owner creates a page, sets grant to specified-users, adds victim\n2. Open victim page in the editor. Keep this session open (do not reload or log out)\n3. Owner removes victim from the grant and saves\n4. Victim, in a new tab, reloads the page and receives `403 Access Denied`, confirming the ACL was revoked\n5. Victim, in the still-open session from step 2 (stale token, never reloaded), edits the content and saves\n6. Verify persistence by querying the database directly, e.g. via `mongosh`:\n `db.revisions.find({ page: ObjectId(\"<pageId>\") }).sort({ createdAt: -1 }).limit(1)`\n",
   "severity": [
     {
       "type": "CVSS_V4",
@@ -28,7 +28,7 @@
               "introduced": "0"
             },
             {
-              "fixed": "2.0.0-alpha.31"
+              "fixed": "2.0.0-alpha.30"
             }
           ]
         }
