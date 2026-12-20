@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jfw9-8mcc-2c2v",
-  "modified": "2026-12-10T21:34:42Z",
+  "modified": "2026-12-20T21:30:34Z",
   "published": "2026-12-10T21:34:42Z",
   "aliases": [
     "CVE-2026-137352"
@@ -18,6 +18,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137352"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/LimeSurvey/LimeSurvey/commit/abd20dac9c63c667769fd53457e4544e7a338edb"
     },
     {
       "type": "WEB",

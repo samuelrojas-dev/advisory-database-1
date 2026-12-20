@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jxv3-5h39-f74q",
+  "modified": "2026-12-20T21:32:16Z",
+  "published": "2026-12-20T21:32:15Z",
+  "aliases": [
+    "CVE-2026-156032"
+  ],
+  "details": "FreeRDP from 2.0.0 before 3.34.0 contains a signed integer overflow in freerdp_assistance_parse_connection_string1 that bypasses the token-count guard and causes a stack out-of-bounds write. Attackers can supply a crafted .msrcIncident file with 2^32+7 commas in RCTICKET to corrupt the stack and reliably crash the client.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/FreeRDP/FreeRDP/security/advisories/GHSA-px4h-8gv2-695h"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156032"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/freerdp-2.0.0-before-3.34.0-stack-out-of-bounds-write-via-msrcincident-rcticket-parsing"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-190"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:46Z"
+  }
+}

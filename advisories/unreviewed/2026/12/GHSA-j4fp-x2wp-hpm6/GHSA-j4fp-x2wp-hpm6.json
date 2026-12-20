@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-j4fp-x2wp-hpm6",
-  "modified": "2026-12-17T15:32:18Z",
+  "modified": "2026-12-20T21:30:36Z",
   "published": "2026-12-16T18:33:23Z",
   "aliases": [
     "CVE-2026-146023"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/5584a17feee004afa77ffb0df938011d7239de87"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6853d760bceae3b6ee62305dc7b4a8c4a489bb9a"
     },
     {
       "type": "WEB",

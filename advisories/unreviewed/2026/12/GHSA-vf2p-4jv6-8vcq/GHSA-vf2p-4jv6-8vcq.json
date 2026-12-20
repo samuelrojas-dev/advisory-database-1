@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vf2p-4jv6-8vcq",
+  "modified": "2026-12-20T21:32:46Z",
+  "published": "2026-12-20T21:32:46Z",
+  "aliases": [
+    "CVE-2026-156145"
+  ],
+  "details": "Snipe-IT from 6.0.0 before 8.8.1 contains an authentication bypass vulnerability because the SCIM route group in routes/scim.php omits the CheckUserIsActivated middleware. Deactivated superadmins with unrevoked personal access tokens can call /scim/v2 endpoints, read user records, and PATCH the active flag to reactivate accounts, bypassing offboarding.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:H/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/grokability/snipe-it/security/advisories/GHSA-2wmv-fvqq-6ppr"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156145"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/grokability/snipe-it/commit/990ce85271e9f225b773e4dd3e8ebddb77627995"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/snipe-it-6.0.0-before-8.8.1-authentication-bypass-via-scim-routes"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-285"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:17:10Z"
+  }
+}

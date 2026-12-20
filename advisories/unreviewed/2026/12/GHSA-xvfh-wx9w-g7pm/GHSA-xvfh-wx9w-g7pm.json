@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-xvfh-wx9w-g7pm",
+  "modified": "2026-12-20T21:32:54Z",
+  "published": "2026-12-20T21:32:53Z",
+  "aliases": [
+    "CVE-2026-156179"
+  ],
+  "details": "web-token jwt-framework and jwt-library before 4.2.10 and 4.3.x before 4.3.1 contain a denial of service vulnerability because JWELoader, HeaderCheckerManager and JWEDecrypter reprocess the shared headers of a general JSON JWE for each recipient as unseeded PHP array keys. Unauthenticated attackers can submit a token with thousands of hash-colliding header names and many recipients, forcing quadratic processing that consumes seconds of CPU per token.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/web-token/jwt-framework/security/advisories/GHSA-9wrh-rc32-f9pr"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156179"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/web-token-jwt-framework-before-4.2.10-dos-via-jwe-shared-header-hash-collisions"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-407"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:17:17Z"
+  }
+}

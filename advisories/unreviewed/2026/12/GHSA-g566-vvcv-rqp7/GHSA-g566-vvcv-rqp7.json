@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g566-vvcv-rqp7",
+  "modified": "2026-12-20T21:32:12Z",
+  "published": "2026-12-20T21:32:11Z",
+  "aliases": [
+    "CVE-2026-156013"
+  ],
+  "details": "agentes.chat self-hosted before 0.1.32 and desktop before 0.9.16 contain an authorization bypass vulnerability in the browser profile handback endpoint that skips workspace membership checks. Authenticated users of any workspace can supply another workspace's organization ID and profile ID to read profile names, machine IDs, permitted agent IDs, and control holders.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/agentes-chat/agentes-chat/security/advisories/GHSA-53j8-mw4c-gj5m"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156013"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agentes-chat/agentes-chat/commit/722338e29b48e213b5c0ec5a57b37971959abd1b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agentes-chat/agentes-chat/blob/v0.1.31/apps/server/src/routes/app/browser-profiles.ts#L166-L175"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agentes-chat/agentes-chat/blob/v0.1.31/packages/engine/src/browser/profiles.ts#L106-L111"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agentes-chat/agentes-chat/blob/v0.1.31/packages/engine/src/browser/profiles.ts#L862-L867"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/desktop-v0.9.16"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/agentes-chat/agentes-chat/releases/tag/v0.1.32"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/agentes-chat-before-0.1.32-and-desktop-before-0.9.16-authorization-bypass-via-profile-handback"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:34Z"
+  }
+}

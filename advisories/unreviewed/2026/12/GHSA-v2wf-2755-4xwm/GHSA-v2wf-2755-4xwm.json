@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v2wf-2755-4xwm",
+  "modified": "2026-12-20T21:31:38Z",
+  "published": "2026-12-20T21:31:37Z",
+  "aliases": [
+    "CVE-2026-137637"
+  ],
+  "details": "The Redux Framework WordPress plugin before 4.5.20 does not restrict how a post meta entry used by its metaboxes extension is unserialized, which could allow users with the Contributor role and above to inject arbitrary PHP objects on sites where Redux metaboxes are declared. No POP chain is present in the Redux Framework WordPress plugin before 4.5.20 itself, so impact depends on gadget classes provided by other installed software.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137637"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/6d2ad35c-d19c-4d58-8cbc-32a4ea6ac29f"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T20:54:57Z"
+  }
+}

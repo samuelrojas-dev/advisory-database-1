@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-v22q-6vjv-pg6f",
-  "modified": "2026-12-17T00:35:04Z",
+  "modified": "2026-12-20T21:31:00Z",
   "published": "2026-12-17T00:35:04Z",
   "aliases": [
     "CVE-2026-146805"
@@ -21,7 +21,15 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/templaza/tz_portfolio/pull/150"
+    },
+    {
+      "type": "WEB",
       "url": "https://mysites.guru/blog/tz-portfolio-5-0-0-sql-injection"
+    },
+    {
+      "type": "WEB",
+      "url": "https://tzportfolio.com/blog/132-tz-portfolio-2-7-5-security-fix-for-cve-2026-146801.html"
     },
     {
       "type": "WEB",

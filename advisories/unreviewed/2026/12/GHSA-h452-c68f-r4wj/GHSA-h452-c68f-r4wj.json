@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h452-c68f-r4wj",
+  "modified": "2026-12-20T21:31:29Z",
+  "published": "2026-12-20T21:31:29Z",
+  "aliases": [
+    "CVE-2026-123137"
+  ],
+  "details": "The GemBooking  WordPress plugin before 2.0.0 does not restrict which user accounts a team member can edit when its Staff & Permissions add-on is enabled, allowing staff users to change the email address of any user, including administrators, and take over their account through a password reset.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123137"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/8dc0c7e6-3344-426e-9926-35ff090fb440"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T20:36:57Z"
+  }
+}

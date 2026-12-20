@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-rcvq-5qfp-f42q",
+  "modified": "2026-12-20T21:32:25Z",
+  "published": "2026-12-20T21:32:24Z",
+  "aliases": [
+    "CVE-2026-156065"
+  ],
+  "details": "SiYuan from 3.8.9-alpha.4 before 3.9.0 contains a cross-origin information exposure vulnerability in the lock screen wallpaper endpoint that allows other origins to read custom wallpapers. Attackers can host a malicious page that reads or embeds the custom sign-in page wallpaper from a victim's SiYuan instance without authentication.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/siyuan-note/siyuan/security/advisories/GHSA-c7h4-7rxx-c2hx"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156065"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/siyuan-note/siyuan/commit/5eec3c1fc83000149b326020a47cb780784dd187"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/siyuan-3.8.9-alpha.4-before-3.9.0-cross-origin-lock-screen-wallpaper-exposure"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-200"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:16:53Z"
+  }
+}

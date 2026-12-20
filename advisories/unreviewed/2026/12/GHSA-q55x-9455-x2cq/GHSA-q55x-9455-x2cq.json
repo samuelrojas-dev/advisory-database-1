@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-q55x-9455-x2cq",
+  "modified": "2026-12-20T21:32:51Z",
+  "published": "2026-12-20T21:32:50Z",
+  "aliases": [
+    "CVE-2026-156172"
+  ],
+  "details": "Wasmtime 51.0.0 contains a dangling pointer vulnerability in component::Linker::define_unknown_imports_as_default_values, whose async import stubs drop resource handles inside Accessor::with, leaving thread-local store state pointing at a dead stack frame when an async destructor suspends. Malicious components run from another store's concurrent host function can crash the host or influence a virtual call through the stale pointer.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:H/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-52vg-7v39-w5jm"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156172"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wasmtime-51.0.0-dangling-pointer-via-define-unknown-imports-as-default-values"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-825"
+    ],
+    "severity": "LOW",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:17:16Z"
+  }
+}

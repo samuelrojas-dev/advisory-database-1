@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-h45m-9h99-h3wm",
+  "modified": "2026-12-20T21:32:46Z",
+  "published": "2026-12-20T21:32:45Z",
+  "aliases": [
+    "CVE-2026-156151"
+  ],
+  "details": "Nezha before 2.9.0 contains an observable response discrepancy vulnerability that allows authenticated RoleMember users to enumerate other tenants' resource IDs by probing PATCH and create handlers. Attackers can send sequential IDs to cron, service, notification, alert-rule, server-group, notification-group, and DDNS endpoints and compare \"permission denied\" versus \"does not exist\" errors to reveal which foreign resources exist.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/nezhahq/nezha/security/advisories/GHSA-xv92-r6x5-v8w5"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156151"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/nezha-before-2.9.0-cross-tenant-resource-id-enumeration-via-update-handlers"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-203"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:17:11Z"
+  }
+}

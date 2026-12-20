@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qj2q-838h-mf4m",
+  "modified": "2026-12-20T21:31:24Z",
+  "published": "2026-12-20T21:31:24Z",
+  "aliases": [
+    "CVE-2026-114428"
+  ],
+  "details": "The InstaWP Connect  WordPress plugin before 0.1.0.89 does not perform an authorization check before serving its bundled database manager interface and leaks the site's database credentials to unauthenticated users, making it possible under certain conditions to access the site database and fully compromise the site.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114428"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/780346b6-43c4-4ec3-9c9a-ea590bf06054"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T20:25:02Z"
+  }
+}

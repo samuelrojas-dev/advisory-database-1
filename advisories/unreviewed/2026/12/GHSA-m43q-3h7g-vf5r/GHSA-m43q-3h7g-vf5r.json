@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-m43q-3h7g-vf5r",
+  "modified": "2026-12-20T21:32:49Z",
+  "published": "2026-12-20T21:32:49Z",
+  "aliases": [
+    "CVE-2026-156164"
+  ],
+  "details": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 returns invalid GC roots from host API methods that downcast an OwnedRooted or ManuallyRooted reference to a structref or arrayref, because the returned LIFO Rooted reference shares the original rooting index. Host embedder code using these APIs can cause a host panic or, if the index is reused, GC heap corruption via a root referring to an unrelated object; Wasm guest code cannot trigger this.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-5465-gf7f-ghgp"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156164"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/wasmtime-before-51.0.1-invalid-gc-roots-via-ownedrooted-manuallyrooted-downcasts"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-416"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T21:17:14Z"
+  }
+}

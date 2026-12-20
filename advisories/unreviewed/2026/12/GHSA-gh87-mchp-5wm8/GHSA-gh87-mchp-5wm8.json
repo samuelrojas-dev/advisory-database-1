@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-gh87-mchp-5wm8",
-  "modified": "2026-12-16T18:34:15Z",
+  "modified": "2026-12-20T21:30:56Z",
   "published": "2026-12-16T18:34:14Z",
   "aliases": [
     "CVE-2026-146229"
@@ -33,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/b5f58086022e69280ba8870ac4d2093715bc4fd0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d49aabe8fc5bc95cb6306673d565222e6a07cd1a"
     }
   ],
   "database_specific": {

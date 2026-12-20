@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rqpg-mg2v-xf64",
-  "modified": "2026-12-16T18:33:51Z",
+  "modified": "2026-12-20T21:30:49Z",
   "published": "2026-12-16T18:33:51Z",
   "aliases": [
     "CVE-2026-146137"
@@ -17,6 +17,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/00065866be2038c4ea095a60cec7e470ede154c3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/30908c5b6052be0348fbb9a627b5e6279a4473b2"
     },
     {
       "type": "WEB",

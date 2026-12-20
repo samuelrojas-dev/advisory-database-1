@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g5ww-2m8q-9h4f",
+  "modified": "2026-12-20T21:31:22Z",
+  "published": "2026-12-20T21:31:21Z",
+  "aliases": [
+    "CVE-2026-111970"
+  ],
+  "details": "The Pricing Table WordPress Plugin  WordPress plugin before 4.1.4 does not sanitise and escape some of its pricing table block attributes before outputting them, which could allow users with a role as low as contributor to perform Stored Cross-Site Scripting attacks against high-privilege users such as admins.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111970"
+    },
+    {
+      "type": "WEB",
+      "url": "https://wpscan.com/vulnerability/737763d3-b08e-44eb-bcdb-2483288b03d0"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-20T20:21:10Z"
+  }
+}

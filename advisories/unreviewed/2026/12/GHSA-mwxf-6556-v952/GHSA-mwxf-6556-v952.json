@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mwxf-6556-v952",
-  "modified": "2026-12-16T18:33:21Z",
+  "modified": "2026-12-20T21:30:36Z",
   "published": "2026-12-16T18:33:20Z",
   "aliases": [
     "CVE-2026-146011"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146011"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5ca778eb6b571a0bcbbf7c112c28c678c7befb15"
     },
     {
       "type": "WEB",

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-m57r-5pg9-3j7q",
-  "modified": "2026-12-16T18:34:09Z",
+  "modified": "2026-12-20T21:30:56Z",
   "published": "2026-12-16T18:34:09Z",
   "aliases": [
     "CVE-2026-146214"
@@ -13,6 +13,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146214"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/20b4c2a8a3740b53a048b4ba5a323b81498be383"
     },
     {
       "type": "WEB",

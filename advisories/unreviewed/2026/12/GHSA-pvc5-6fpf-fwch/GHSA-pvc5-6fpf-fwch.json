@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pvc5-6fpf-fwch",
-  "modified": "2026-12-16T18:33:36Z",
+  "modified": "2026-12-20T21:30:42Z",
   "published": "2026-12-16T18:33:35Z",
   "aliases": [
     "CVE-2026-146071"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/91dd55f232cd57e5c5deb6edc58d8a779244f4dd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d0ad99f96e870c358b6a9bf88e7354cc959dc003"
     },
     {
       "type": "WEB",
