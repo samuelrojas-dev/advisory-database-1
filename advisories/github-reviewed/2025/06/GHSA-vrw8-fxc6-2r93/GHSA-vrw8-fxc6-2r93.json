@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vrw8-fxc6-2r93",
-  "modified": "2026-10-02T23:17:44Z",
+  "modified": "2026-10-02T23:17:46Z",
   "published": "2025-06-20T16:37:47Z",
   "aliases": [
     "CVE-2025-71405"
@@ -36,6 +36,25 @@
       "database_specific": {
         "last_known_affected_version_range": "<= 5.2.1"
       }
+    },
+    {
+      "package": {
+        "ecosystem": "Go",
+        "name": "github.com/go-chi/chi"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.5.1"
+            },
+            {
+              "last_affected": "1.5.5"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
