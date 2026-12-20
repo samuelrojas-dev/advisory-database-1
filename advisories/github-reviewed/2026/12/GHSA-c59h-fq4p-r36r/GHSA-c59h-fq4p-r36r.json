@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-c59h-fq4p-r36r",
-  "modified": "2026-12-15T19:43:58Z",
+  "modified": "2026-12-15T19:44:00Z",
   "published": "2026-12-15T19:43:57Z",
   "aliases": [
     "CVE-2026-56810"
@@ -59,6 +59,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/elixir-mint/mint"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/elixir-mint/mint/tree/v1.9.1"
     },
     {
       "type": "WEB",
