@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-q24m-6h38-5xj8",
-  "modified": "2023-10-24T22:48:40Z",
+  "modified": "2023-12-06T12:39:07Z",
   "published": "2023-10-19T17:10:00Z",
   "aliases": [
     "CVE-2023-45825"
@@ -25,7 +25,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "3.48.6"
+              "introduced": "3.48.5"
             },
             {
               "fixed": "3.53.3"
