@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mc8w-wjhw-45x5",
-  "modified": "2026-11-20T00:23:45Z",
+  "modified": "2026-11-20T00:23:46Z",
   "published": "2026-11-20T00:23:45Z",
   "aliases": [
     "CVE-2026-114516"
@@ -51,6 +51,10 @@
     {
       "type": "PACKAGE",
       "url": "https://github.com/ether/etherpad"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ether/etherpad/tree/v3.3.3"
     }
   ],
   "database_specific": {
