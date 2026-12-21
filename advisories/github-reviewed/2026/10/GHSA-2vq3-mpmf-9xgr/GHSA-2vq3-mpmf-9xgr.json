@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-2vq3-mpmf-9xgr",
-  "modified": "2026-10-29T20:57:50Z",
+  "modified": "2026-10-29T20:57:53Z",
   "published": "2026-10-23T15:31:39Z",
   "aliases": [
     "CVE-2026-106763"
@@ -58,7 +58,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-78"
+    ],
     "severity": "HIGH",
     "github_reviewed": true,
     "github_reviewed_at": "2026-10-29T20:57:50Z",
