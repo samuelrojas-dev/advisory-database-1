@@ -1,13 +1,18 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-wv27-wp3q-gmxg",
-  "modified": "2026-12-20T21:31:38Z",
+  "modified": "2026-12-21T09:31:56Z",
   "published": "2026-12-20T21:31:37Z",
   "aliases": [
     "CVE-2026-137775"
   ],
   "details": "The Device Detector WordPress plugin before 4.7.1 does not properly escape a parameter before using it in an SQL statement, leading to an SQL injection exploitable by high privilege users such as admin.",
-  "severity": [],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:L/I:N/A:N"
+    }
+  ],
   "affected": [],
   "references": [
     {
@@ -20,8 +25,10 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
-    "severity": null,
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "severity": "MODERATE",
     "github_reviewed": false,
     "github_reviewed_at": null,
     "nvd_published_at": "2026-12-20T20:55:07Z"
