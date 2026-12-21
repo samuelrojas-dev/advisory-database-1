@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-48vw-m3qc-wr99",
-  "modified": "2026-03-26T19:50:59Z",
+  "modified": "2026-04-22T02:12:36Z",
   "published": "2026-03-26T19:50:59Z",
   "aliases": [],
   "summary": "OpenClaw's Trusted-proxy Control UI sessions retain privileged scopes without device identity on device-less allow paths",
@@ -43,7 +43,9 @@
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-269"
+    ],
     "severity": "HIGH",
     "github_reviewed": true,
     "github_reviewed_at": "2026-03-26T19:50:59Z",
