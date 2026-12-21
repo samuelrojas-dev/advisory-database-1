@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-mx96-qg7p-g4mh",
-  "modified": "2026-11-19T15:31:26Z",
+  "modified": "2026-12-21T00:30:42Z",
   "published": "2026-11-19T15:31:26Z",
   "aliases": [
     "CVE-2026-99500"
@@ -21,6 +21,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/5c1096d6d24aa595decdb229542cf772a7a9e21e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/c11108ebe6e0f0e119aa4245343d5de5f86cd5ca"
     }
   ],
   "database_specific": {

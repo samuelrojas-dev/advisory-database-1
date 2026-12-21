@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rx9x-87v5-hrch",
-  "modified": "2026-10-30T15:34:25Z",
+  "modified": "2026-12-21T00:30:42Z",
   "published": "2026-10-28T12:31:08Z",
   "aliases": [
     "CVE-2026-99211"
@@ -33,6 +33,10 @@
     {
       "type": "WEB",
       "url": "https://git.kernel.org/stable/c/8bf659bd54e1f00e34cf5244b1d289c506fa47c0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8e3b7de6f0ec78486fe6f34a0bfaeadd2ac32bfc"
     },
     {
       "type": "WEB",
