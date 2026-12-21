@@ -1,12 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9333-r9c6-36p6",
-  "modified": "2026-11-21T00:31:26Z",
+  "modified": "2026-12-21T22:54:55Z",
   "published": "2026-11-21T00:31:26Z",
-  "aliases": [
-    "CVE-2026-134166"
-  ],
-  "details": "probe-image-size before 7.5.0 contains an unbounded memory buffering vulnerability in parseExif in lib/parse_stream/webp.js that allows remote attackers to exhaust memory via an attacker-declared EXIF chunk length. Attackers can supply a WebP stream or URL to probe(url) or probe(stream) declaring a huge EXIF length after VP8X, causing unbounded buffering and process memory exhaustion.",
+  "withdrawn": "2026-12-21T22:54:54Z",
+  "aliases": [],
+  "summary": "Duplicate Advisory: probe-image-size WebP stream parser buffers an attacker-declared EXIF chunk without limit",
+  "details": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of <insert GHSA>. This link is maintained to preserve external references.\n\n## Original Description\nprobe-image-size before 7.5.0 contains an unbounded memory buffering vulnerability in parseExif in lib/parse_stream/webp.js that allows remote attackers to exhaust memory via an attacker-declared EXIF chunk length. Attackers can supply a WebP stream or URL to probe(url) or probe(stream) declaring a huge EXIF length after VP8X, causing unbounded buffering and process memory exhaustion.",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -17,7 +17,27 @@
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "probe-image-size"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 7.5.0"
+      }
+    }
+  ],
   "references": [
     {
       "type": "WEB",
@@ -49,8 +69,8 @@
       "CWE-770"
     ],
     "severity": "MODERATE",
-    "github_reviewed": false,
-    "github_reviewed_at": null,
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-21T22:54:54Z",
     "nvd_published_at": "2026-11-20T23:16:58Z"
   }
 }
