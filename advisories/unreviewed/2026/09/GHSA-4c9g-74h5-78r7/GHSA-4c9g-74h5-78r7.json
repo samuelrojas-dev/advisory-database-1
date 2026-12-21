@@ -1,18 +1,81 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-4c9g-74h5-78r7",
-  "modified": "2026-09-30T15:31:21Z",
+  "modified": "2026-09-30T15:31:22Z",
   "published": "2026-09-30T12:35:18Z",
   "aliases": [
     "CVE-2026-88920"
   ],
+  "summary": "Apache WSS4J DOM processor authentication bypass via unsigned SAML sender-vouches assertion",
   "details": "An authentication bypass in the DOM security processor in Apache WSS4J allows unauthenticated remote attackers to forge authenticated SOAP messages via a crafted unsigned SAML sender-vouches assertion containing an attacker-controlled key.\n\nUsers are recommended to upgrade to versions 4.0.2 or 3.0.6 or 2.4.4, which fix this issue.",
   "severity": [],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.apache.wss4j:wss4j-ws-security-dom"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "2.4.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.apache.wss4j:wss4j-ws-security-dom"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "3.0.0"
+            },
+            {
+              "fixed": "3.0.6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.apache.wss4j:wss4j-ws-security-dom"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
+              "fixed": "4.0.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-88920"
+    },
+    {
+      "type": "PACKAGE",
+      "url": "https://github.com/apache/ws-wss4j"
     },
     {
       "type": "WEB",
