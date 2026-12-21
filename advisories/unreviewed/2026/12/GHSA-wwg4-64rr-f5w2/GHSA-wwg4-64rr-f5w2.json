@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wwg4-64rr-f5w2",
+  "modified": "2026-12-21T18:33:38Z",
+  "published": "2026-12-21T18:33:37Z",
+  "aliases": [
+    "CVE-2026-152294"
+  ],
+  "details": "Binding to an unrestricted IP address in the Shiny preview control service in Posit Software, PBC Quarto CLI 1.8.24 through 1.11.9 allows remote unauthenticated attackers to read files in the previewed document's folder, stop the preview and make it re-render the document, via requests to port 8000 while a Shiny document preview started from an IDE is running.\n\n\n\nNOTE: the service starts only when an IDE such as RStudio or Positron launches a Shiny document preview.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152294"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.posit.co/announcements/posts/PSA-2026-0021.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://trust.posit.co/updates"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-1327"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T16:18:32Z"
+  }
+}

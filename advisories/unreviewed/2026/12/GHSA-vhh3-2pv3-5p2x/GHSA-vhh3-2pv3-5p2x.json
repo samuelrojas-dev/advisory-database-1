@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-vhh3-2pv3-5p2x",
+  "modified": "2026-12-21T18:33:29Z",
+  "published": "2026-12-21T18:33:28Z",
+  "aliases": [
+    "CVE-2026-156571"
+  ],
+  "details": "TeamCP before commit aeb3df9 contains an authorization bypass vulnerability in handleStreamableHttp that allows authenticated members to hijack other members' MCP sessions by supplying their Mcp-Session-Id header. Attackers who know another member's active session identifier, even across organizations, can invoke MCP tools as the session owner with audit records attributed to that owner and terminate the session.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:L/UI:N/VC:H/VI:H/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156571"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ksaitor/teamcp/issues/28"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ksaitor/teamcp/commit/aeb3df95f7b321209308532b1505ebcc634a2637"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/ksaitor/teamcp/blob/fb31653049e8653eca3e77d5152a7d10c177e710/src/server/index.ts#L140-L152"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/teamcp-before-commit-aeb3df9-authorization-bypass-via-mcp-session-id-header"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-639"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-21T15:38:38Z"
+  }
+}
