@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-rrcp-j7c2-rfv7",
-  "modified": "2026-12-21T21:33:39Z",
+  "modified": "2026-12-21T21:33:45Z",
   "published": "2026-12-21T21:33:38Z",
   "aliases": [
     "CVE-2026-133441"
   ],
+  "summary": "Regular expression Denial of Service (ReDoS) vulnerability via resource URL string matching",
   "details": "A Regular expression Denial of Service (ReDoS) vulnerability has been identified in AngularJS, which allows attackers to make an application unresponsive for a long time, by getting it to match a specially-crafted URL against a resource URL string matcher with multiple '*' wildcards.\n\n\n\nThe '$sceDelegateProvider#trustedResourceUrlList()' and '$sceDelegateProvider#bannedResourceUrlList()' methods allow defining string matchers for resource URLs (such as those used to load templates, scripts or '<iframe>' documents), which can contain the '*' and '**' wildcards and are converted to regular expressions internally. However, due to a bug, the regular expression generated for string matchers with multiple '*' wildcards (e.g. 'https://example.com/scripts/*-v*.js') has a super-linear runtime, so matching an attacker-controlled URL against such a matcher can block the application for a long time.\n\n\n\nThis issue affects AngularJS versions 1.5.10 to 1.5.11 and 1.6.0-rc.2 and greater.\n\n\n\nNote:\n\n\n\nThe AngularJS project was already End-of-Life when this CVE was published and will not receive any updates to address this issue. For more information see the End-of-Life announcement (https://docs.angularjs.org/misc/version-support-status).",
   "severity": [
     {
@@ -13,7 +14,27 @@
       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:N/A:L"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "angular"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "1.8.3"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
