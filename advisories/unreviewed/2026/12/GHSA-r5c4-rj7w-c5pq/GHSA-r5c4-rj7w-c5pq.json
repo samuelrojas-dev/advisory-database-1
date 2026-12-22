@@ -1,11 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-r5c4-rj7w-c5pq",
-  "modified": "2026-12-15T21:32:34Z",
+  "modified": "2026-12-15T21:32:41Z",
   "published": "2026-12-15T21:32:34Z",
   "aliases": [
     "CVE-2026-152760"
   ],
+  "summary": "JGroups X509Token authentication vulnerable to token replay and shared-Cipher race condition",
   "details": "A flaw was found in org.jgroups:jgroups. The X509Token authentication protocol uses a shared Cipher instance without synchronization, which can produce incorrect decryption results when multiple members join concurrently. Join tokens are not bound to a nonce, timestamp, or sender address, so a captured AUTH message can be replayed to impersonate a cluster member, and decrypted secrets are compared case-insensitively while RSA (PKCS#1 v1.5) is used by default. Exploitation requires AUTH to be explicitly configured with X509Token without transport-layer encryption.",
   "severity": [
     {
@@ -13,11 +14,35 @@
       "score": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "Maven",
+        "name": "org.jgroups:jgroups"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "5.5.8.Final"
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152760"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/belaban/JGroups/commit/5fc4c6686c83af10253147bd338e05fb15857b9f"
     },
     {
       "type": "WEB",
@@ -28,8 +53,12 @@
       "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2599659"
     },
     {
+      "type": "PACKAGE",
+      "url": "https://github.com/belaban/JGroups"
+    },
+    {
       "type": "WEB",
-      "url": "https://github.com/belaban/JGroups/tree/jgroups-5.5.8.Final"
+      "url": "https://redhat.atlassian.net/browse/JGRP-3062"
     }
   ],
   "database_specific": {
