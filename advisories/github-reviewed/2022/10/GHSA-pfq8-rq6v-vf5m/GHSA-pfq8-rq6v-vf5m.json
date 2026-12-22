@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-pfq8-rq6v-vf5m",
-  "modified": "2025-06-11T17:34:37Z",
+  "modified": "2025-06-11T17:34:38Z",
   "published": "2022-10-31T19:00:36Z",
   "aliases": [
     "CVE-2022-37620"
@@ -9,10 +9,6 @@
   "summary": "kangax html-minifier REDoS vulnerability",
   "details": "A Regular Expression Denial of Service (ReDoS) flaw was found in kangax html-minifier 4.0.0 because of the reCustomIgnore regular expression.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N"
@@ -32,7 +28,48 @@
               "introduced": "0"
             },
             {
-              "last_affected": "4.0.0"
+              "fixed": "5.0.0"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "<= 4.0.0"
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "html-minifier-next"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.1.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "html-minifier-terser"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "7.2.0"
             }
           ]
         }
@@ -47,6 +84,14 @@
     {
       "type": "WEB",
       "url": "https://github.com/kangax/html-minifier/issues/1135"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/terser/html-minifier-terser/issues/182"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/j9t/html-minifier/commit/147599321dc08d054095afed3ed7a5e1df5647d1"
     },
     {
       "type": "PACKAGE",
