@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-3px7-c4j3-576r",
-  "modified": "2025-06-05T01:04:00Z",
+  "modified": "2025-06-05T01:04:02Z",
   "published": "2025-06-02T12:30:33Z",
   "aliases": [
     "CVE-2025-3260"
@@ -25,10 +25,10 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "0.0.0-20250114093457-36d6fad421fb"
+              "introduced": "1.9.2-0.20250114093457-36d6fad421fb"
             },
             {
-              "fixed": "0.0.0-20250521183405-c7a690348df7"
+              "fixed": "1.9.2-0.20250521183405-c7a690348df7"
             }
           ]
         }
