@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vg9h-jx4v-cwx2",
-  "modified": "2026-01-29T15:32:33Z",
+  "modified": "2026-12-22T16:18:07Z",
   "published": "2026-01-29T15:32:33Z",
   "aliases": [],
   "summary": "Unfurl's debug mode cannot be disabled due to string config parsing (Werkzeug debugger exposure)",
@@ -26,7 +26,7 @@
               "introduced": "0"
             },
             {
-              "last_affected": "20250810"
+              "fixed": "20260405"
             }
           ]
         }
@@ -41,6 +41,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/obsidianforensics/unfurl/commit/4c0a07ab1e9af3a1ddf0e7f47153ec9ba77946dd"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/RyanDFIR/unfurl/releases/tag/v2026.04"
     },
     {
       "type": "PACKAGE",
