@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jwrc-gm9j-263p",
-  "modified": "2026-10-15T20:22:13Z",
+  "modified": "2026-10-15T20:22:14Z",
   "published": "2026-10-15T20:22:13Z",
   "aliases": [
     "CVE-2026-102832"
@@ -72,14 +72,11 @@
               "introduced": "7.5.6"
             },
             {
-              "fixed": "7.6.3"
+              "fixed": "7.5.8"
             }
           ]
         }
-      ],
-      "database_specific": {
-        "last_known_affected_version_range": "<= 7.6.2"
-      }
+      ]
     },
     {
       "package": {
@@ -102,6 +99,25 @@
       "database_specific": {
         "last_known_affected_version_range": "<= 0.8.3"
       }
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "notebook"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "7.6.0"
+            },
+            {
+              "fixed": "7.6.3"
+            }
+          ]
+        }
+      ]
     }
   ],
   "references": [
@@ -124,6 +140,10 @@
     {
       "type": "WEB",
       "url": "https://github.com/jupyterlab/jupyterlab/commit/f7e5f9803fdf2aaaa0e9bfb9cc73386a8cc5f0b2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/jupyter/notebook/releases/tag/v7.5.8"
     },
     {
       "type": "PACKAGE",
