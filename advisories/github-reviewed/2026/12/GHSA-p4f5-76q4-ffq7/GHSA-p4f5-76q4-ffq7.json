@@ -1,12 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-p4f5-76q4-ffq7",
-  "modified": "2026-12-16T17:26:39Z",
+  "modified": "2026-12-16T17:26:42Z",
   "published": "2026-12-16T17:26:37Z",
   "aliases": [
     "CVE-2026-140097"
   ],
-  "summary": "Vite: Network-exposed development server permits remote code execution",
+  "summary": "Improper Encoding or Escaping of Output and Improper Neutralization of Directives in Dynamically Evaluated Code in vite",
   "details": "### Summary\n\nBy sending an HTTP request to the dev server, a arbitrary code execution was possible.\n\n### Impact\n\nOnly apps that match the following condition are affected:\n\n- explicitly exposes the Vite dev server to the network (using `--host` or [`server.host` config option](https://vitejs.dev/config/server-options.html#server-host))\n\n### Details\n\nVite's resolver plugin has `__vite-browser-external:<suffix>` virtual module and `__vite-optional-peer-dep:<suffix>` virtual module. These modules embedded the module ID, which is derived from the URL, without escaping. The `<suffix>` can be any value, so any code was able to be injected in those modules.\n\nSince Vite trusts the module code, there was two problems with this injection.\n\nFirst, the modules referenced by a module are allowed for the `server.fs` check. For example, if the attacker injects `import '/path/to/some-secret-file.txt'`, `/path/to/some-secret-file.txt` can be fetched.\n\nSecond, Vite uses `eval` to extract the value in the module code for `new Worker` and `import.meta.glob`. By using that functionality, the attacker can make Vite evaluate the injected code on the server. Vite prevents some module / global variables like `exports`, `require` to avoid bugs, but because this is not a security boundary, there's a bypass like `globalThis.process.getBuiltinModule`.\n\n### PoC\n\n```sh\nprintf 'CANARY-SECRET-not-valid-js\\n' > /tmp/decoy-secret.txt   # outside the project\nvite\n```\n`/tmp/decoy-secret.txt` stands in for any sensitive file outside the allow list.\n\n1. Check that the target is correctly blocked. `GET /@fs/tmp/decoy-secret.txt` returns 403 Restricted (\"outside of Vite serving allow list\").\n2. Perform the injection. Send a request carrying the crafted id (it is shown decoded. \\n are real newlines in the sent URL, percent-encoded on the wire):\n   ```\n   GET /@id/__vite-browser-external:`);}});\n   import '/@fs/tmp/decoy-secret.txt';\n   var z=new Proxy({}, {get(_, key) {throw new Error(`?import\n   ```\n   This pulls `/tmp/decoy-secret.txt` into the module graph.\n3. Extract the file. `GET /@fs/tmp/decoy-secret.txt` returns the content in the body (`CANARY-SECRET-not-valid-js`).\n\n### Notes on the fixes\n\nThe vulnerable code in v8 lives in the Rolldown binary. The code is only meant to be used by Vite and thus the report is not linked to Rolldown. Vite 8.3.7 and Vite 8.2.5 relies on the fix in Rolldown 1.2.17. Vite 8.1.7 relies on the fix in Rolldown 1.1.7.",
   "severity": [
     {
@@ -210,7 +210,8 @@
   ],
   "database_specific": {
     "cwe_ids": [
-      "CWE-116"
+      "CWE-116",
+      "CWE-95"
     ],
     "severity": "CRITICAL",
     "github_reviewed": true,
