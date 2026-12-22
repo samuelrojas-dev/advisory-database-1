@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-8g3h-c45c-7pg3",
-  "modified": "2026-12-21T22:56:08Z",
+  "modified": "2026-12-21T22:56:58Z",
   "published": "2026-12-21T22:56:07Z",
   "aliases": [
     "CVE-2026-145573"
@@ -18,7 +18,7 @@
     {
       "package": {
         "ecosystem": "PyPI",
-        "name": "ultrajson"
+        "name": "ujson"
       },
       "ranges": [
         {
