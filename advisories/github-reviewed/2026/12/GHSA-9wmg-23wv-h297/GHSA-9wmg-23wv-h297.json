@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-9wmg-23wv-h297",
-  "modified": "2026-12-01T17:56:57Z",
+  "modified": "2026-12-01T17:57:00Z",
   "published": "2026-12-01T17:56:57Z",
   "aliases": [
     "CVE-2026-140010"
@@ -51,6 +51,25 @@
             },
             {
               "fixed": "5.0.1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "html-minifier-terser"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "last_affected": "7.2.0"
             }
           ]
         }
