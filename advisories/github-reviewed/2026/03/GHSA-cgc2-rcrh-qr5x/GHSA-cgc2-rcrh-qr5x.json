@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-cgc2-rcrh-qr5x",
-  "modified": "2026-03-05T15:28:15Z",
+  "modified": "2026-03-05T15:28:16Z",
   "published": "2026-03-03T20:01:21Z",
   "aliases": [
     "CVE-2026-29053"
@@ -46,6 +46,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-29053"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TryGhost/Ghost/commit/cf31ddfbecc600448578765e1d4f4ae8f1442ade"
     },
     {
       "type": "PACKAGE",
