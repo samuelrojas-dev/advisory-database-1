@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hm8f-75xx-w2vr",
-  "modified": "2026-01-29T03:24:33Z",
+  "modified": "2026-01-29T03:24:34Z",
   "published": "2026-01-26T21:34:50Z",
   "aliases": [
     "CVE-2026-24408"
@@ -28,6 +28,25 @@
               "introduced": "0"
             },
             {
+              "fixed": "3.6.7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "sigstore"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "4.0.0"
+            },
+            {
               "fixed": "4.2.0"
             }
           ]
@@ -46,11 +65,19 @@
     },
     {
       "type": "WEB",
+      "url": "https://github.com/sigstore/sigstore-python/commit/2cb4a174e6f4b270e313aa60704a48223e61c912"
+    },
+    {
+      "type": "WEB",
       "url": "https://github.com/sigstore/sigstore-python/commit/5e77497fe8f0b202bdd118949074ec2f20da69aa"
     },
     {
       "type": "PACKAGE",
       "url": "https://github.com/sigstore/sigstore-python"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/sigstore/sigstore-python/releases/tag/v3.6.7"
     },
     {
       "type": "WEB",
