@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-vq4r-87j8-rmwr",
-  "modified": "2026-12-21T18:33:54Z",
+  "modified": "2026-12-22T09:31:32Z",
   "published": "2026-12-21T18:33:53Z",
   "aliases": [
     "CVE-2026-156280"
@@ -26,6 +26,10 @@
     {
       "type": "WEB",
       "url": "https://drive.proton.me/urls/G5XB3QJ11W#YUjgvJh3pGs9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/Ard33/CVE-2026-156280"
     },
     {
       "type": "WEB",
