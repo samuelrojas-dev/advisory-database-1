@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-788w-68h3-cvxp",
-  "modified": "2026-10-07T20:43:08Z",
+  "modified": "2026-10-07T20:43:10Z",
   "published": "2026-10-07T20:43:08Z",
   "aliases": [
     "CVE-2026-105642"
@@ -43,6 +43,10 @@
     {
       "type": "ADVISORY",
       "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105642"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/TryGhost/Ghost/commit/1be06f4e95a5eb159d14abda7660e689af13cff1"
     },
     {
       "type": "PACKAGE",
