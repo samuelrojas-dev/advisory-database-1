@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-qhg3-9cvg-8xmx",
-  "modified": "2026-12-22T15:32:38Z",
+  "modified": "2026-12-22T21:32:13Z",
   "published": "2026-12-22T15:32:38Z",
   "aliases": [
     "CVE-2026-147182"
@@ -22,10 +22,16 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/1djqjz654p7ytvwdoph7wdmfghrxv4v1"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/22/26"
     }
   ],
   "database_specific": {
-    "cwe_ids": [],
+    "cwe_ids": [
+      "CWE-494"
+    ],
     "severity": "LOW",
     "github_reviewed": false,
     "github_reviewed_at": null,

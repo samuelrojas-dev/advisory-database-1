@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-hrgf-mxp6-w2wg",
-  "modified": "2026-12-22T15:32:39Z",
+  "modified": "2026-12-22T21:32:15Z",
   "published": "2026-12-22T15:32:39Z",
   "aliases": [
     "CVE-2026-147195"
@@ -22,6 +22,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/nf18nrf4bgfh774j12bwkdhnqmtm1zxz"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/22/28"
     }
   ],
   "database_specific": {
