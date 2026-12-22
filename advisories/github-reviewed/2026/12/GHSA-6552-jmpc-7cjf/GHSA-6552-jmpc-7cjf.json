@@ -1,12 +1,12 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6552-jmpc-7cjf",
-  "modified": "2026-12-11T21:32:53Z",
+  "modified": "2026-12-22T19:48:20Z",
   "published": "2026-12-11T21:32:52Z",
-  "aliases": [
-    "CVE-2026-150361"
-  ],
-  "details": "zeep from 0.26.0 before 5.0.0 contains an XML signature wrapping vulnerability in _verify_envelope_with_key that fails to require the deserialized soap:Body be signed or wsu:Id values be unique. Attackers holding a genuinely signed message can move the signed Body into a header and insert a forged unsigned Body that the application processes as authentic.",
+  "withdrawn": "2026-12-22T19:48:20Z",
+  "aliases": [],
+  "summary": "Duplicate Advisory: XML Signature Wrapping in WS-Security signature verification",
+  "details": "## Duplicate Advisory\n\nThis advisory has been withdrawn because it is a duplicate of GHSA-26xg-pprf-xrpv. This link is maintained to preserve external references.\n\n## Original Description\nzeep from 0.26.0 before 5.0.0 contains an XML signature wrapping vulnerability in _verify_envelope_with_key that fails to require the deserialized soap:Body be signed or wsu:Id values be unique. Attackers holding a genuinely signed message can move the signed Body into a header and insert a forged unsigned Body that the application processes as authentic.",
   "severity": [
     {
       "type": "CVSS_V3",
@@ -17,7 +17,27 @@
       "score": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
     }
   ],
-  "affected": [],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "zeep"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0.26.0"
+            }
+          ]
+        }
+      ],
+      "database_specific": {
+        "last_known_affected_version_range": "< 5.0.0"
+      }
+    }
+  ],
   "references": [
     {
       "type": "WEB",
@@ -49,8 +69,8 @@
       "CWE-347"
     ],
     "severity": "HIGH",
-    "github_reviewed": false,
-    "github_reviewed_at": null,
+    "github_reviewed": true,
+    "github_reviewed_at": "2026-12-22T19:48:20Z",
     "nvd_published_at": "2026-12-11T21:20:41Z"
   }
 }
