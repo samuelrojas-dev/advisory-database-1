@@ -37,7 +37,7 @@
     {
       "package": {
         "ecosystem": "Go",
-        "name": "github.com/zitadel/zitadel/v2"
+        "name": "github.com/zitadel/zitadel"
       },
       "ranges": [
         {
