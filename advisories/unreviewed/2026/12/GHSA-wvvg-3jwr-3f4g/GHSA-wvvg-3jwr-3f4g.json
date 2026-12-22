@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-wvvg-3jwr-3f4g",
+  "modified": "2026-12-22T15:34:01Z",
+  "published": "2026-12-22T15:34:00Z",
+  "aliases": [
+    "CVE-2026-157356"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nUSB: serial: f81232: drain work on failed open\n\nThe interrupt URB is submitted before usb_serial_generic_open() starts\nthe bulk read URBs. A modem-status notification can therefore queue\ninterrupt_work before a bulk read submission fails. A bulk read that\ncompletes before a later submission fails can also queue lsr_work.\n\nThe error path kills the interrupt URB but does not drain either work\nitem. The tty port is not initialized after a failed open, so the close\ncallback, which normally flushes this work, is not called. If the device\nis then disconnected, the work can outlive the port private data it uses.\n\nFlush both work items after killing the interrupt URB. The generic open\nerror path has already killed any submitted bulk read URBs, so neither\nsource can queue more work at this point.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157356"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0928a598b3e03ab0f1c57bc053bb690b1b3f3b6c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7823848c856c71200a03016348a4235e0909277d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9f9e53446e61305b89931f186d4444d3a04871e3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/abe02324db140da1ac44ab421a65a8d7f923a4e4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/d091d9a05f78af9332785f1767467a0a88d24233"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/dc2cc6dbd6cc687c0977dc604cacc1975fddcecb"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:34Z"
+  }
+}

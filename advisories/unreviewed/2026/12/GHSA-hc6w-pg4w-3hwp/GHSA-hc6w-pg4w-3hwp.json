@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-hc6w-pg4w-3hwp",
+  "modified": "2026-12-22T15:32:58Z",
+  "published": "2026-12-22T15:32:58Z",
+  "aliases": [
+    "CVE-2026-146292"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\npmdomain: core: clear states after freeing them\n\ngenpd_free_data() frees the genpd power states through the ->free_states()\ncallback, but leaves genpd->states and genpd->state_count pointing at the\nfreed memory.\n\nProviders that allocate the states themselves hand them over to genpd by\nsetting ->free_states().  When they fail after genpd has taken over, they\nstill run their own free helper, as psci_pd_init() and the RISC-V SBI idle\ndriver do:\n\n    remove_pd:\n            pm_genpd_remove(pd);  /* frees states via ->free_states() */\n    ...\n            dt_idle_pd_free(pd);  /* frees them again */\n\nThe second call dereferences the freed states array and frees it again,\ncausing a use-after-free and a double free.\n\nClear genpd->states and genpd->state_count once the states have been\nfreed, so that a later free helper becomes a no-op.\n\nThis issue was found by manual code inspection.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146292"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2d0540761878365e599d43178118bd9a7b1773b3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6f290fa558fb6aef0a4ee1ef52889f69065bff94"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/831f98ccaebdb71649519eea75094f16a633fc89"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b3ac665e3bef392ee49e18a8e197baba8b08abac"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:19:35Z"
+  }
+}

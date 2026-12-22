@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fc3p-xw4x-mj3q",
+  "modified": "2026-12-22T15:33:33Z",
+  "published": "2026-12-22T15:33:32Z",
+  "aliases": [
+    "CVE-2026-156737"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: gadget: f_fs: Fix mmgrab()/mmdrop() balance.\n\nThis fixes commit 5eb5c72c72fe (\"USB: gadget: ffs: fix mm lifetime\nhandling\").  The problem is that the previous patch calls mmgrab() for\nreads and writes, but it only calls mmdrop() for reads.  So with each\ncompleted async IO write (via an USB IN endpoint) the number of mm_count\nincreases.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156737"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/101813b8015a53f0e7d118f4e201ec368e7902fa"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5f5fcca13a09fc5bdbc55ba47d2a1cb42009b1b4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/64c3db75cbf9b0c3dd6071482384956f948f713d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/8424c5ec52542eaa92a9eb325af1a21a73b238b0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/862b7357aff94f925561f666c58eb27d8b355137"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/984bb1b6e79324db91e70dd5ec271fd7ddf54a68"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:06Z"
+  }
+}

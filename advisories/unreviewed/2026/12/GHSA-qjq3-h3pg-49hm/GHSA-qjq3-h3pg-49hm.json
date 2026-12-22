@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qjq3-h3pg-49hm",
+  "modified": "2026-12-22T15:35:11Z",
+  "published": "2026-12-22T15:35:10Z",
+  "aliases": [
+    "CVE-2026-157645"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/verisilicon: check old state CRTC in plane atomic_disable\n\nAs atomic_update hooks of both planes would utilize atomic_disable\nfunctions to disable the plane when it's set to invisible (even when\ntechnically enabled), the atomic_disable functions need to check whether\nthe plane is really enabled before.\n\nAdd such a check to prevent NULL dereference.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157645"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/03a8934a55775cf50cfd1b8cf95357262c8d986a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e75c12ea2f5cdcd079aaedf800a419105aaf8cd3"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:21:10Z"
+  }
+}

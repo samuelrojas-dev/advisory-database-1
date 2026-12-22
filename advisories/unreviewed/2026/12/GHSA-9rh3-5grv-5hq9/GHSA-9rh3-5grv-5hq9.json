@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9rh3-5grv-5hq9",
+  "modified": "2026-12-22T15:32:42Z",
+  "published": "2026-12-22T15:32:41Z",
+  "aliases": [
+    "CVE-2026-156257"
+  ],
+  "details": "A vulnerability has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. Affected by this issue is some unknown functionality of the file delete_menu.php of the component Administrative Delete Handler. The manipulation leads to sql injection. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:L"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:P/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rishirajsinghjhelumi/Restaurant-Management-Ordering-System/issues/5"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/rishirajsinghjhelumi/Restaurant-Management-Ordering-System"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/cve/CVE-2026-156257"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/submit/1142093"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462024"
+    },
+    {
+      "type": "WEB",
+      "url": "https://vuldb.com/vuln/462024/cti"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-74"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T13:19:19Z"
+  }
+}

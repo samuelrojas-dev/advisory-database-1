@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-v66h-7jgm-363x",
+  "modified": "2026-12-22T15:35:03Z",
+  "published": "2026-12-22T15:35:02Z",
+  "aliases": [
+    "CVE-2026-157606"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/mthca: Fix off-by-one in mthca_map_user_db()\n\ndb_tab->page[] has uarc_size / MTHCA_ICM_PAGE_SIZE elements, so valid\ndoorbell indices are in the range [0, uarc_size / 8 - 1]. Allowing\nindex == uarc_size / 8 results in an out-of-bounds access at\ndb_tab->page[npages]. Use '>=' instead of '>' in the bounds check.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157606"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0246639e79a4132b68cb41ba28e41333d7c742d0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5375141615117731f68bbd7f783a8201be35387e"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/58bd15512a31075d4e806ccf53a570c082c543a4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/72f5697a1eda8b3462d10704492b140dbbc62b80"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/e1912dbdcfd52d571e0f1f6af2fd75bbef2950f2"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/ef94e7ed32e87590bdde717b2f6fe99a3d372bfc"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:21:05Z"
+  }
+}

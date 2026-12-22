@@ -1,0 +1,52 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-x2w6-9mc5-4v34",
+  "modified": "2026-12-22T15:33:50Z",
+  "published": "2026-12-22T15:33:49Z",
+  "aliases": [
+    "CVE-2026-157309"
+  ],
+  "details": "Axigen Mail Server before 10.6.43 and 10.7.x before 10.7.6 contains an integer overflow vulnerability in WebMail page template processing that allows authenticated users to crash the server. Attackers can send WebMail requests with crafted numeric values that overflow unchecked template arithmetic, terminating the server process and interrupting service for all users.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157309"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.axigen.com/kb/show/427"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.axigen.com/updates/axigen-10.6.43"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.axigen.com/updates/axigen-10.7.6"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/axigen-mail-server-before-10.6.43-and-10.7.6-dos-via-webmail-template-integer-overflow"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-190"
+    ],
+    "severity": "HIGH",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:24Z"
+  }
+}

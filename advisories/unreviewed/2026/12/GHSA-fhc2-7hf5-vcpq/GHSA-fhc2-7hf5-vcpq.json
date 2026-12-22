@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-fhc2-7hf5-vcpq",
+  "modified": "2026-12-22T15:35:02Z",
+  "published": "2026-12-22T15:35:01Z",
+  "aliases": [
+    "CVE-2026-157602"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nRDMA/bnxt_re: Remove shared page mmap entry on alloc_ucontext failure\n\nThe uverbs core does not call dealloc_ucontext() when alloc_ucontext()\nfails. If bnxt_re_alloc_ucontext() fails after inserting the shared page\nmmap entry, the entry is leaked. Remove it in the failure path.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157602"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/38fe64e36712ae227529e100a73f758aeec44b29"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/549a511a9d500f044eafce13a1e52c52dd9cf5e0"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6783d265001bcaf63baba1876715eac884c65b25"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6be33e5725ee7f0db72577104daaeb569f5938bb"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/70180aa52af7f90bfedbca76089772502a4e100a"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:21:04Z"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-qp6v-phf9-pqf8",
+  "modified": "2026-12-22T15:35:24Z",
+  "published": "2026-12-22T15:35:24Z",
+  "aliases": [
+    "CVE-2026-67458"
+  ],
+  "details": "NVIDIA Dynamo for all platforms contains a vulnerability where an attacker could cause active debug code to be exposed. A successful exploit of this vulnerability might lead to denial of service and information disclosure.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-67458"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/NVIDIA/product-security/tree/main/2026/5916"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.cve.org/CVERecord?id=CVE-2026-67458"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-489"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:21:17Z"
+  }
+}

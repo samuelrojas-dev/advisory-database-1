@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-mcrj-jxp3-v85r",
+  "modified": "2026-12-22T15:33:34Z",
+  "published": "2026-12-22T15:33:34Z",
+  "aliases": [
+    "CVE-2026-156750"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nusb: gadget: configfs: zero-terminate Unicode property data\n\nUnicode extended properties account for a trailing UTF-16 NUL in\ndata_len.  The show and descriptor paths consequently consume one more\nsource byte than ext_prop_data_store() allocates, exposing the byte\nimmediately after the allocation.\n\nAllocate an additional zeroed byte for the source string.  This preserves\nthe descriptor length, supplies the terminator expected by both consumers,\nand prevents the one-byte out-of-bounds read.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156750"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1815df1f74245a93d5be01473b40abd7d90a6f1d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/65125cc513d36790a9d4e3b0e012f82ee1171a91"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/6b2a63235e177817707455d850754071e770df37"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/7a7d9a926501ff2c7a11d5cbd86d20b305b71bea"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/cd3852b88e3b5260ba1edc71239c3d53c5bd0e7d"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/fd02570cfedf482d55b3ad6f90c1ef0e31f50202"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:08Z"
+  }
+}

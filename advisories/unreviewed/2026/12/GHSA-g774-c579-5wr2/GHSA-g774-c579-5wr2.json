@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-g774-c579-5wr2",
+  "modified": "2026-12-22T15:34:49Z",
+  "published": "2026-12-22T15:34:48Z",
+  "aliases": [
+    "CVE-2026-157550"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\ndrm/vmwgfx: Fix NULL vs error pointer bug in vmw_prime_import_sg_table()\n\nThe vmw_prime_import_sg_table() function is expected to return error\npointers on error and not NULL.  Otherwise it leads to a NULL dereference\nin the caller drm_gem_prime_import_dev().\n\nPropagate the error code from vmw_bo_create().",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157550"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0ad32b30ddf60f1e3407f1da9e288fe5ecf9a1ba"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/0dabec1feca278a2ccd0c5205e3000901fe06578"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/1914e9ac680d04613d25e545a2733d2e4d870fe3"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3d305903116d27055a7ce161ef737b24cf551f64"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b641c139dcb6dcd7d9dff45149b2d03656ef1380"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:57Z"
+  }
+}

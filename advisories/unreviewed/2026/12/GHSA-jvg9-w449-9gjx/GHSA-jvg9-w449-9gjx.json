@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-jvg9-w449-9gjx",
+  "modified": "2026-12-22T15:33:19Z",
+  "published": "2026-12-22T15:33:18Z",
+  "aliases": [
+    "CVE-2026-146378"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\nslimbus: qcom-ngd-ctrl: Fix potential DMA buffer leaks on teardown\n\nDMA teardown terminates transfers and releases the channels but leaves\nthe coherent message buffers allocated. A subsequent initialization\noverwrites their addresses, and removal loses them permanently.\n\nFree the buffers after terminating DMA. Clear channels released during\ninitialization failure so teardown cannot free the same resources again.\n\nThis issue was found by our static analysis tool under development.",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146378"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/177918ccb90a468fd9b0890b507990278851a03c"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/2992233130e1d5b31b1ff600a899cd78b18c649b"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/3b2d40fb6eec5edbc6dd944566d4673ffaafeae4"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/4bbc5ea7c6f2141c14546b1399adc5372731d0b9"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/b76d8158722bdcf60854956368102db27a7cdf2f"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/eff2a56493d08ccdeebc33d6f8322f66aa2e8ad8"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:19:46Z"
+  }
+}

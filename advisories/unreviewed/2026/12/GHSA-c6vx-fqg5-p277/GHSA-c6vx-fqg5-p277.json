@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-c6vx-fqg5-p277",
+  "modified": "2026-12-22T15:33:44Z",
+  "published": "2026-12-22T15:33:43Z",
+  "aliases": [
+    "CVE-2026-157281"
+  ],
+  "details": "mcp-memory-service 8.5.7 before 12.1.1 contains a stored cross-site scripting vulnerability in the web dashboard app.js that inserts memory tags and types without encoding. Attackers with write access to the memory store can save memories with HTML-laden tags that execute script in Tag Management or Analytics views, exposing API keys or OAuth tokens in localStorage.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://github.com/doobidoo/mcp-memory-service/security/advisories/GHSA-6q59-m6vq-x65x"
+    },
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157281"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/doobidoo/mcp-memory-service/commit/c5796d8907ceeb1040e5506ec96e43c211069908"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/doobidoo/mcp-memory-service/blob/v12.1.0/src/mcp_memory_service/web/static/app.js#L4951"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/doobidoo/mcp-memory-service/blob/v12.1.0/src/mcp_memory_service/web/static/app.js#L5288"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/doobidoo/mcp-memory-service/blob/v12.1.0/src/mcp_memory_service/web/static/app.js#L5400-L5405"
+    },
+    {
+      "type": "WEB",
+      "url": "https://github.com/doobidoo/mcp-memory-service/releases/tag/v12.1.1"
+    },
+    {
+      "type": "WEB",
+      "url": "https://www.vulncheck.com/advisories/mcp-memory-service-8.5.7-before-12.1.1-stored-xss-via-dashboard-memory-tags"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "severity": "CRITICAL",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:19Z"
+  }
+}

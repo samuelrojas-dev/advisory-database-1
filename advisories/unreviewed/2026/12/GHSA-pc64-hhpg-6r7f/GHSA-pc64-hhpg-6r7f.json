@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-pc64-hhpg-6r7f",
+  "modified": "2026-12-22T15:35:31Z",
+  "published": "2026-12-22T15:35:30Z",
+  "aliases": [
+    "CVE-2026-152290"
+  ],
+  "details": "Missing authentication for critical function in the session proxy for launcher sessions in Posit Software, PBC Posit Workbench before 2026.12 allows remote unauthenticated attackers to send requests to web applications that a user runs on a loopback address inside their RStudio Pro session, via requests sent directly to the session proxy port.\n\n\n\nNOTE: the session proxy listens on all network interfaces, so exposure depends on network reach to the session host or pod. The fix takes effect only when both Workbench and the session images are updated and sessions are relaunched.",
+  "severity": [
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:L/VI:L/VA:N/SC:H/SI:H/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:Y/R:X/V:X/RE:X/U:X"
+    }
+  ],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152290"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.posit.co/announcements/posts/PSA-2026-0017.html"
+    },
+    {
+      "type": "WEB",
+      "url": "https://docs.posit.co/ide/news"
+    },
+    {
+      "type": "WEB",
+      "url": "https://trust.posit.co/updates"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "severity": "MODERATE",
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T15:18:28Z"
+  }
+}

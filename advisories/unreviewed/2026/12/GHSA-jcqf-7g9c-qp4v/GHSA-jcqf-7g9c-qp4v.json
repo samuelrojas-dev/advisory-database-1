@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-jcqf-7g9c-qp4v",
-  "modified": "2026-12-22T12:30:43Z",
+  "modified": "2026-12-22T15:32:27Z",
   "published": "2026-12-22T12:30:43Z",
   "aliases": [
     "CVE-2026-107235"
@@ -25,6 +25,10 @@
     {
       "type": "WEB",
       "url": "https://lists.apache.org/thread/2fc2t6ondcs3c25y3vh496xwvzqxmcrx"
+    },
+    {
+      "type": "WEB",
+      "url": "http://www.openwall.com/lists/oss-security/2026/12/22/4"
     }
   ],
   "database_specific": {

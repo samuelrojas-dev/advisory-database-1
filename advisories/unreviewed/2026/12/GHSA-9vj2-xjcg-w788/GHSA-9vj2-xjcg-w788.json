@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.4.0",
+  "id": "GHSA-9vj2-xjcg-w788",
+  "modified": "2026-12-22T15:34:48Z",
+  "published": "2026-12-22T15:34:48Z",
+  "aliases": [
+    "CVE-2026-157542"
+  ],
+  "details": "In the Linux kernel, the following vulnerability has been resolved:\n\naccel/rocket: Keep scheduler allocation in rocket_file_priv\n\nKeep the scheduler allocation in rocket_file_priv\nand free it unconditionally in rocket_job_close().\n\nThis is to prevent a memory leak.\n\n[tomeu: Added Fixes, fixed prefix, rebased and extended commit message]",
+  "severity": [],
+  "affected": [],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-157542"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/566c5d43487f2296913580156eaa09942cecbe5a"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/5e6908c16bfc27b6d349b52855ec3bc4e8144011"
+    },
+    {
+      "type": "WEB",
+      "url": "https://git.kernel.org/stable/c/9bca2b5f1a4fa93ed628d47e66d1d8df86937131"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [],
+    "severity": null,
+    "github_reviewed": false,
+    "github_reviewed_at": null,
+    "nvd_published_at": "2026-12-22T14:20:57Z"
+  }
+}
