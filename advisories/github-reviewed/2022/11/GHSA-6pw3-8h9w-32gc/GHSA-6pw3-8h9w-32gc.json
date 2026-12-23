@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-6pw3-8h9w-32gc",
-  "modified": "2025-05-01T13:29:01Z",
+  "modified": "2024-09-11T19:39:25Z",
   "published": "2022-11-14T12:00:15Z",
   "aliases": [
     "CVE-2022-40127"
@@ -9,10 +9,6 @@
   "summary": "Apache Airflow vulnerable to OS Command Injection via example DAGs",
   "details": "A vulnerability in Example Dags of Apache Airflow allows an attacker with UI access who can trigger DAGs, to execute arbitrary commands via manually provided run_id parameter. This issue affects Apache Airflow versions prior to 2.4.0.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
