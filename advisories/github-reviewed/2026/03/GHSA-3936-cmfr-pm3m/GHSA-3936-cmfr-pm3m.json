@@ -29,7 +29,7 @@
           "type": "ECOSYSTEM",
           "events": [
             {
-              "introduced": "24.3.0"
+              "introduced": "24.2.0"
             },
             {
               "fixed": "26.3.1"
