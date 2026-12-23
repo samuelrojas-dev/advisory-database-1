@@ -1,7 +1,7 @@
 {
   "schema_version": "1.4.0",
   "id": "GHSA-7vhh-gfjc-x8rm",
-  "modified": "2024-09-17T15:38:50Z",
+  "modified": "2024-09-17T15:38:54Z",
   "published": "2024-09-12T15:33:01Z",
   "aliases": [
     "CVE-2024-45854"
@@ -9,10 +9,6 @@
   "summary": "MindsDB Deserialization of Untrusted Data vulnerability",
   "details": "Deserialization of untrusted data can occur in versions 23.10.3.0 and newer of the MindsDB platform, enabling a maliciously uploaded ‘inhouse’ model to run arbitrary code on the server when a ‘describe’ query is run on it.",
   "severity": [
-    {
-      "type": "CVSS_V3",
-      "score": "CVSS:3.1/AV:N/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H"
-    },
     {
       "type": "CVSS_V4",
       "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
@@ -32,7 +28,7 @@
               "introduced": "23.10.3.0"
             },
             {
-              "last_affected": "24.9.2.1"
+              "last_affected": "26.0.1"
             }
           ]
         }
